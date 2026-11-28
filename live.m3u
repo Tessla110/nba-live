@@ -1,13 +1,7 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="注意事项" tvg-logo="https://cdn.jsdelivr.net/gh/jkwu5472/first/notice.jpg" group-title="注意事项",注意事项
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="密苏里大学堪萨斯城分校 vs 东南密苏里州立大学|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/46bd2d782ff4943ce828e2c20653aeec.png" group-title="篮球",密苏里大学堪萨斯城分校 vs 东南密苏里州立大学|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="美国空军学院 vs 布朗大学|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/7b884ca45e484fd980e68f38b8ad51d5.png" group-title="篮球",美国空军学院 vs 布朗大学|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="东伊利诺大学 vs 北伊利诺大学|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/211be35f9a2b6b104b03e4a19c4a1357.png" group-title="篮球",东伊利诺大学 vs 北伊利诺大学|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="北卡大学威明顿分校 vs 自由大学|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/810a4e41df6544de99d552085a5fa8ec.png" group-title="篮球",北卡大学威明顿分校 vs 自由大学|完场
+#EXTINF:-1 tvg-name="UVAQ莫雷利亚女篮 vs UPAEP女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/ee680fffd7a89826544be7f175818b6e.png" group-title="篮球",UVAQ莫雷利亚女篮 vs UPAEP女篮|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="田纳西大学马丁分校 vs 肯塔基教会|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/n14fe387f13c7ee4f38d689fa1fa0a772.png" group-title="篮球",田纳西大学马丁分校 vs 肯塔基教会|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
@@ -25,6 +19,8 @@ https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="勒卡女篮 vs 阿罗索女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/351db323cfdb98a03d093ce6d55e4bbd.png" group-title="篮球",勒卡女篮 vs 阿罗索女篮|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="陶森大学 vs 布法罗大学|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/b334e1ecd551e5ca798b1087e386c864.png" group-title="篮球",陶森大学 vs 布法罗大学|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="奥利维伦斯女篮 vs 比拉马女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/0e35273f033d90a897ed9aab7426ed3e.png" group-title="篮球",奥利维伦斯女篮 vs 比拉马女篮|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="海夫斯特 vs 梅里马克学院|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/64c89f5b5fc9612e9c6a169b78f09f4a.png" group-title="篮球",海夫斯特 vs 梅里马克学院|完场
@@ -36,8 +32,10 @@ https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="肯塔基大学女篮 vs 南达科他州立女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/nab1791ac3df0f9a5c6e81c7f47227290.png" group-title="篮球",肯塔基大学女篮 vs 南达科他州立女篮|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="弗尔曼大学 vs 奥斯汀皮耶州立|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/74521f97bf0d47c9b4548ba51533bda6.png" group-title="篮球",弗尔曼大学 vs 奥斯汀皮耶州立|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3949693.m3u8?auth_key=1795904952-0-0-8068508becb6536383b6668de4ebd692
+https://pullgz721.qmuiw.com/live/sd-2-3949693.m3u8?auth_key=1795905266-0-0-e86912e7e93d0cc6dacc63a6af19d3d6
 #EXTINF:-1 tvg-name="圣玛丽山大学 vs 德雷塞尔大学|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/d7427f817a999ec7888d53f493566ba5.png" group-title="篮球",圣玛丽山大学 vs 德雷塞尔大学|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3949704.m3u8?auth_key=1795904952-0-0-a5cfde2638eab9d426edad1045e6c4e7
+https://pullgz721.qmuiw.com/live/sd-2-3949704.m3u8?auth_key=1795905266-0-0-fa2ec521ea8a9933b4adc5016f95eb70
+#EXTINF:-1 tvg-name="康斯蒂图西翁U21 vs CD波士顿学院U21|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/b27ccc797d068600faa25eb229ea2f9e.png" group-title="篮球",康斯蒂图西翁U21 vs CD波士顿学院U21|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="ESPN 2 (美国)" tvg-logo="https://i.imgur.com/00tsvjE.png" group-title="体育频道",ESPN 2 (美国)
 http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
