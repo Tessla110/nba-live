@@ -1,12 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="注意事项" tvg-logo="https://cdn.jsdelivr.net/gh/jkwu5472/first/notice.jpg" group-title="注意事项",注意事项
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="温斯罗普大学 vs 克林顿|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/naba5fa47339de3c27e4fdb9ea5659c30.png" group-title="篮球",温斯罗普大学 vs 克林顿|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="尼亚加拉大学 vs 莱莫恩|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/dff958a2bfb5416857285e1a9c63a9d0.png" group-title="篮球",尼亚加拉大学 vs 莱莫恩|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="UEB格斯特科 vs 塞巴斯蒂安里蒂|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/99a19398e36995f08215e2810812b94d.png" group-title="篮球",UEB格斯特科 vs 塞巴斯蒂安里蒂|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="CB 萨拉戈萨 vs 克拉维约|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/6ac6ed55d09487d6f5fafd78a64a47f8.png" group-title="篮球",CB 萨拉戈萨 vs 克拉维约|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="维勒布鲁克 vs 贝弗伦|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/7c789998bf3468467848eea7b23041c0.png" group-title="篮球",维勒布鲁克 vs 贝弗伦|完场
@@ -30,6 +24,10 @@ https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="双子座梅斯特 vs 阿维利诺|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/4d14962cf4cc4d0aafbbe64f5c0580c0.png" group-title="篮球",双子座梅斯特 vs 阿维利诺|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="乌拉尼亚米兰 vs 巴尔图尔塞托|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/fccd358cdae418b9a689dc93d750df41.png" group-title="篮球",乌拉尼亚米兰 vs 巴尔图尔塞托|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="田纳西大学马丁分校 vs 肯塔基教会|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/n14fe387f13c7ee4f38d689fa1fa0a772.png" group-title="篮球",田纳西大学马丁分校 vs 肯塔基教会|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="帕夫尼富尔戈 vs 特雷维格里奥|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/eb29073c31353aa71d3ad381d8fdc3e8.jpg" group-title="篮球",帕夫尼富尔戈 vs 特雷维格里奥|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="ESPN 2 (美国)" tvg-logo="https://i.imgur.com/00tsvjE.png" group-title="体育频道",ESPN 2 (美国)
 http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
