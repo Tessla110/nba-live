@@ -1,11 +1,23 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="注意事项" tvg-logo="https://cdn.jsdelivr.net/gh/jkwu5472/first/notice.jpg" group-title="注意事项",注意事项
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="GD体育 vs 罗安达石油|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/6e8d86fa2d5cae9531a6d4023cb85848.png" group-title="篮球",GD体育 vs 罗安达石油|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="萨尔茨堡 vs 维也纳森林狼|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/aa426703a4d26c40e2fd989deda5b2df.png" group-title="篮球",萨尔茨堡 vs 维也纳森林狼|完场
+#EXTINF:-1 tvg-name="北爱荷华大学 vs 罗伯莫里斯|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/0c68c7a3926ffdf76a805ab0af764ddf.png" group-title="篮球",北爱荷华大学 vs 罗伯莫里斯|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="佛蒙特大学 vs 科尔盖特大学|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/ne89b1a0484474756c07c37c48586d6b3.png" group-title="篮球",佛蒙特大学 vs 科尔盖特大学|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="印第安纳州立大学 vs 印大-普渡大学哥伦布分校|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/16a9868974df1f91d3980a2f7237d26c.png" group-title="篮球",印第安纳州立大学 vs 印大-普渡大学哥伦布分校|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="诺丁汉女篮 vs 喀里多尼亚角斗士女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/fee9430289d049049a8b743192bd1b23.png" group-title="篮球",诺丁汉女篮 vs 喀里多尼亚角斗士女篮|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="桑加柳什 vs 巴雷伦斯|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/00a01dc944b10fb69c490aa87b0e8ee3.png" group-title="篮球",桑加柳什 vs 巴雷伦斯|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="巴雷鲁加利托 vs 巴塞洛斯|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/c87bcb4d3e5979be35bb6c22fc54f2bf.png" group-title="篮球",巴雷鲁加利托 vs 巴塞洛斯|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="里斯本竞技B队 vs CBC/科拉卡多里巴特约|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/3c7b4dbc455c62d6d297106aca9dc9c2.png" group-title="篮球",里斯本竞技B队 vs CBC/科拉卡多里巴特约|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="CLIP女篮 vs 阿卡德米高女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/6e40a74f5cce2e87b50649b7dba162b5.jpg" group-title="篮球",CLIP女篮 vs 阿卡德米高女篮|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="罗昂多尔夫龙 vs BBC科堡|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/a976f7cc207c346844ea68add8ac5a60.png" group-title="篮球",罗昂多尔夫龙 vs BBC科堡|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="ESPN 2 (美国)" tvg-logo="https://i.imgur.com/00tsvjE.png" group-title="体育频道",ESPN 2 (美国)
 http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
