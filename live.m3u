@@ -1,10 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="注意事项" tvg-logo="https://cdn.jsdelivr.net/gh/jkwu5472/first/notice.jpg" group-title="注意事项",注意事项
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="CB 萨拉戈萨 vs 克拉维约|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/6ac6ed55d09487d6f5fafd78a64a47f8.png" group-title="篮球",CB 萨拉戈萨 vs 克拉维约|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="维勒布鲁克 vs 贝弗伦|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/7c789998bf3468467848eea7b23041c0.png" group-title="篮球",维勒布鲁克 vs 贝弗伦|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="沃京迅雷 vs 雷丁火箭|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/610e5aae660f1cd2255b73430ae70d6f.png" group-title="篮球",沃京迅雷 vs 雷丁火箭|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="布雷西亚 vs Bk2018费拉拉|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/4f4117f7f4e03d80aed120ef0b116b74.png" group-title="篮球",布雷西亚 vs Bk2018费拉拉|完场
@@ -26,6 +22,8 @@ https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="乌拉尼亚米兰 vs 巴尔图尔塞托|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/fccd358cdae418b9a689dc93d750df41.png" group-title="篮球",乌拉尼亚米兰 vs 巴尔图尔塞托|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="田纳西大学马丁分校 vs 肯塔基教会|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/n14fe387f13c7ee4f38d689fa1fa0a772.png" group-title="篮球",田纳西大学马丁分校 vs 肯塔基教会|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="东萨 vs 斯克特|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/7d6ac9b8262ad14ba0d0d1f9a71fbfe1.png" group-title="篮球",东萨 vs 斯克特|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="帕夫尼富尔戈 vs 特雷维格里奥|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/eb29073c31353aa71d3ad381d8fdc3e8.jpg" group-title="篮球",帕夫尼富尔戈 vs 特雷维格里奥|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
