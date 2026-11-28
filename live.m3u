@@ -1,17 +1,11 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="注意事项" tvg-logo="https://cdn.jsdelivr.net/gh/jkwu5472/first/notice.jpg" group-title="注意事项",注意事项
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="布里斯托尔飓风 vs 米尔顿凯恩斯开拓者|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/c0239373c97eaf3e512293a55429ad2a.png" group-title="篮球",布里斯托尔飓风 vs 米尔顿凯恩斯开拓者|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="马特利卡女篮 vs 恩波利女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/b78b21e0f41f4a3eabf29b876e06bfaf.png" group-title="篮球",马特利卡女篮 vs 恩波利女篮|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="CB波苏埃洛女篮 vs 希杭女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/f8bf1c5e944d50af412c6eb2adada28b.png" group-title="篮球",CB波苏埃洛女篮 vs 希杭女篮|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="塞沙尔超威达 vs BAC|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/2ae61da149c4eca8317dfef20a6a3185.png" group-title="篮球",塞沙尔超威达 vs BAC|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="GD体育 vs 罗安达石油|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/6e8d86fa2d5cae9531a6d4023cb85848.png" group-title="篮球",GD体育 vs 罗安达石油|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="萨尔茨堡 vs 维也纳森林狼|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/aa426703a4d26c40e2fd989deda5b2df.png" group-title="篮球",萨尔茨堡 vs 维也纳森林狼|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="佛蒙特大学 vs 科尔盖特大学|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/ne89b1a0484474756c07c37c48586d6b3.png" group-title="篮球",佛蒙特大学 vs 科尔盖特大学|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="ESPN 2 (美国)" tvg-logo="https://i.imgur.com/00tsvjE.png" group-title="体育频道",ESPN 2 (美国)
 http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
