@@ -1,12 +1,8 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="注意事项" tvg-logo="https://cdn.jsdelivr.net/gh/jkwu5472/first/notice.jpg" group-title="注意事项",注意事项
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="卡萨布林迪西 vs 维基瓦诺|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/15f1109825195591ee1d5ef891a6d5f5.png" group-title="篮球",卡萨布林迪西 vs 维基瓦诺|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="卢克索 vs 瓦莱塔狮子|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/48e38430d0c02913445011ee50122974.png" group-title="篮球",卢克索 vs 瓦莱塔狮子|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="库尔斯克罗斯人 vs 伊泽夫斯克|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/f549d7e63a68591dfeb1f85dfba1d9b9.png" group-title="篮球",库尔斯克罗斯人 vs 伊泽夫斯克|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3939796.m3u8?auth_key=1795977004-0-0-eb77b0e5a3e8b682775ef774e9bdd8f3
+https://pullgz721.qmuiw.com/live/sd-2-3939796.m3u8?auth_key=1795977337-0-0-cd03f6d926ae786e54751e76c8059979
 #EXTINF:-1 tvg-name="乌克兰 vs 黑山|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/60ef2bc0d54ce548daa0a9cb61169401.bmp" group-title="篮球",乌克兰 vs 黑山|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="西梅克女篮 vs 波蒂莫嫩塞女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/fe75f0e5cd594173bef82269f01645f2.png" group-title="篮球",西梅克女篮 vs 波蒂莫嫩塞女篮|完场
@@ -14,6 +10,12 @@ https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="普鲁斯科 vs 卡托维兹|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/078fd11faa9947b3b2065b638cc5d98f.png" group-title="篮球",普鲁斯科 vs 卡托维兹|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="捷克 vs 比利时|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/321e52df9912d5d8151c619a8020b645.png" group-title="篮球",捷克 vs 比利时|视频直播
-https://pullgz721.qmuiw.com/live/hd-en-2-3933223.m3u8?auth_key=1795977005-0-0-26a5fc6e5bff9fb9b2c0961deb705f4e
+https://pullgz721.qmuiw.com/live/hd-en-2-3933223.m3u8?auth_key=1795977337-0-0-4c41ff0ba77b7ec7ede8e4147ab86034
+#EXTINF:-1 tvg-name="奥地利 vs 塞浦路斯|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/08e7130efb231b54c0a9d1ceb0d0a5e4.jpg" group-title="篮球",奥地利 vs 塞浦路斯|视频直播
+https://pullgz721.qmuiw.com/live/sd-2-3933235.m3u8?auth_key=1795977337-0-0-f07beefe13a404568a942eaeb25ccdc8
+#EXTINF:-1 tvg-name="波黑 vs 立陶宛|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/de60da207eced28e3875ce86f792390e.png" group-title="篮球",波黑 vs 立陶宛|视频直播
+https://pullgz721.qmuiw.com/live/hd-zh-2-3931069.m3u8?auth_key=1795977337-0-0-632ecdbac6a9ea299e43184ad539ac8f
+#EXTINF:-1 tvg-name="西班牙 vs 希腊|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/14c0f8b13bd25bcaac3fa2a9a543d96c.png" group-title="篮球",西班牙 vs 希腊|视频直播
+https://pullgz721.qmuiw.com/live/hd-zh-2-3931073.m3u8?auth_key=1795977337-0-0-0e4baaa92bd62ba46a4ec30a16b75c22
 #EXTINF:-1 tvg-name="ESPN 2 (美国)" tvg-logo="https://i.imgur.com/00tsvjE.png" group-title="体育频道",ESPN 2 (美国)
 http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
