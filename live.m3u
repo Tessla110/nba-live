@@ -1,23 +1,19 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="注意事项" tvg-logo="https://cdn.jsdelivr.net/gh/jkwu5472/first/notice.jpg" group-title="注意事项",注意事项
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="克莱因巴塞尔 vs 联合拉沃里维埃拉|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/8ab472df037b4cf8fc3572ad3c254a34.png" group-title="篮球",克莱因巴塞尔 vs 联合拉沃里维埃拉|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="邦库尔红队 vs GC苏黎世野猫队U23|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/e9319aace3825ef488ed78d512c365e8.png" group-title="篮球",邦库尔红队 vs GC苏黎世野猫队U23|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="Peu篮球 vs 许温凯蓬泰|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/7c7c123ca0b145558721df9d246611b0.jfif" group-title="篮球",Peu篮球 vs 许温凯蓬泰|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="帕朱拉蒂 vs 浦湖|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/3fc36a09cde03f42502b710e94fe448c.png" group-title="篮球",帕朱拉蒂 vs 浦湖|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="卡塔亚篮球 vs BC诺基亚|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/3b6292151913497cabd3077852499b37.png" group-title="篮球",卡塔亚篮球 vs BC诺基亚|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="黑豹 vs 赫尔辛基NMKY|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/b4112c8168522202ff4eb553d6c5d533.png" group-title="篮球",黑豹 vs 赫尔辛基NMKY|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="惠玛 vs 拉忽兰|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/f3a97d29934921c413b9f91b1f86f3d9.png" group-title="篮球",惠玛 vs 拉忽兰|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="阿波罗尼亚 vs 维拉斯尼亚|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/877531a816f5af15f50f0dc9bb97b758.png" group-title="篮球",阿波罗尼亚 vs 维拉斯尼亚|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="特鲁瓦托朗女篮 vs 尼昂女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/a212bebb33bf412435a3e7d239d8aaeb.png" group-title="篮球",特鲁瓦托朗女篮 vs 尼昂女篮|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="格鲁吉亚 vs 葡萄牙|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/67f100aa28472723819d70f3f6e7308a.jpg" group-title="篮球",格鲁吉亚 vs 葡萄牙|视频直播
-https://pullgz721.qmuiw.com/live/hd-en-2-3931071.m3u8?auth_key=1795972029-0-0-53cf26ba5c8cdc60934973c6e38f8fbd
+#EXTINF:-1 tvg-name="格鲁吉亚 vs 葡萄牙|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/67f100aa28472723819d70f3f6e7308a.jpg" group-title="篮球",格鲁吉亚 vs 葡萄牙|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="ESPN 2 (美国)" tvg-logo="https://i.imgur.com/00tsvjE.png" group-title="体育频道",ESPN 2 (美国)
 http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
