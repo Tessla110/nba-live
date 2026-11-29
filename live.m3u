@@ -1,8 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="注意事项" tvg-logo="https://cdn.jsdelivr.net/gh/jkwu5472/first/notice.jpg" group-title="注意事项",注意事项
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="合肥文旅女篮 vs 新疆天山女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/n1c29ee5db33794e61fb8eb067fd8921c.png" group-title="篮球",合肥文旅女篮 vs 新疆天山女篮|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="奥蒂维拉斯女篮 vs ESA女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/2db49f95e3bf8a2ef4bd894cf38c57e9.png" group-title="篮球",奥蒂维拉斯女篮 vs ESA女篮|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="萨莫拉女篮 vs 阿达雷瓦特里尼费女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/1dde72f47678a9497147ecf797d0448f.png" group-title="篮球",萨莫拉女篮 vs 阿达雷瓦特里尼费女篮|完场
@@ -17,5 +15,9 @@ https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="瓦斯科达伽马U23 vs AJCOD拉戈阿|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/74af422c829232898cc4dfadb3065c61.png" group-title="篮球",瓦斯科达伽马U23 vs AJCOD拉戈阿|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="约旦 vs 澳大利亚|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/ad269016d377a139581206b40ad4a941.png" group-title="篮球",约旦 vs 澳大利亚|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="科尼亚布于克谢希尔 vs 卡赫拉曼马拉什|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/655cf10813301bf610c7dee71a2742f9.png" group-title="篮球",科尼亚布于克谢希尔 vs 卡赫拉曼马拉什|视频直播
+https://pullgz721.qmuiw.com/live/sd-2-3930420.m3u8?auth_key=1795959961-0-0-523693a763799079b96e6de95d14eca0
 #EXTINF:-1 tvg-name="ESPN 2 (美国)" tvg-logo="https://i.imgur.com/00tsvjE.png" group-title="体育频道",ESPN 2 (美国)
 http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
