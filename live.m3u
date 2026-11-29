@@ -1,13 +1,13 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="注意事项" tvg-logo="https://cdn.jsdelivr.net/gh/jkwu5472/first/notice.jpg" group-title="注意事项",注意事项
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="阿里斯女篮 vs 阿辛奈女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/e9c324ae65df463ca623aa9f23d0659a.png" group-title="篮球",阿里斯女篮 vs 阿辛奈女篮|完场
+#EXTINF:-1 tvg-name="古科利尔 vs 巴维维尔福德|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/9c9b140007c0b5af8c5616d9f15c5698.png" group-title="篮球",古科利尔 vs 巴维维尔福德|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="帕纳辛纳科斯女篮 vs 基安尼纳女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/f303ec2ca444c997aa26f2b44703bd2b.png" group-title="篮球",帕纳辛纳科斯女篮 vs 基安尼纳女篮|完场
+#EXTINF:-1 tvg-name="科拉克学院女篮 vs 诺沃萨德斯卡女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/9bae31b61f3617accd47c45429ddb125.png" group-title="篮球",科拉克学院女篮 vs 诺沃萨德斯卡女篮|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="尼科西亚希腊人女篮 vs AEL女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/1455587193ec32db7c9af197500f38c3.png" group-title="篮球",尼科西亚希腊人女篮 vs AEL女篮|完场
+#EXTINF:-1 tvg-name="卢门女篮 vs 东萨女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/dbcd9a6338e9a4c57324de6317b24d2c.png" group-title="篮球",卢门女篮 vs 东萨女篮|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="维尔尼亚斯BC女篮 vs LKSK女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/a4261b982782f933f3b3823a4de2977e.png" group-title="篮球",维尔尼亚斯BC女篮 vs LKSK女篮|完场
+#EXTINF:-1 tvg-name="乌普萨拉女篮 vs 翁萨拉女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/360b3a5731c36e3b180fccbffdb6fb0c.png" group-title="篮球",乌普萨拉女篮 vs 翁萨拉女篮|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="ESPN 2 (美国)" tvg-logo="https://i.imgur.com/00tsvjE.png" group-title="体育频道",ESPN 2 (美国)
 http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
