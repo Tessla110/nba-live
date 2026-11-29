@@ -5,13 +5,21 @@ https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="瓦伦西亚女篮 vs CAB埃斯特波纳女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/e696ae074e98d69027a9346ad374619b.png" group-title="篮球",瓦伦西亚女篮 vs CAB埃斯特波纳女篮|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="CDEFF女篮 vs 里斯本竞技女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/d4d24658c02666d9d85e596cbd4e174d.jpg" group-title="篮球",CDEFF女篮 vs 里斯本竞技女篮|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="焦作云台山 vs 山东蜜獾|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/d26882a709ce4538d7b7ba5bc6ed554b.png" group-title="篮球",焦作云台山 vs 山东蜜獾|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3960564.m3u8?auth_key=1795957845-0-0-ff4f9db327fd806effff322490c75f94
+https://pullgz721.qmuiw.com/live/sd-2-3960564.m3u8?auth_key=1795958145-0-0-e29cbabbb8bf7dc2838cbc9809caee84
 #EXTINF:-1 tvg-name="合肥狂风 vs 上海玄鸟|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/7414cf3518e0d92239294d83fcd4fa4b.png" group-title="篮球",合肥狂风 vs 上海玄鸟|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3960565.m3u8?auth_key=1795957845-0-0-c00fbf897d48465522e9726f5efa7c3c
+https://pullgz721.qmuiw.com/live/sd-2-3960565.m3u8?auth_key=1795958145-0-0-dc59960130350bf3bb5ba1655f6f277d
 #EXTINF:-1 tvg-name="江西大谦 vs 贵州猛龙|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/0263917a0c1bc5be6fdc9a63351af67b.png" group-title="篮球",江西大谦 vs 贵州猛龙|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3960566.m3u8?auth_key=1795957845-0-0-8078eeba123338e58b2471fe43338083
+https://pullgz721.qmuiw.com/live/sd-2-3960566.m3u8?auth_key=1795958145-0-0-1b85fbd49ab83f6665b35d8598ff722b
 #EXTINF:-1 tvg-name="湖北文旅 vs 重庆苏科雄狮|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/72fc88cbf690df39b8d202b4b449feb8.png" group-title="篮球",湖北文旅 vs 重庆苏科雄狮|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3960567.m3u8?auth_key=1795957845-0-0-f53b3cdde009022d7267a4cfbfa65e90
+https://pullgz721.qmuiw.com/live/sd-2-3960567.m3u8?auth_key=1795958145-0-0-7a5de87187588d7ddbac84bb3ed2a02a
+#EXTINF:-1 tvg-name="河南豫光金铅女篮 vs 山东赤水河酒女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/1fc01a1c1284848305881929497c06cb.png" group-title="篮球",河南豫光金铅女篮 vs 山东赤水河酒女篮|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="广东奥普特女篮 vs 大连文体旅女篮|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/00523cd4bf48d4e5c995253012cce01e.png" group-title="篮球",广东奥普特女篮 vs 大连文体旅女篮|视频直播
+https://pullgz721.qmuiw.com/live/sd-2-3958917.m3u8?auth_key=1795958145-0-0-09267bf8b4e00058f38bd7c9cdc3008f
+#EXTINF:-1 tvg-name="合肥文旅女篮 vs 新疆天山女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/n1c29ee5db33794e61fb8eb067fd8921c.png" group-title="篮球",合肥文旅女篮 vs 新疆天山女篮|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="ESPN 2 (美国)" tvg-logo="https://i.imgur.com/00tsvjE.png" group-title="体育频道",ESPN 2 (美国)
 http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
