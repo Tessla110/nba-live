@@ -1,11 +1,17 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="注意事项" tvg-logo="https://cdn.jsdelivr.net/gh/jkwu5472/first/notice.jpg" group-title="注意事项",注意事项
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="CS马里迪莫女篮 vs 极限女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/cb60c2c50acd5c023cbf45b2f18c02c3.jpg" group-title="篮球",CS马里迪莫女篮 vs 极限女篮|完场
+#EXTINF:-1 tvg-name="萨拉戈萨女篮 vs 杰里斯女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/57214c002e8cb8d44c2992cbaf840516.png" group-title="篮球",萨拉戈萨女篮 vs 杰里斯女篮|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="阿尔多伊女篮 vs 利马霍塔女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/01ec42026cb10273f968bb78a497180c.png" group-title="篮球",阿尔多伊女篮 vs 利马霍塔女篮|完场
+#EXTINF:-1 tvg-name="瓦伦西亚女篮 vs CAB埃斯特波纳女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/e696ae074e98d69027a9346ad374619b.png" group-title="篮球",瓦伦西亚女篮 vs CAB埃斯特波纳女篮|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="CB托莱多 vs 蓬费拉达|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/5f448f593afa1d6338714aa34d8111d6.png" group-title="篮球",CB托莱多 vs 蓬费拉达|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="焦作云台山 vs 山东蜜獾|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/d26882a709ce4538d7b7ba5bc6ed554b.png" group-title="篮球",焦作云台山 vs 山东蜜獾|视频直播
+https://pullgz721.qmuiw.com/live/sd-2-3960564.m3u8?auth_key=1795957533-0-0-4cbb4c09bf20bdf53a9db3af49010aab
+#EXTINF:-1 tvg-name="合肥狂风 vs 上海玄鸟|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/7414cf3518e0d92239294d83fcd4fa4b.png" group-title="篮球",合肥狂风 vs 上海玄鸟|视频直播
+https://pullgz721.qmuiw.com/live/sd-2-3960565.m3u8?auth_key=1795957533-0-0-65c79fc09453fb969d34ce9a035ed97b
+#EXTINF:-1 tvg-name="江西大谦 vs 贵州猛龙|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/0263917a0c1bc5be6fdc9a63351af67b.png" group-title="篮球",江西大谦 vs 贵州猛龙|视频直播
+https://pullgz721.qmuiw.com/live/sd-2-3960566.m3u8?auth_key=1795957533-0-0-ea13d5a95cec92a09566c9faaaadb1b5
+#EXTINF:-1 tvg-name="湖北文旅 vs 重庆苏科雄狮|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/72fc88cbf690df39b8d202b4b449feb8.png" group-title="篮球",湖北文旅 vs 重庆苏科雄狮|视频直播
+https://pullgz721.qmuiw.com/live/sd-2-3960567.m3u8?auth_key=1795957533-0-0-2a295ff8c7b9a08ee871f7485c300731
 #EXTINF:-1 tvg-name="ESPN 2 (美国)" tvg-logo="https://i.imgur.com/00tsvjE.png" group-title="体育频道",ESPN 2 (美国)
 http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
