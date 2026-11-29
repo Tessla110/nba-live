@@ -1,8 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="注意事项" tvg-logo="https://cdn.jsdelivr.net/gh/jkwu5472/first/notice.jpg" group-title="注意事项",注意事项
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="宾夕法尼亚 vs 巴克尼尔大学|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/ae89c3e09033de8341a422dbe4b7ba14.png" group-title="篮球",宾夕法尼亚 vs 巴克尼尔大学|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="南阿拉巴马 vs 南达科他州立大学|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/b2507a9982274191b2e5345f55e0d001.png" group-title="篮球",南阿拉巴马 vs 南达科他州立大学|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="格林斯伯勒蜂群 vs 科利奇帕克天鹰|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/789ebadd3b2b2f28dda7ee9854f82807.png" group-title="NBA",格林斯伯勒蜂群 vs 科利奇帕克天鹰|完场
@@ -12,7 +10,7 @@ https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="北达科他州立大学 vs 德瑞克大学|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/6467663fcb634f6b9987526c331abe65.png" group-title="篮球",北达科他州立大学 vs 德瑞克大学|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="黄蜂 vs 篮网|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/e52f6ac53681289c91703501a960cb3c.png" group-title="NBA",黄蜂 vs 篮网|视频直播
-https://pullgz721.qmuiw.com/live/hd-zh-2-3931740.m3u8?auth_key=1795915974-0-0-a2278d12bb4247cd9885028f9aacce88
+https://pullgz721.qmuiw.com/live/hd-zh-2-3931740.m3u8?auth_key=1795916304-0-0-fba43a830b4a08eba74915704769ffa8
 #EXTINF:-1 tvg-name="吉姆纳斯蒂卡女篮 vs 智利波士顿学院女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/35f5b6dbae5d13a0b98324ce1cdadda8.png" group-title="篮球",吉姆纳斯蒂卡女篮 vs 智利波士顿学院女篮|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="洛斯利昂斯女篮 vs 塞尔吉奥女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/91ffc41bb3848a00eafeda075749714f.png" group-title="篮球",洛斯利昂斯女篮 vs 塞尔吉奥女篮|完场
@@ -24,12 +22,14 @@ https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="中田纳西州立大学 vs 托科阿福斯|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/3fa64d68f504236987d4c62307ae6bea.png" group-title="篮球",中田纳西州立大学 vs 托科阿福斯|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="旧金山大学 vs 贝桑库克曼大学|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/cad45c458fbbbd5aeef134274947bdb3.png" group-title="篮球",旧金山大学 vs 贝桑库克曼大学|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3949710.m3u8?auth_key=1795915975-0-0-b032b18ee8b0fdf01120b197f31eb08c
+https://pullgz721.qmuiw.com/live/sd-2-3949710.m3u8?auth_key=1795916304-0-0-12f4c1244399e869bd5d1f23ee602745
 #EXTINF:-1 tvg-name="南伊利诺大学 vs 波特兰州立大学|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/ne94dd55b86772da9e1560fb36c4d5475.png" group-title="篮球",南伊利诺大学 vs 波特兰州立大学|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3953341.m3u8?auth_key=1795915975-0-0-7d9204d227a32d2452472ba1400a68fd
+https://pullgz721.qmuiw.com/live/sd-2-3953341.m3u8?auth_key=1795916304-0-0-62e852025fdb5793bd05aaf0dae28f3a
+#EXTINF:-1 tvg-name="意大利体育协会U21 vs CA阿塔卡马营U21|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/c9c1e2e3234bd7ec073491b890184dd2.png" group-title="篮球",意大利体育协会U21 vs CA阿塔卡马营U21|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="康奈尔大学 vs 圣劳伦斯学院|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/ffd5d6edcab09542f389b91393492655.png" group-title="篮球",康奈尔大学 vs 圣劳伦斯学院|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3953633.m3u8?auth_key=1795915975-0-0-a6707854a8b00aa02a4a403013dabb78
+https://pullgz721.qmuiw.com/live/sd-2-3953633.m3u8?auth_key=1795916304-0-0-4f3b745afc93f89f372635fb4a463471
 #EXTINF:-1 tvg-name="圣塔克拉拉大学 vs 犹他理工大学|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/nae596079c60bef7e2b486ac5c164118c.png" group-title="篮球",圣塔克拉拉大学 vs 犹他理工大学|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3953443.m3u8?auth_key=1795915975-0-0-aad87a66b0c61b0a9c33f7fdb2a91edf
+https://pullgz721.qmuiw.com/live/sd-2-3953443.m3u8?auth_key=1795916304-0-0-83c75347916d2b943a24e81c21b08a62
 #EXTINF:-1 tvg-name="ESPN 2 (美国)" tvg-logo="https://i.imgur.com/00tsvjE.png" group-title="体育频道",ESPN 2 (美国)
 http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
