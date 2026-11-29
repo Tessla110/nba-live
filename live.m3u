@@ -1,8 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="注意事项" tvg-logo="https://cdn.jsdelivr.net/gh/jkwu5472/first/notice.jpg" group-title="注意事项",注意事项
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="哥斯达黎加 vs 尼加拉瓜|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/3af943ca3f274753a4dc317112b415b8.jpg" group-title="篮球",哥斯达黎加 vs 尼加拉瓜|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="公牛 vs 步行者|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/f15ed15d914b6a608e9a396f03c755b0.png" group-title="NBA",公牛 vs 步行者|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="雄鹿 vs 雷霆|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/172138a954c51bb257ac1ebaa52f01a1.png" group-title="NBA",雄鹿 vs 雷霆|完场
@@ -11,16 +9,16 @@ https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="火箭 vs 76人|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/bcfe797437f18526ff4e62177021f638.png" group-title="NBA",火箭 vs 76人|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="陶兰加怀伊女篮 vs 北卡胡女篮|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/0f9e6decff9a20de8815cae8ea4e1bb8.png" group-title="篮球",陶兰加怀伊女篮 vs 北卡胡女篮|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3938763.m3u8?auth_key=1795924516-0-0-1f3ee1120a5f171ffa4929e381e4c44e
+#EXTINF:-1 tvg-name="陶兰加怀伊女篮 vs 北卡胡女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/0f9e6decff9a20de8815cae8ea4e1bb8.png" group-title="篮球",陶兰加怀伊女篮 vs 北卡胡女篮|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="西区活塞队 vs 驱逐舰BKB|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/15f6f302d46d4bf388a4a640230bfc3d.png" group-title="篮球",西区活塞队 vs 驱逐舰BKB|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="南区飞人女篮 vs 本迪高精灵女篮|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/2ff9ce351a3dbd71294d25fbc2206a14.png" group-title="篮球",南区飞人女篮 vs 本迪高精灵女篮|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3925794.m3u8?auth_key=1795924516-0-0-6ffa38bbe5fdacb3f9bb7b3a498dab85
-#EXTINF:-1 tvg-name="三菱电机女篮 vs 阿兰马雷秋田女篮|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/95aab05e91b5fca2880f0d04c7b43b15.png" group-title="篮球",三菱电机女篮 vs 阿兰马雷秋田女篮|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3961026.m3u8?auth_key=1795924516-0-0-3b63457cf1fbd85e2333d28a59f57176
-#EXTINF:-1 tvg-name="新潟天鹅女篮 vs 山梨县蜂王女篮|未开赛" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/687240b540a94c72a6a4b673b3e95ace.jpg" group-title="篮球",新潟天鹅女篮 vs 山梨县蜂王女篮|未开赛
+#EXTINF:-1 tvg-name="南区飞人女篮 vs 本迪高精灵女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/2ff9ce351a3dbd71294d25fbc2206a14.png" group-title="篮球",南区飞人女篮 vs 本迪高精灵女篮|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="三菱电机女篮 vs 阿兰马雷秋田女篮|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/95aab05e91b5fca2880f0d04c7b43b15.png" group-title="篮球",三菱电机女篮 vs 阿兰马雷秋田女篮|视频直播
+https://pullgz721.qmuiw.com/live/sd-2-3961026.m3u8?auth_key=1795924875-0-0-b3636fb9529d6b9aecd8b564031d4dff
+#EXTINF:-1 tvg-name="新潟天鹅女篮 vs 山梨县蜂王女篮|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/687240b540a94c72a6a4b673b3e95ace.jpg" group-title="篮球",新潟天鹅女篮 vs 山梨县蜂王女篮|视频直播
+https://pullgz721.qmuiw.com/live/sd-2-3961024.m3u8?auth_key=1795924875-0-0-13c6671c9efac0102b4c75c801380876
 #EXTINF:-1 tvg-name="塔斯马尼亚珍宝女篮 vs UC首都女篮|未开赛" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/901c3c708c7940dba76587f08226cb02.png" group-title="篮球",塔斯马尼亚珍宝女篮 vs UC首都女篮|未开赛
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="ESPN 2 (美国)" tvg-logo="https://i.imgur.com/00tsvjE.png" group-title="体育频道",ESPN 2 (美国)
