@@ -1,13 +1,11 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="注意事项" tvg-logo="https://cdn.jsdelivr.net/gh/jkwu5472/first/notice.jpg" group-title="注意事项",注意事项
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="叶尼塞女篮 vs 能源女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/60796925159b699d16d6b0c39555cde1.png" group-title="篮球",叶尼塞女篮 vs 能源女篮|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="泰国 vs 中国香港|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/3eb1aaf546afafbaedf7aa8298be7c9c.png" group-title="篮球",泰国 vs 中国香港|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="冈山三环 vs 名古屋战鹰|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/29f80ba7947910cdcebb747a145ec440.png" group-title="篮球",冈山三环 vs 名古屋战鹰|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3934808.m3u8?auth_key=1795948073-0-0-433b65a89f36ec6fd63ba298aa6537d1
+https://pullgz721.qmuiw.com/live/sd-2-3934808.m3u8?auth_key=1795948379-0-0-cbcb7417c9fc3a7b2d061757c72549f9
 #EXTINF:-1 tvg-name="伊朗 vs 菲律宾|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/77418e1cfd63306bf63717d76c23e910.png" group-title="篮球",伊朗 vs 菲律宾|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3923787.m3u8?auth_key=1795948073-0-0-cef1a3f13f8963c5d25c0a127a00f739
+https://pullgz721.qmuiw.com/live/sd-2-3923787.m3u8?auth_key=1795948379-0-0-782efadff259396208196dca3f04f0be
+#EXTINF:-1 tvg-name="桃园领航猿 vs 台钢猎鹰|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/72071509f46ca594ce3da851a6c175a9.png" group-title="篮球",桃园领航猿 vs 台钢猎鹰|视频直播
+https://pullgz721.qmuiw.com/live/sd-2-3962174.m3u8?auth_key=1795948379-0-0-29e99ea08a6bbac757579bef156a2018
 #EXTINF:-1 tvg-name="ESPN 2 (美国)" tvg-logo="https://i.imgur.com/00tsvjE.png" group-title="体育频道",ESPN 2 (美国)
 http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
