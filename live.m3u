@@ -1,8 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="注意事项" tvg-logo="https://cdn.jsdelivr.net/gh/jkwu5472/first/notice.jpg" group-title="注意事项",注意事项
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="苏瀑天空力量 vs 威斯康星牧群|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/8b242b43a5345a1d119ef92736bfd399.png" group-title="NBA",苏瀑天空力量 vs 威斯康星牧群|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="德克萨斯传奇 vs 奥西奥拉魔术|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/f5a8edf8b84f2ee56df9d74d7131fff2.png" group-title="NBA",德克萨斯传奇 vs 奥西奥拉魔术|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="休斯顿大学 vs 夏洛特皇后大学|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/23f76fbc5f6846309fbf8c44a0cc0fa3.png" group-title="篮球",休斯顿大学 vs 夏洛特皇后大学|完场
@@ -24,11 +22,11 @@ https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="萨尔瓦多骑士 vs 索恩萨卡特隼队|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/8dee11a367e4d6e022bdbfd64bbb1ca1.png" group-title="篮球",萨尔瓦多骑士 vs 索恩萨卡特隼队|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="新奥尔良大学 vs 佛罗里达湾岸大学|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/deb9706e85d644999ab97c6175c05255.png" group-title="篮球",新奥尔良大学 vs 佛罗里达湾岸大学|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3952471.m3u8?auth_key=1795994892-0-0-d7c345ef6e0396f3859f332acfd3e7fb
+https://pullgz721.qmuiw.com/live/sd-2-3952471.m3u8?auth_key=1795995036-0-0-5ff264588c5dc52b70c21ce9d2f10ca1
 #EXTINF:-1 tvg-name="爵士 vs 太阳|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/8c88df221129169246c5b8a82955fa34.png" group-title="NBA",爵士 vs 太阳|视频直播
-https://pullgz721.qmuiw.com/live/hd-zh-2-3931746.m3u8?auth_key=1795994892-0-0-3c23a96b7f8417c771941bf0aa0d39a9
+https://pullgz721.qmuiw.com/live/hd-zh-2-3931746.m3u8?auth_key=1795995036-0-0-0980d94123c43a74d86698badfd2edc9
 #EXTINF:-1 tvg-name="萨姆福德学院 vs 波因特大学|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/2a86ff0133f11dc4f28496985762dd00.png" group-title="篮球",萨姆福德学院 vs 波因特大学|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3953893.m3u8?auth_key=1795994892-0-0-fc8d2924309024a43fce72248ebbcb89
+https://pullgz721.qmuiw.com/live/sd-2-3953893.m3u8?auth_key=1795995036-0-0-d41c96ce1cf23dd57d3ef7f3aff977fa
 #EXTINF:-1 tvg-name="哥斯达黎加 vs 圭亚那|未开赛" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/3af943ca3f274753a4dc317112b415b8.jpg" group-title="篮球",哥斯达黎加 vs 圭亚那|未开赛
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="ESPN 2 (美国)" tvg-logo="https://i.imgur.com/00tsvjE.png" group-title="体育频道",ESPN 2 (美国)
