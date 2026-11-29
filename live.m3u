@@ -1,17 +1,19 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="注意事项" tvg-logo="https://cdn.jsdelivr.net/gh/jkwu5472/first/notice.jpg" group-title="注意事项",注意事项
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="戈里察 vs 希别尼克|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/12d196a29a0849c5bdd7a244ff4a9978.jpg" group-title="篮球",戈里察 vs 希别尼克|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="日内瓦狮子U23 vs 卢加诺老虎U23|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/84e04c090ad32dfd604e0eb0466955f0.png" group-title="篮球",日内瓦狮子U23 vs 卢加诺老虎U23|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="卡基拉 vs 科布拉特|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/c38907f10845568bffd70d7f6cf591ce.png" group-title="篮球",卡基拉 vs 科布拉特|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="BC诺基亚女篮B队 vs 韦斯屈莱女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/697c7aef2f3347f390a50c7197314361.png" group-title="篮球",BC诺基亚女篮B队 vs 韦斯屈莱女篮|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="星光纳沙尔 vs 伯年队|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/a9c80c658fd263304b0afbff72164b00.png" group-title="篮球",星光纳沙尔 vs 伯年队|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="兰德斯女篮 vs 蒙彼利埃女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/32cc8a156d5ecd8b12a5297c479f84cd.png" group-title="篮球",兰德斯女篮 vs 蒙彼利埃女篮|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="塞尔维亚大学生女篮 vs 苏博斯巴达女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/f9cdb76f1dbcb954d3d8335b12153c35.png" group-title="篮球",塞尔维亚大学生女篮 vs 苏博斯巴达女篮|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="辛祖安伦斯B队 vs 古米拉|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/3defd503fa6d2e49ba646c66e99bfced.png" group-title="篮球",辛祖安伦斯B队 vs 古米拉|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="弗里堡女篮 vs 日内瓦女篮|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/cae873b97a5799b62bc618958ae67068.png" group-title="篮球",弗里堡女篮 vs 日内瓦女篮|视频直播
+https://pullgz721.qmuiw.com/live/sd-2-3929150.m3u8?auth_key=1795969650-0-0-f9e7c3cc0f828400aa87f79a878cffb6
 #EXTINF:-1 tvg-name="ESPN 2 (美国)" tvg-logo="https://i.imgur.com/00tsvjE.png" group-title="体育频道",ESPN 2 (美国)
 http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
