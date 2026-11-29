@@ -19,11 +19,11 @@ https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="日立美洲狮女篮 vs 丰田羚羊女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/bad75919cdda442884b16a9ac990dc42.png" group-title="篮球",日立美洲狮女篮 vs 丰田羚羊女篮|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="叙利亚 vs 新西兰|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/d5313f24c755a8f9d6963dd1d532b118.png" group-title="篮球",叙利亚 vs 新西兰|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3923786.m3u8?auth_key=1795938602-0-0-aae3f6a13138d3e6437238b5f45457a9
+#EXTINF:-1 tvg-name="叙利亚 vs 新西兰|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/d5313f24c755a8f9d6963dd1d532b118.png" group-title="篮球",叙利亚 vs 新西兰|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="埼玉野马 vs 东京联合|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/974399e43d0f70056e0393740c62deba.png" group-title="篮球",埼玉野马 vs 东京联合|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3934095.m3u8?auth_key=1795938602-0-0-0223cd4c241be62bfbd95de13f2e718d
+https://pullgz721.qmuiw.com/live/sd-2-3934095.m3u8?auth_key=1795938920-0-0-ed1511b7d9c4f30576cf53bb036c2a4b
 #EXTINF:-1 tvg-name="BNK釜山萨姆女篮 vs 龙仁三星女篮|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/b6fed6e49334561da4c04fa89498104d.png" group-title="篮球",BNK釜山萨姆女篮 vs 龙仁三星女篮|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3946103.m3u8?auth_key=1795938602-0-0-e8e1feed11d7a7acad46d26ab1ed4bff
+https://pullgz721.qmuiw.com/live/sd-2-3946103.m3u8?auth_key=1795938920-0-0-7c258ef98fad26062b70304d0921c63c
 #EXTINF:-1 tvg-name="ESPN 2 (美国)" tvg-logo="https://i.imgur.com/00tsvjE.png" group-title="体育频道",ESPN 2 (美国)
 http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
