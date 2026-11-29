@@ -1,18 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="注意事项" tvg-logo="https://cdn.jsdelivr.net/gh/jkwu5472/first/notice.jpg" group-title="注意事项",注意事项
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="德克萨斯传奇 vs 奥西奥拉魔术|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/f5a8edf8b84f2ee56df9d74d7131fff2.png" group-title="NBA",德克萨斯传奇 vs 奥西奥拉魔术|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="休斯顿大学 vs 夏洛特皇后大学|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/23f76fbc5f6846309fbf8c44a0cc0fa3.png" group-title="篮球",休斯顿大学 vs 夏洛特皇后大学|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="艾德华兹维尔大学 vs 德州圣安东尼大学|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/a7751fb03641945dc630f194bff65fda.png" group-title="篮球",艾德华兹维尔大学 vs 德州圣安东尼大学|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="得克萨斯南方大学 vs 塔尔顿州立大学|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/455ccb05cdc6c7f42b25ed9926fdcf0c.png" group-title="篮球",得克萨斯南方大学 vs 塔尔顿州立大学|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="灰熊 vs 湖人|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/5150102b33043405b63b2e7c72759fa8.png" group-title="NBA",灰熊 vs 湖人|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="马刺 vs 凯尔特人|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/5305d1a7b721b5bef418041eff53ba82.png" group-title="NBA",马刺 vs 凯尔特人|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="北达科他州立大学 vs 博伊西州立大学|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/6467663fcb634f6b9987526c331abe65.png" group-title="篮球",北达科他州立大学 vs 博伊西州立大学|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="南密西西比大学 vs 格兰布林大学|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/1240f6471a0bc44620531ac2186c1518.png" group-title="篮球",南密西西比大学 vs 格兰布林大学|完场
@@ -21,15 +9,23 @@ https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="萨尔瓦多骑士 vs 索恩萨卡特隼队|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/8dee11a367e4d6e022bdbfd64bbb1ca1.png" group-title="篮球",萨尔瓦多骑士 vs 索恩萨卡特隼队|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="新奥尔良大学 vs 佛罗里达湾岸大学|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/deb9706e85d644999ab97c6175c05255.png" group-title="篮球",新奥尔良大学 vs 佛罗里达湾岸大学|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3952471.m3u8?auth_key=1795995341-0-0-46f05e420403825273a25c7ca6363af0
+#EXTINF:-1 tvg-name="阿拉巴马州立大学 vs 蒙地切罗|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/n288e3196e3fad2f84be9a841d65286ee.png" group-title="篮球",阿拉巴马州立大学 vs 蒙地切罗|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="新奥尔良大学 vs 佛罗里达湾岸大学|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/deb9706e85d644999ab97c6175c05255.png" group-title="篮球",新奥尔良大学 vs 佛罗里达湾岸大学|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="爵士 vs 太阳|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/8c88df221129169246c5b8a82955fa34.png" group-title="NBA",爵士 vs 太阳|视频直播
-https://pullgz721.qmuiw.com/live/hd-zh-2-3931746.m3u8?auth_key=1795995341-0-0-d7e3ac9b6ed1800646a47fa2563603ff
-#EXTINF:-1 tvg-name="德州州立 vs 尼古拉斯州立大学|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/ffe5ea24159c4a4f92c81c6ec48bc0d2.png" group-title="篮球",德州州立 vs 尼古拉斯州立大学|视频直播
+https://pullgz721.qmuiw.com/live/hd-zh-2-3931746.m3u8?auth_key=1795996742-0-0-54b6dd304c95cbc45e6a751f9932e983
+#EXTINF:-1 tvg-name="德州州立 vs 尼古拉斯州立大学|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/ffe5ea24159c4a4f92c81c6ec48bc0d2.png" group-title="篮球",德州州立 vs 尼古拉斯州立大学|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="萨姆福德学院 vs 波因特大学|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/2a86ff0133f11dc4f28496985762dd00.png" group-title="篮球",萨姆福德学院 vs 波因特大学|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3953893.m3u8?auth_key=1795995341-0-0-2a9345e4e53d7ec62423a70a3154d649
-#EXTINF:-1 tvg-name="哥斯达黎加 vs 圭亚那|未开赛" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/3af943ca3f274753a4dc317112b415b8.jpg" group-title="篮球",哥斯达黎加 vs 圭亚那|未开赛
+#EXTINF:-1 tvg-name="萨姆福德学院 vs 波因特大学|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/2a86ff0133f11dc4f28496985762dd00.png" group-title="篮球",萨姆福德学院 vs 波因特大学|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="活塞 vs 魔术|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/3f82122a48e98eaccc5e71307eba801a.png" group-title="NBA",活塞 vs 魔术|视频直播
+https://pullgz721.qmuiw.com/live/hd-zh-2-3931748.m3u8?auth_key=1795996742-0-0-168e45a346e402997eabb154a1a980fc
+#EXTINF:-1 tvg-name="尼克斯 vs 老鹰|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/49f8b0ef2ed529b44dba6ebb99a0d5ff.png" group-title="NBA",尼克斯 vs 老鹰|视频直播
+https://pullgz721.qmuiw.com/live/hd-zh-2-3931749.m3u8?auth_key=1795996742-0-0-d3ebffac5e32b1f72022a2e3eccf801b
+#EXTINF:-1 tvg-name="猛龙 vs 掘金|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/e299ddecec93dc5c8db83b1761e2fa1f.png" group-title="NBA",猛龙 vs 掘金|视频直播
+https://pullgz721.qmuiw.com/live/hd-zh-2-3931750.m3u8?auth_key=1795996742-0-0-402dc577cd2922bfd9591d7ab0a43566
+#EXTINF:-1 tvg-name="开拓者 vs 鹈鹕|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/4512175b1415f69816e816160093bcc0.png" group-title="NBA",开拓者 vs 鹈鹕|视频直播
+https://pullgz721.qmuiw.com/live/hd-zh-2-3931751.m3u8?auth_key=1795996742-0-0-b72d48dda855b7e2cc0b7f5b25b7a402
 #EXTINF:-1 tvg-name="ESPN 2 (美国)" tvg-logo="https://i.imgur.com/00tsvjE.png" group-title="体育频道",ESPN 2 (美国)
 http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
