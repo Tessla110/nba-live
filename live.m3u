@@ -1,39 +1,25 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="注意事项" tvg-logo="https://cdn.jsdelivr.net/gh/jkwu5472/first/notice.jpg" group-title="注意事项",注意事项
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="大急流城黄金 vs 诺布尔斯维尔爆炸|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/6a0fe581252a41a64175f1f59b7f1141.png" group-title="NBA",大急流城黄金 vs 诺布尔斯维尔爆炸|完场
+#EXTINF:-1 tvg-name="明尼苏达大学 vs 加州大学伯克利分校|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/5f5da779e2b6d7338175cd6600d3e886.png" group-title="篮球",明尼苏达大学 vs 加州大学伯克利分校|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="蒙茅斯大学 vs 圣约瑟大学|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/2694a8597745e409e10951e1e34da492.png" group-title="篮球",蒙茅斯大学 vs 圣约瑟大学|完场
+#EXTINF:-1 tvg-name="圣母大学 vs 斯通希尔学院|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/92d778d574d51d681104e1e0df856262.png" group-title="篮球",圣母大学 vs 斯通希尔学院|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="南伊利诺大学 vs 波特兰州立大学|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/ne94dd55b86772da9e1560fb36c4d5475.png" group-title="篮球",南伊利诺大学 vs 波特兰州立大学|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="森特纳里乌 vs 维拉米特|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/b317d5c17a3dd0d58d2bd9a92efdd786.png" group-title="篮球",森特纳里乌 vs 维拉米特|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="意大利体育协会U21 vs CA阿塔卡马营U21|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/c9c1e2e3234bd7ec073491b890184dd2.png" group-title="篮球",意大利体育协会U21 vs CA阿塔卡马营U21|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="康涅狄格大学女篮 vs 杜克大学女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/403d3ae803ab4b838c83de068ed5460d.png" group-title="篮球",康涅狄格大学女篮 vs 杜克大学女篮|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="堪萨斯州立女篮 vs 维拉诺瓦女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/4536530c96de4a12ae77f3ba4940588f.png" group-title="篮球",堪萨斯州立女篮 vs 维拉诺瓦女篮|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="康奈尔大学 vs 圣劳伦斯学院|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/ffd5d6edcab09542f389b91393492655.png" group-title="篮球",康奈尔大学 vs 圣劳伦斯学院|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="圣塔克拉拉大学 vs 犹他理工大学|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/nae596079c60bef7e2b486ac5c164118c.png" group-title="篮球",圣塔克拉拉大学 vs 犹他理工大学|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="摩海德州立大学 vs 南查理斯顿大学|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/n0f7a7aeb7f63f8daafe49c53d6b5147a.png" group-title="篮球",摩海德州立大学 vs 南查理斯顿大学|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="马德普拉塔联盟 vs 维德马体育|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/dfae7cf343ed43e351b6017cececc7c3.png" group-title="篮球",马德普拉塔联盟 vs 维德马体育|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="杜肯大学 vs 南卡罗来纳州立大学|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/e80995f5c3da33a9612e0b9246e4f738.png" group-title="篮球",杜肯大学 vs 南卡罗来纳州立大学|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="圣母大学 vs 斯通希尔学院|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/92d778d574d51d681104e1e0df856262.png" group-title="篮球",圣母大学 vs 斯通希尔学院|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3949707.m3u8?auth_key=1795920806-0-0-280b279be53e431a5596dd10b853ca66
 #EXTINF:-1 tvg-name="阿比利基督大学 vs 达拉斯大学|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/d2d01f88fabb480a98c514f95cbce8e3.png" group-title="篮球",阿比利基督大学 vs 达拉斯大学|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="哥斯达黎加 vs 尼加拉瓜|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/3af943ca3f274753a4dc317112b415b8.jpg" group-title="篮球",哥斯达黎加 vs 尼加拉瓜|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="公牛 vs 步行者|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/f15ed15d914b6a608e9a396f03c755b0.png" group-title="NBA",公牛 vs 步行者|视频直播
-https://pullgz721.qmuiw.com/live/hd-zh-2-3931741.m3u8?auth_key=1795920806-0-0-4ea651f2143d56c9c8410e2d21a5a100
+https://pullgz721.qmuiw.com/live/hd-zh-2-3931741.m3u8?auth_key=1795921610-0-0-7ff42c67933a0743f0f5dcbcc923fcbf
 #EXTINF:-1 tvg-name="雄鹿 vs 雷霆|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/172138a954c51bb257ac1ebaa52f01a1.png" group-title="NBA",雄鹿 vs 雷霆|视频直播
-https://pullgz721.qmuiw.com/live/hd-zh-2-3931742.m3u8?auth_key=1795920806-0-0-8f1d8b6f529c4e5927285873b5f3038d
+https://pullgz721.qmuiw.com/live/hd-zh-2-3931742.m3u8?auth_key=1795921610-0-0-5709296645bd82d240c2ba7c4a5da79d
+#EXTINF:-1 tvg-name="火箭 vs 76人|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/bcfe797437f18526ff4e62177021f638.png" group-title="NBA",火箭 vs 76人|视频直播
+https://pullgz721.qmuiw.com/live/hd-zh-2-3931743.m3u8?auth_key=1795921610-0-0-85588f3d90a97bf324578fdf57142ad6
+#EXTINF:-1 tvg-name="陶兰加怀伊女篮 vs 北卡胡女篮|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/0f9e6decff9a20de8815cae8ea4e1bb8.png" group-title="篮球",陶兰加怀伊女篮 vs 北卡胡女篮|视频直播
+https://pullgz721.qmuiw.com/live/sd-2-3938763.m3u8?auth_key=1795921610-0-0-693258efb740965a38105f978d2e2542
+#EXTINF:-1 tvg-name="南区飞人女篮 vs 本迪高精灵女篮|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/2ff9ce351a3dbd71294d25fbc2206a14.png" group-title="篮球",南区飞人女篮 vs 本迪高精灵女篮|视频直播
+https://pullgz721.qmuiw.com/live/sd-2-3925794.m3u8?auth_key=1795921610-0-0-3458dc85ea256a91627cd1e856213d1f
+#EXTINF:-1 tvg-name="三菱电机女篮 vs 阿兰马雷秋田女篮|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/95aab05e91b5fca2880f0d04c7b43b15.png" group-title="篮球",三菱电机女篮 vs 阿兰马雷秋田女篮|视频直播
+https://pullgz721.qmuiw.com/live/sd-2-3961026.m3u8?auth_key=1795921610-0-0-60746e158bc340eb714a4017a7992987
 #EXTINF:-1 tvg-name="ESPN 2 (美国)" tvg-logo="https://i.imgur.com/00tsvjE.png" group-title="体育频道",ESPN 2 (美国)
 http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
