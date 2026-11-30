@@ -7,11 +7,15 @@ https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="巴勒斯坦 vs 巴林|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/cde4deb52aec37f2132c0e3887b42cd8.png" group-title="篮球",巴勒斯坦 vs 巴林|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="艾米斯阿吉亚 vs 泛伊奥尼亚|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/29f23b34f4a209c33dfaf682581168d0.png" group-title="篮球",艾米斯阿吉亚 vs 泛伊奥尼亚|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="德国 vs 波兰|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/58df018114526da9fa078444ba9b585f.png" group-title="篮球",德国 vs 波兰|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3931083.m3u8?auth_key=1796069530-0-0-3430e73ceb62a692e62ae4475ed49351
+https://pullgz721.qmuiw.com/live/sd-2-3931083.m3u8?auth_key=1796070455-0-0-dadeedbcd54c83ec29e593bb08e5e7a1
+#EXTINF:-1 tvg-name="卡坦杜瓦女篮U23 vs 桑托斯U23女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/4665c327571a13f400141fa958bc1e38.png" group-title="篮球",卡坦杜瓦女篮U23 vs 桑托斯U23女篮|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="克罗地亚 vs 荷兰|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/398331f1df737d8211949072e2d849e8.png" group-title="篮球",克罗地亚 vs 荷兰|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3931079.m3u8?auth_key=1796069530-0-0-05dfeea5d20d605acc1a8e59144df035
+https://pullgz721.qmuiw.com/live/sd-2-3931079.m3u8?auth_key=1796070455-0-0-10c94b374d42bd25bd150599d8b0e907
 #EXTINF:-1 tvg-name="法国 vs 瑞典|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/cc88501884467ebc8dae1bb1d67ffe52.png" group-title="篮球",法国 vs 瑞典|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3931082.m3u8?auth_key=1796069530-0-0-e1c4663b53421166a6e1a8fa8a0719ae
+https://pullgz721.qmuiw.com/live/sd-2-3931082.m3u8?auth_key=1796070455-0-0-a26c81475c7e51816418add9bd3a2526
 #EXTINF:-1 tvg-name="ESPN 2 (美国)" tvg-logo="https://i.imgur.com/00tsvjE.png" group-title="体育频道",ESPN 2 (美国)
 http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
