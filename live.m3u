@@ -1,21 +1,15 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="注意事项" tvg-logo="https://cdn.jsdelivr.net/gh/jkwu5472/first/notice.jpg" group-title="注意事项",注意事项
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="得州哥普斯克里斯分校 vs 西南复临大学|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/ncd5228143346bb541fa6634c3617dbf5.png" group-title="篮球",得州哥普斯克里斯分校 vs 西南复临大学|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="以色列 vs 拉脱维亚|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/de69106f787e1437b4086a1a8bec3b1e.png" group-title="篮球",以色列 vs 拉脱维亚|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="巴勒斯坦 vs 巴林|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/cde4deb52aec37f2132c0e3887b42cd8.png" group-title="篮球",巴勒斯坦 vs 巴林|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="艾米斯阿吉亚 vs 泛伊奥尼亚|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/29f23b34f4a209c33dfaf682581168d0.png" group-title="篮球",艾米斯阿吉亚 vs 泛伊奥尼亚|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="德国 vs 波兰|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/58df018114526da9fa078444ba9b585f.png" group-title="篮球",德国 vs 波兰|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="卡坦杜瓦女篮U23 vs 桑托斯U23女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/4665c327571a13f400141fa958bc1e38.png" group-title="篮球",卡坦杜瓦女篮U23 vs 桑托斯U23女篮|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="克罗地亚 vs 荷兰|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/398331f1df737d8211949072e2d849e8.png" group-title="篮球",克罗地亚 vs 荷兰|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3931079.m3u8?auth_key=1796070774-0-0-401216ffb86df4d0efca67fd9a646a41
+#EXTINF:-1 tvg-name="克罗地亚 vs 荷兰|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/398331f1df737d8211949072e2d849e8.png" group-title="篮球",克罗地亚 vs 荷兰|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="法国 vs 瑞典|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/cc88501884467ebc8dae1bb1d67ffe52.png" group-title="篮球",法国 vs 瑞典|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3931082.m3u8?auth_key=1796070774-0-0-ecf5963d5a6a6a42d48c6a69244fa27c
+https://pullgz721.qmuiw.com/live/sd-2-3931082.m3u8?auth_key=1796072802-0-0-6c8f84893dcf124cc02247876888e5b0
 #EXTINF:-1 tvg-name="ESPN 2 (美国)" tvg-logo="https://i.imgur.com/00tsvjE.png" group-title="体育频道",ESPN 2 (美国)
 http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
