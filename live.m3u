@@ -1,8 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="注意事项" tvg-logo="https://cdn.jsdelivr.net/gh/jkwu5472/first/notice.jpg" group-title="注意事项",注意事项
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="萨斯菲尔德女篮 vs 佩纳罗尔竞技女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/b9d05201178b4d7d9c55d28bb81acfa3.jpg" group-title="篮球",萨斯菲尔德女篮 vs 佩纳罗尔竞技女篮|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="波多黎各 vs 乌拉圭|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/6a4568cb68adf4abc0d44b53931c56e9.png" group-title="篮球",波多黎各 vs 乌拉圭|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="华盛顿大学 vs 诺佛克州立大学|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/7ebfcb215e5f47089b1b316d8e7082ad.png" group-title="篮球",华盛顿大学 vs 诺佛克州立大学|完场
@@ -21,10 +19,10 @@ https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="高阳天空枪手预备队 vs 安养正官庄后备队|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/832e62d124a66ee4951e47fbc4312650.png" group-title="篮球",高阳天空枪手预备队 vs 安养正官庄后备队|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="冈山三环 vs 名古屋战鹰|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/29f80ba7947910cdcebb747a145ec440.png" group-title="篮球",冈山三环 vs 名古屋战鹰|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3934659.m3u8?auth_key=1796016811-0-0-ec357dd80f78d4070af362929ced6ea4
+#EXTINF:-1 tvg-name="冈山三环 vs 名古屋战鹰|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/29f80ba7947910cdcebb747a145ec440.png" group-title="篮球",冈山三环 vs 名古屋战鹰|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="釜山宙斯盾后备 vs 大邱石油公社飞马二队|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/5951f30de22008a12a6c97e37858d0f0.png" group-title="篮球",釜山宙斯盾后备 vs 大邱石油公社飞马二队|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3962111.m3u8?auth_key=1796016811-0-0-4c3208b16084cbbc6dc8089d2ea556d3
+https://pullgz721.qmuiw.com/live/sd-2-3962111.m3u8?auth_key=1796018803-0-0-b73fff0c190c70f11d0b35fd7b483470
 #EXTINF:-1 tvg-name="首尔SK骑士后备 vs 昌原LG猎隼二队|未开赛" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/92de307d33f9eb9dd7fbe9502bca8e1f.png" group-title="篮球",首尔SK骑士后备 vs 昌原LG猎隼二队|未开赛
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="波利特尼察女篮 vs 布加勒斯特农艺学女篮|未开赛" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/86829080fa1af31d9e6ad2b2c5dc69fa.png" group-title="篮球",波利特尼察女篮 vs 布加勒斯特农艺学女篮|未开赛
