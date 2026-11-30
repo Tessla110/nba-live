@@ -1,10 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="注意事项" tvg-logo="https://cdn.jsdelivr.net/gh/jkwu5472/first/notice.jpg" group-title="注意事项",注意事项
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="高阳天空枪手预备队 vs 安养正官庄后备队|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/832e62d124a66ee4951e47fbc4312650.png" group-title="篮球",高阳天空枪手预备队 vs 安养正官庄后备队|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="冈山三环 vs 名古屋战鹰|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/29f80ba7947910cdcebb747a145ec440.png" group-title="篮球",冈山三环 vs 名古屋战鹰|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="釜山宙斯盾后备 vs 大邱石油公社飞马二队|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/5951f30de22008a12a6c97e37858d0f0.png" group-title="篮球",釜山宙斯盾后备 vs 大邱石油公社飞马二队|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="首尔SK骑士后备 vs 昌原LG猎隼二队|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/92de307d33f9eb9dd7fbe9502bca8e1f.png" group-title="篮球",首尔SK骑士后备 vs 昌原LG猎隼二队|完场
@@ -13,9 +9,11 @@ https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="波利特尼察女篮 vs 布加勒斯特农艺学女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/86829080fa1af31d9e6ad2b2c5dc69fa.png" group-title="篮球",波利特尼察女篮 vs 布加勒斯特农艺学女篮|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="圣贝达红狮 vs EAC将军|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/c927fdb4f201b8973d4a0995f62b0ae2.png" group-title="篮球",圣贝达红狮 vs EAC将军|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3962277.m3u8?auth_key=1796036966-0-0-b4d30063084c7f422000f928db149fd7
+#EXTINF:-1 tvg-name="圣贝达红狮 vs EAC将军|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/c927fdb4f201b8973d4a0995f62b0ae2.png" group-title="篮球",圣贝达红狮 vs EAC将军|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="友利银行女篮 vs 新韩银行大鸟女篮|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/372ebf16ae571d85ee98090b0ee60e41.png" group-title="篮球",友利银行女篮 vs 新韩银行大鸟女篮|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3946120.m3u8?auth_key=1796036966-0-0-7c666018a59d3289adb75410c8a63446
+https://pullgz721.qmuiw.com/live/sd-2-3946120.m3u8?auth_key=1796038052-0-0-e9b618c27c91fcd50a7e2c3a38b5d87a
+#EXTINF:-1 tvg-name="奎松胡斯克尔 vs 阿布拉韦弗斯|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/c8fe98b168638e96e5567931d3ed64d5.png" group-title="篮球",奎松胡斯克尔 vs 阿布拉韦弗斯|视频直播
+https://pullgz721.qmuiw.com/live/sd-2-3960436.m3u8?auth_key=1796038052-0-0-aad8a5f4d1071f6779f54ffb19a2c740
 #EXTINF:-1 tvg-name="ESPN 2 (美国)" tvg-logo="https://i.imgur.com/00tsvjE.png" group-title="体育频道",ESPN 2 (美国)
 http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
