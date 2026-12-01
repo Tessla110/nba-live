@@ -1,8 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="注意事项" tvg-logo="https://cdn.jsdelivr.net/gh/jkwu5472/first/notice.jpg" group-title="注意事项",注意事项
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="拉那那马卡比 vs 拉马特哈萨隆|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/f4d6c84e25dc3d4f30572e1bb9c7dbe2.png" group-title="篮球",拉那那马卡比 vs 拉马特哈萨隆|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="莱克敦中队 vs 奥斯汀马刺|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/b8306ab513744ac098282f0f60878053.png" group-title="NBA",莱克敦中队 vs 奥斯汀马刺|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="南方大学 vs 冠军基督教学院|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/99970361219448d2b1f91e1a7e8063ab.png" group-title="篮球",南方大学 vs 冠军基督教学院|完场
@@ -11,7 +9,11 @@ https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="格达斯 vs 辛祖安伦斯|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/e50ec8b2c7ba4a11bbaf1f48a72d1357.png" group-title="篮球",格达斯 vs 辛祖安伦斯|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="蒙大拿女篮 vs 俄斯特拉发女篮|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/e4d4b90d5e66c212bb0e223f8b61ad02.png" group-title="篮球",蒙大拿女篮 vs 俄斯特拉发女篮|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3947214.m3u8?auth_key=1796152102-0-0-de1f44f3c623daa1c33bea9c19d5a6b8
+#EXTINF:-1 tvg-name="昆塔女篮 vs 埃沃拉女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/5e15563fd268d6870976aeb1b4088462.png" group-title="篮球",昆塔女篮 vs 埃沃拉女篮|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="蒙大拿女篮 vs 俄斯特拉发女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/e4d4b90d5e66c212bb0e223f8b61ad02.png" group-title="篮球",蒙大拿女篮 vs 俄斯特拉发女篮|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="波策特克 vs 霍普斯波尔泽拉|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/433ed0004b756fa1bcb5c19648e06508.png" group-title="篮球",波策特克 vs 霍普斯波尔泽拉|视频直播
+https://pullgz721.qmuiw.com/live/sd-2-3961972.m3u8?auth_key=1796153273-0-0-6a24456327ce5f0fabc300ad5572b627
 #EXTINF:-1 tvg-name="ESPN 2 (美国)" tvg-logo="https://i.imgur.com/00tsvjE.png" group-title="体育频道",ESPN 2 (美国)
 http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
