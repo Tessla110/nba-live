@@ -1,21 +1,15 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="注意事项" tvg-logo="https://cdn.jsdelivr.net/gh/jkwu5472/first/notice.jpg" group-title="注意事项",注意事项
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="Acr维戈拉萨 vs GDB加格兰迪亚|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/a02cdb685a104694a4b0bb429cca355c.png" group-title="篮球",Acr维戈拉萨 vs GDB加格兰迪亚|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="NCR瓦隆古 vs 马亚U23|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/63f25565c58cbd9ff2bf419a25adaeeb.png" group-title="篮球",NCR瓦隆古 vs 马亚U23|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="辛祖安伦斯B队 vs GRIB埃斯康多诺芬戈|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/3defd503fa6d2e49ba646c66e99bfced.png" group-title="篮球",辛祖安伦斯B队 vs GRIB埃斯康多诺芬戈|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="比拉马女篮 vs CBP (W)|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/3165f28bcd1262e89f7d2f565018f0ff.png" group-title="篮球",比拉马女篮 vs CBP (W)|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="布拉加女篮 vs GD加法尼亚|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/06627c31ad2070debf42dafcbe2cf7d9.png" group-title="篮球",布拉加女篮 vs GD加法尼亚|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="拿尔维克女篮 vs 斯特贾南女篮|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/58005dc012ad9b8fb875b082fbae2086.png" group-title="篮球",拿尔维克女篮 vs 斯特贾南女篮|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3926373.m3u8?auth_key=1796158189-0-0-d69d921beff37a399b25c198736b8c96
+#EXTINF:-1 tvg-name="拿尔维克女篮 vs 斯特贾南女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/58005dc012ad9b8fb875b082fbae2086.png" group-title="篮球",拿尔维克女篮 vs 斯特贾南女篮|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="阿尔曼女篮 vs 凯夫拉维克女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/b9a82042a3e04f2b924560dc65f17a10.jpg" group-title="篮球",阿尔曼女篮 vs 凯夫拉维克女篮|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="KR雷克雅未克女篮 vs 富佐尼女篮|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/db85a55982f442d5931fad0c9361442b.png" group-title="篮球",KR雷克雅未克女篮 vs 富佐尼女篮|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3926396.m3u8?auth_key=1796158189-0-0-4a61aa104b53cfc19ee2b93f40dc43ae
+#EXTINF:-1 tvg-name="KR雷克雅未克女篮 vs 富佐尼女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/db85a55982f442d5931fad0c9361442b.png" group-title="篮球",KR雷克雅未克女篮 vs 富佐尼女篮|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="ESPN 2 (美国)" tvg-logo="https://i.imgur.com/00tsvjE.png" group-title="体育频道",ESPN 2 (美国)
 http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
