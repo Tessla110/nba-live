@@ -1,7 +1,9 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="注意事项" tvg-logo="https://cdn.jsdelivr.net/gh/jkwu5472/first/notice.jpg" group-title="注意事项",注意事项
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="萨拉托夫B队 vs 萨马拉B队|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/e300d0dcf318477a88bea5400b3f4d5e.png" group-title="篮球",萨拉托夫B队 vs 萨马拉B队|完场
+#EXTINF:-1 tvg-name="MBA莫斯科青年队 vs 莫斯科中央陆军青年队|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/18bbc7af45dacf635231edb72eb0637e.png" group-title="篮球",MBA莫斯科青年队 vs 莫斯科中央陆军青年队|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="NDA庞巴尔 vs EM本菲卡OAZ|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/f951e3258ec9c553efc9c3aba8f92012.png" group-title="篮球",NDA庞巴尔 vs EM本菲卡OAZ|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="ESPN 2 (美国)" tvg-logo="https://i.imgur.com/00tsvjE.png" group-title="体育频道",ESPN 2 (美国)
 http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
