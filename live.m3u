@@ -7,7 +7,9 @@ https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="吉朗毒液女篮 vs 汤斯维尔火力女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/674ca8b513d9648842b052db52190b06.png" group-title="篮球",吉朗毒液女篮 vs 汤斯维尔火力女篮|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="虎尾科大 vs 台北市立大学|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/93709f353756351288025d64f4ef9821.png" group-title="篮球",虎尾科大 vs 台北市立大学|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3960840.m3u8?auth_key=1796121193-0-0-91785836a999019a915d6eac3781f165
+#EXTINF:-1 tvg-name="虎尾科大 vs 台北市立大学|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/93709f353756351288025d64f4ef9821.png" group-title="篮球",虎尾科大 vs 台北市立大学|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="乌法迪纳摩青年队 vs 车里雅宾斯克奥林匹克B队|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/ba9aa3ec605d4c35aeac8ec05833353a.png" group-title="篮球",乌法迪纳摩青年队 vs 车里雅宾斯克奥林匹克B队|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="ESPN 2 (美国)" tvg-logo="https://i.imgur.com/00tsvjE.png" group-title="体育频道",ESPN 2 (美国)
 http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
