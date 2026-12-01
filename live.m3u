@@ -2,7 +2,7 @@
 #EXTINF:-1 tvg-name="注意事项" tvg-logo="https://cdn.jsdelivr.net/gh/jkwu5472/first/notice.jpg" group-title="注意事项",注意事项
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="佐治亚大学 vs 波士顿学院|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/522d4b43efc78097d9d8829b499829ce.png" group-title="篮球",佐治亚大学 vs 波士顿学院|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3949762.m3u8?auth_key=1796162820-0-0-df0f30fa00e77c92f46ac64e8b5082c4
+https://pullgz721.qmuiw.com/live/sd-2-3949762.m3u8?auth_key=1796162930-0-0-ce9f8e99f1207bb323aee9499c07c8f8
 #EXTINF:-1 tvg-name="联合佛罗里达州女篮 vs 圣尼古拉斯女篮|未开赛" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/c1f3a23980b643e9899605ba099aaf60.jpg" group-title="篮球",联合佛罗里达州女篮 vs 圣尼古拉斯女篮|未开赛
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="弗吉尼亚军事学院 vs 北卡罗莱纳绿乡大学|未开赛" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/fb17f220b691298a9e8cae0c84976bdf.png" group-title="篮球",弗吉尼亚军事学院 vs 北卡罗莱纳绿乡大学|未开赛
@@ -12,6 +12,10 @@ https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="缅因大学 vs 奥古斯塔|未开赛" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/63bdffae3a5b4dbfaeca29044792976a.png" group-title="篮球",缅因大学 vs 奥古斯塔|未开赛
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="特罗塔门多斯 vs 德里洛斯|未开赛" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/802ad77dfa47b842853f7ee1845e27b2.png" group-title="篮球",特罗塔门多斯 vs 德里洛斯|未开赛
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="西北州立大学 vs 神召神学院|未开赛" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/f0deadbd50224211928c90a8a5f20f63.png" group-title="篮球",西北州立大学 vs 神召神学院|未开赛
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="圣约翰大学 vs 哥伦比亚大学|未开赛" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/f6ba150d23eafa770a339b557d087acd.png" group-title="篮球",圣约翰大学 vs 哥伦比亚大学|未开赛
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="ESPN 2 (美国)" tvg-logo="https://i.imgur.com/00tsvjE.png" group-title="体育频道",ESPN 2 (美国)
 http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
