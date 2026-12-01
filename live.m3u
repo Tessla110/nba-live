@@ -7,11 +7,13 @@ https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="希姆基B队 vs 明斯克B队|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/875051aba51a486eb83f4f051c13ce70.png" group-title="篮球",希姆基B队 vs 明斯克B队|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="海参崴迪纳摩B队 vs 叶尼塞B队|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/65078c47ab3742078eddbbb9faa32c3e.png" group-title="篮球",海参崴迪纳摩B队 vs 叶尼塞B队|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="江西大谦 vs 香港金牛|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/0263917a0c1bc5be6fdc9a63351af67b.png" group-title="篮球",江西大谦 vs 香港金牛|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3960569.m3u8?auth_key=1796129676-0-0-d6550b7eda486b28b603d6ac8d8a0f89
+https://pullgz721.qmuiw.com/live/sd-2-3960569.m3u8?auth_key=1796130419-0-0-526788c0167b138afc46867265ac4ffd
 #EXTINF:-1 tvg-name="山东赤水河酒女篮 vs 上海浦发银行女篮|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/7a5dd1e3f6bffdc47b90bea563134aa2.png" group-title="篮球",山东赤水河酒女篮 vs 上海浦发银行女篮|视频直播
-https://pullgz721.qmuiw.com/live/hd-zh-2-3958919.m3u8?auth_key=1796129676-0-0-14cc5f270a2fe620af0059b94788e1ab
+https://pullgz721.qmuiw.com/live/hd-zh-2-3958919.m3u8?auth_key=1796130419-0-0-b00eb230be1ad956f189a34ed1e226c0
 #EXTINF:-1 tvg-name="江苏南钢女篮 vs 武汉盛帆黄鹤女篮|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/31cb7287295a89750e0489d65325d7e4.png" group-title="篮球",江苏南钢女篮 vs 武汉盛帆黄鹤女篮|视频直播
-https://pullgz721.qmuiw.com/live/hd-zh-2-3958920.m3u8?auth_key=1796129676-0-0-29ba98499bc9f3b93dd65751f66af4bf
+https://pullgz721.qmuiw.com/live/hd-zh-2-3958920.m3u8?auth_key=1796130419-0-0-e0c71fa432f87c74d1adeb0cb39951ee
 #EXTINF:-1 tvg-name="ESPN 2 (美国)" tvg-logo="https://i.imgur.com/00tsvjE.png" group-title="体育频道",ESPN 2 (美国)
 http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
