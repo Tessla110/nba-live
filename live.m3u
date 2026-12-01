@@ -2,7 +2,7 @@
 #EXTINF:-1 tvg-name="注意事项" tvg-logo="https://cdn.jsdelivr.net/gh/jkwu5472/first/notice.jpg" group-title="注意事项",注意事项
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="佐治亚大学 vs 波士顿学院|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/522d4b43efc78097d9d8829b499829ce.png" group-title="篮球",佐治亚大学 vs 波士顿学院|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3949762.m3u8?auth_key=1796164794-0-0-5f4476d06855f267ed0d99ab3f7fb606
+https://pullgz721.qmuiw.com/live/sd-2-3949762.m3u8?auth_key=1796165113-0-0-46a69de510979f757dce5d94724355f9
 #EXTINF:-1 tvg-name="弗吉尼亚军事学院 vs 北卡罗莱纳绿乡大学|未开赛" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/fb17f220b691298a9e8cae0c84976bdf.png" group-title="篮球",弗吉尼亚军事学院 vs 北卡罗莱纳绿乡大学|未开赛
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="布莱恩特大学 vs 瓦萨学院|未开赛" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/nece326bf80c20f40fe0575ee59892f67.png" group-title="篮球",布莱恩特大学 vs 瓦萨学院|未开赛
@@ -14,6 +14,8 @@ https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="西北州立大学 vs 神召神学院|未开赛" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/f0deadbd50224211928c90a8a5f20f63.png" group-title="篮球",西北州立大学 vs 神召神学院|未开赛
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="圣约翰大学 vs 哥伦比亚大学|未开赛" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/f6ba150d23eafa770a339b557d087acd.png" group-title="篮球",圣约翰大学 vs 哥伦比亚大学|未开赛
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="阿帕拉契亚州立大学 vs 卡罗林瑙大学|未开赛" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/ffaaf72f006d0ae6676759842e04d4a7.png" group-title="篮球",阿帕拉契亚州立大学 vs 卡罗林瑙大学|未开赛
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="ESPN 2 (美国)" tvg-logo="https://i.imgur.com/00tsvjE.png" group-title="体育频道",ESPN 2 (美国)
 http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
