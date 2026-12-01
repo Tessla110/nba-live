@@ -1,8 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="注意事项" tvg-logo="https://cdn.jsdelivr.net/gh/jkwu5472/first/notice.jpg" group-title="注意事项",注意事项
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="哥伦比亚 vs 美国|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/f0e9a9583338450b975d615d4f6e9649.jpg" group-title="篮球",哥伦比亚 vs 美国|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="亚利桑那州立大学 vs 蒙大拿大学|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/n7d0fb4a9ddd954d4e99468ae45f3defd.png" group-title="篮球",亚利桑那州立大学 vs 蒙大拿大学|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="辅仁大学 vs 高雄师大|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/c250f5fa5f6107144ab6a8ee360bbf9c.png" group-title="篮球",辅仁大学 vs 高雄师大|完场
@@ -15,13 +13,13 @@ https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="安养正官庄后备队 vs 尚武二队|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/3274e8a3ebfb2ecc144c89d96fa1120e.png" group-title="篮球",安养正官庄后备队 vs 尚武二队|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="中信学院 vs 义守大学|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/b1c6e98cee66effe11ef2c74fae08ac8.png" group-title="篮球",中信学院 vs 义守大学|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3960839.m3u8?auth_key=1796113968-0-0-d591e8d0acd1380ff1a783cecc8211d7
-#EXTINF:-1 tvg-name="昌原LG猎隼二队 vs 首尔SK骑士后备|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/a88507a45d95fe3e1b666f3b05fb0a96.png" group-title="篮球",昌原LG猎隼二队 vs 首尔SK骑士后备|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3962328.m3u8?auth_key=1796113968-0-0-c56fcd80c51b2f1fef12c6f78acf55f3
-#EXTINF:-1 tvg-name="吉朗毒液女篮 vs 汤斯维尔火力女篮|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/674ca8b513d9648842b052db52190b06.png" group-title="篮球",吉朗毒液女篮 vs 汤斯维尔火力女篮|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3925796.m3u8?auth_key=1796113968-0-0-4f95303dbff47894c4f39a2e42a55c7e
-#EXTINF:-1 tvg-name="虎尾科大 vs 台北市立大学|未开赛" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/93709f353756351288025d64f4ef9821.png" group-title="篮球",虎尾科大 vs 台北市立大学|未开赛
+#EXTINF:-1 tvg-name="中信学院 vs 义守大学|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/b1c6e98cee66effe11ef2c74fae08ac8.png" group-title="篮球",中信学院 vs 义守大学|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="昌原LG猎隼二队 vs 首尔SK骑士后备|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/a88507a45d95fe3e1b666f3b05fb0a96.png" group-title="篮球",昌原LG猎隼二队 vs 首尔SK骑士后备|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="吉朗毒液女篮 vs 汤斯维尔火力女篮|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/674ca8b513d9648842b052db52190b06.png" group-title="篮球",吉朗毒液女篮 vs 汤斯维尔火力女篮|视频直播
+https://pullgz721.qmuiw.com/live/sd-2-3925796.m3u8?auth_key=1796115996-0-0-09c00d821382dd0823d92132b2ff0dc9
+#EXTINF:-1 tvg-name="虎尾科大 vs 台北市立大学|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/93709f353756351288025d64f4ef9821.png" group-title="篮球",虎尾科大 vs 台北市立大学|视频直播
+https://pullgz721.qmuiw.com/live/sd-2-3960840.m3u8?auth_key=1796115996-0-0-fc4c8668cdfd0f0ac5c1f731c1ea0391
 #EXTINF:-1 tvg-name="ESPN 2 (美国)" tvg-logo="https://i.imgur.com/00tsvjE.png" group-title="体育频道",ESPN 2 (美国)
 http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
