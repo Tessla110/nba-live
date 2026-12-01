@@ -1,8 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="注意事项" tvg-logo="https://cdn.jsdelivr.net/gh/jkwu5472/first/notice.jpg" group-title="注意事项",注意事项
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="巴雷鲁女篮 vs CDEFF女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/e9a6db37ba5040e2be56c7672c2bf7e5.png" group-title="篮球",巴雷鲁女篮 vs CDEFF女篮|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="OS贝伦纳斯女篮 vs 洛姆博斯U22女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/eaaf1ec8179a24f714193c91a2a0f1ec.png" group-title="篮球",OS贝伦纳斯女篮 vs 洛姆博斯U22女篮|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="波尔图B vs 卡瓦拉|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/883a2b032db040c591812c683762fe08.png" group-title="篮球",波尔图B vs 卡瓦拉|完场
