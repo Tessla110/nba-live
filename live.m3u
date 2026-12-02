@@ -1,8 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="注意事项" tvg-logo="https://cdn.jsdelivr.net/gh/jkwu5472/first/notice.jpg" group-title="注意事项",注意事项
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="釜山宙斯盾后备 vs 水原KT音速弹二队|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/5951f30de22008a12a6c97e37858d0f0.png" group-title="篮球",釜山宙斯盾后备 vs 水原KT音速弹二队|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="NU斗牛犬 vs 远东大学矮水牛|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/f954def0414441a28a17160728d620fa.png" group-title="篮球",NU斗牛犬 vs 远东大学矮水牛|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="义守大学 vs 辅仁大学|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/3784bd91d117538917a0600e1a2fc7d1.png" group-title="篮球",义守大学 vs 辅仁大学|完场
@@ -10,10 +8,10 @@ https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="原州东浦新世代预备队 vs 尚武二队|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/a890026613f6356d5fbd63befeb15e9d.png" group-title="篮球",原州东浦新世代预备队 vs 尚武二队|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="阿德莱德36人 vs 东南墨尔本凤凰|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/af9d0a8374fb9658485eadbe1e224f4c.png" group-title="篮球",阿德莱德36人 vs 东南墨尔本凤凰|视频直播
-https://pullgz721.qmuiw.com/live/hd-en-2-3925947.m3u8?auth_key=1796205936-0-0-a516fb1762464ca8a1bf60b8ce4e4ac8
+https://pullgz721.qmuiw.com/live/hd-en-2-3925947.m3u8?auth_key=1796206265-0-0-e1c40f77ee3b2a2975ddda4d9267cddf
 #EXTINF:-1 tvg-name="高雄师大 vs 虎尾科大|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/7e28581ee97566ff1f588129ad5005a1.png" group-title="篮球",高雄师大 vs 虎尾科大|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3960864.m3u8?auth_key=1796205936-0-0-2e81304160c6d3a79e07efd3b97e4cae
+https://pullgz721.qmuiw.com/live/sd-2-3960864.m3u8?auth_key=1796206265-0-0-6116a2b36244489fd48129d62f868b7b
 #EXTINF:-1 tvg-name="富川KEB女篮 vs BNK釜山萨姆女篮|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/ec7668c871d5b6749b1e2632dce5d1d5.png" group-title="篮球",富川KEB女篮 vs BNK釜山萨姆女篮|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3946114.m3u8?auth_key=1796205936-0-0-e0ea429d8bb706dcbee0bbaa6fb4117d
+https://pullgz721.qmuiw.com/live/sd-2-3946114.m3u8?auth_key=1796206265-0-0-3dd0b850c7359851882b06ae6285d44b
 #EXTINF:-1 tvg-name="ESPN 2 (美国)" tvg-logo="https://i.imgur.com/00tsvjE.png" group-title="体育频道",ESPN 2 (美国)
 http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
