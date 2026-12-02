@@ -1,7 +1,11 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="注意事项" tvg-logo="https://cdn.jsdelivr.net/gh/jkwu5472/first/notice.jpg" group-title="注意事项",注意事项
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="彼尔姆帕尔马 vs 叶尼塞|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/533432ee543001e8958c1db83da75800.png" group-title="篮球",彼尔姆帕尔马 vs 叶尼塞|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3936453.m3u8?auth_key=1796225601-0-0-e2867bd7bef544591390d1135099d93a
+#EXTINF:-1 tvg-name="彼尔姆帕尔马 vs 叶尼塞|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/533432ee543001e8958c1db83da75800.png" group-title="篮球",彼尔姆帕尔马 vs 叶尼塞|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="托波尔斯克 vs 马钢城冶金B队|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/c322e7cf27b98d8a0b707b465e33f4c7.png" group-title="篮球",托波尔斯克 vs 马钢城冶金B队|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="TSK乌拉尔 vs 乌法迪纳摩B队|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/f3df00ceeeb3bd20936ce2369c8ac324.png" group-title="篮球",TSK乌拉尔 vs 乌法迪纳摩B队|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="ESPN 2 (美国)" tvg-logo="https://i.imgur.com/00tsvjE.png" group-title="体育频道",ESPN 2 (美国)
 http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
