@@ -1,8 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="注意事项" tvg-logo="https://cdn.jsdelivr.net/gh/jkwu5472/first/notice.jpg" group-title="注意事项",注意事项
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="昂维厄 vs 斯拉斯克|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/bbb22ab34f8404bc67b7837a22e8615f.png" group-title="篮球",昂维厄 vs 斯拉斯克|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="拿尔维克 vs 阿佛坦斯|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/c51979db06aa4160855fb73cb97b3c5a.png" group-title="篮球",拿尔维克 vs 阿佛坦斯|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="斯塔尔南 vs 堤达斯托尔|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/9b40347c65784d42276fc63b01a7b447.png" group-title="篮球",斯塔尔南 vs 堤达斯托尔|完场
@@ -21,12 +19,16 @@ https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="巴斯克尼亚 vs 特拉维夫马卡比|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/5e722af9ec414d9925470ff6a845a069.png" group-title="篮球",巴斯克尼亚 vs 特拉维夫马卡比|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="阿特纳斯ASC vs 比佳亚|未开赛" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/1d4192579656200d6671a9a6fd40cbfc.png" group-title="篮球",阿特纳斯ASC vs 比佳亚|未开赛
+#EXTINF:-1 tvg-name="斯波蒂瓦女篮 vs 吉姆纳斯蒂卡女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/5f61d2dfb655891b60178d146e5a43bb.png" group-title="篮球",斯波蒂瓦女篮 vs 吉姆纳斯蒂卡女篮|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="保利斯塔诺 vs 奥萨斯科|未开赛" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/984e8b2a7f23e585e1cc8d2fc0df89f1.png" group-title="篮球",保利斯塔诺 vs 奥萨斯科|未开赛
+#EXTINF:-1 tvg-name="费罗LDD vs 奇维尔科LDD|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/471089aa5c62cabd027eeee9ea168ba9.png" group-title="篮球",费罗LDD vs 奇维尔科LDD|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="米纳斯 vs 克鲁塞罗|未开赛" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/a57fc26c284481a12c3346c700d029aa.png" group-title="篮球",米纳斯 vs 克鲁塞罗|未开赛
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="阿特纳斯ASC vs 比佳亚|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/1d4192579656200d6671a9a6fd40cbfc.png" group-title="篮球",阿特纳斯ASC vs 比佳亚|视频直播
+https://pullgz721.qmuiw.com/live/sd-2-3961967.m3u8?auth_key=1796337910-0-0-79057bbec0507da267f4fc4f622c5180
+#EXTINF:-1 tvg-name="保利斯塔诺 vs 奥萨斯科|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/984e8b2a7f23e585e1cc8d2fc0df89f1.png" group-title="篮球",保利斯塔诺 vs 奥萨斯科|视频直播
+https://pullgz721.qmuiw.com/live/sd-2-3939745.m3u8?auth_key=1796337910-0-0-077e82563bf5b2aa76c9483652dd58d4
+#EXTINF:-1 tvg-name="米纳斯 vs 克鲁塞罗|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/a57fc26c284481a12c3346c700d029aa.png" group-title="篮球",米纳斯 vs 克鲁塞罗|视频直播
+https://pullgz721.qmuiw.com/live/sd-2-3962431.m3u8?auth_key=1796337910-0-0-9e075419e228cad919f7b6d09fdbaf3b
 #EXTINF:-1 tvg-name="佛蒙特大学 vs 普林斯顿大学|未开赛" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/ne89b1a0484474756c07c37c48586d6b3.png" group-title="篮球",佛蒙特大学 vs 普林斯顿大学|未开赛
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="印第安纳大学 vs 西伊利诺大学|未开赛" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/05c9d5f1c6a51d6756938563c42b65b7.png" group-title="篮球",印第安纳大学 vs 西伊利诺大学|未开赛
@@ -36,6 +38,8 @@ https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="努蒂科女篮 vs 奥布拉斯女篮|未开赛" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/a7785145009b1359a0162a405a0f0f87.png" group-title="篮球",努蒂科女篮 vs 奥布拉斯女篮|未开赛
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="弗吉尼亚联邦大学 vs 卡宾州立大学|未开赛" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/3873aa4cb6eb6b434df421c72b8d441d.png" group-title="篮球",弗吉尼亚联邦大学 vs 卡宾州立大学|未开赛
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="首都前进 vs 长岛篮网|未开赛" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/4c0a9a51e1ba674ef313ee6f765e26bd.png" group-title="NBA",首都前进 vs 长岛篮网|未开赛
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="ESPN 2 (美国)" tvg-logo="https://i.imgur.com/00tsvjE.png" group-title="体育频道",ESPN 2 (美国)
 http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
