@@ -1,23 +1,25 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="注意事项" tvg-logo="https://cdn.jsdelivr.net/gh/jkwu5472/first/notice.jpg" group-title="注意事项",注意事项
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="格罗德诺GrSU vs 戈梅尔|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/9064e888a0bd14f9514787edf2e9413a.png" group-title="篮球",格罗德诺GrSU vs 戈梅尔|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="斯巴达女篮 vs 莫斯科迪纳摩女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/0f7f84e24999cb6dd69f123166dca23b.png" group-title="篮球",斯巴达女篮 vs 莫斯科迪纳摩女篮|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="阿拉比 vs 卡塔尔SC|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/bf5f6076f5c74df8bc431c3304d140d9.png" group-title="篮球",阿拉比 vs 卡塔尔SC|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="拉姆拉女篮 vs 克卢日大学女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/42c87ba7de346def4c5aa105ace1e3b6.png" group-title="篮球",拉姆拉女篮 vs 克卢日大学女篮|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="考维纳斯 vs 凯代尼艾SC|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/73d48a7d9c6ed1b96181ecf481b03281.png" group-title="篮球",考维纳斯 vs 凯代尼艾SC|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3961783.m3u8?auth_key=1796319507-0-0-92a6f1af90d8f0e2a9c0ea9366b96df5
+#EXTINF:-1 tvg-name="考维纳斯 vs 凯代尼艾SC|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/73d48a7d9c6ed1b96181ecf481b03281.png" group-title="篮球",考维纳斯 vs 凯代尼艾SC|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="苏度瓦曼廷加 vs 克莱佩达|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/ea48133a5ffc49ee89870ce76dcce481.png" group-title="篮球",苏度瓦曼廷加 vs 克莱佩达|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="维迪斯 vs 马萨基爱|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/d75bf3ee35be9a9b9c3de957d9847f3a.png" group-title="篮球",维迪斯 vs 马萨基爱|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3961787.m3u8?auth_key=1796319507-0-0-b3a83f36955ddffa177cff31e63a4124
+#EXTINF:-1 tvg-name="维迪斯 vs 马萨基爱|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/d75bf3ee35be9a9b9c3de957d9847f3a.png" group-title="篮球",维迪斯 vs 马萨基爱|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="帕纳辛纳科斯女篮 vs 布莱恩女篮|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/f303ec2ca444c997aa26f2b44703bd2b.png" group-title="篮球",帕纳辛纳科斯女篮 vs 布莱恩女篮|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3947228.m3u8?auth_key=1796319507-0-0-25ece6a86972109db996f0b9c91b2197
+https://pullgz721.qmuiw.com/live/sd-2-3947228.m3u8?auth_key=1796320676-0-0-6c39316dc25ba3d98aa193ea5efd4837
 #EXTINF:-1 tvg-name="HBA女篮 vs AEL女篮|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/907b70eb5b89aa900702f9d4a2d1d7cb.png" group-title="篮球",HBA女篮 vs AEL女篮|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3947246.m3u8?auth_key=1796319507-0-0-f7c08e4b543ced26268e1c9b9b8210e8
+https://pullgz721.qmuiw.com/live/sd-2-3947246.m3u8?auth_key=1796320676-0-0-11b6a5dd4c1327af6ad6ea34d882da88
+#EXTINF:-1 tvg-name="采列女篮 vs 尼昂女篮|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/f5356a6e1ea4ace8c2cb7728e6b6f2f1.png" group-title="篮球",采列女篮 vs 尼昂女篮|视频直播
+https://pullgz721.qmuiw.com/live/sd-2-3946299.m3u8?auth_key=1796320676-0-0-11c0fde5b55d6c5e17f2263494787fdb
+#EXTINF:-1 tvg-name="CBK梅尔辛女篮 vs 奥林匹亚科斯女篮|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/6c37b836097b7d6983a4aa7b05f9993a.png" group-title="篮球",CBK梅尔辛女篮 vs 奥林匹亚科斯女篮|视频直播
+https://pullgz721.qmuiw.com/live/sd-2-3946310.m3u8?auth_key=1796320676-0-0-b358c2f6f73e88513eab7bc5da16605f
+#EXTINF:-1 tvg-name="BK奥洛穆茨 vs 斯拉维亚布拉格ERA NBK|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/5e63d5b0633297d9a34c2858e0700acd.png" group-title="篮球",BK奥洛穆茨 vs 斯拉维亚布拉格ERA NBK|视频直播
+https://pullgz721.qmuiw.com/live/sd-2-3946332.m3u8?auth_key=1796320676-0-0-5eea6f149b53f78b5056c25fc8ec2b95
 #EXTINF:-1 tvg-name="ESPN 2 (美国)" tvg-logo="https://i.imgur.com/00tsvjE.png" group-title="体育频道",ESPN 2 (美国)
 http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
