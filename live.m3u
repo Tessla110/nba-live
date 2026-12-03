@@ -1,8 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="注意事项" tvg-logo="https://cdn.jsdelivr.net/gh/jkwu5472/first/notice.jpg" group-title="注意事项",注意事项
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="石油人女篮 vs 库尔斯克迪纳摩女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/6340d1507f068e2817c6603a2f50233d.png" group-title="篮球",石油人女篮 vs 库尔斯克迪纳摩女篮|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="希望女篮 vs UGMK女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/d381f68ee511d34b78acf9b8228bd608.png" group-title="篮球",希望女篮 vs UGMK女篮|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="斯坦比克盾牌 vs 莱斯河马|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/266988b9e8bb7bb685290f057de001f9.png" group-title="篮球",斯坦比克盾牌 vs 莱斯河马|完场
@@ -10,6 +8,10 @@ https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="格罗德诺GrSU vs 戈梅尔|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/9064e888a0bd14f9514787edf2e9413a.png" group-title="篮球",格罗德诺GrSU vs 戈梅尔|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="斯巴达女篮 vs 莫斯科迪纳摩女篮|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/0f7f84e24999cb6dd69f123166dca23b.png" group-title="篮球",斯巴达女篮 vs 莫斯科迪纳摩女篮|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3960378.m3u8?auth_key=1796314035-0-0-cda111ef9f928517c1896762a6bc2733
+https://pullgz721.qmuiw.com/live/sd-2-3960378.m3u8?auth_key=1796315342-0-0-83a56c1fdde192d5a57d46e2875fe5f9
+#EXTINF:-1 tvg-name="拉姆拉女篮 vs 克卢日大学女篮|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/42c87ba7de346def4c5aa105ace1e3b6.png" group-title="篮球",拉姆拉女篮 vs 克卢日大学女篮|视频直播
+https://pullgz721.qmuiw.com/live/sd-2-3947260.m3u8?auth_key=1796315342-0-0-4f838344e614e11ea5218472b3bb12de
+#EXTINF:-1 tvg-name="考维纳斯 vs 凯代尼艾SC|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/73d48a7d9c6ed1b96181ecf481b03281.png" group-title="篮球",考维纳斯 vs 凯代尼艾SC|视频直播
+https://pullgz721.qmuiw.com/live/sd-2-3961783.m3u8?auth_key=1796315342-0-0-6809fb3da85aa1d4c14c9ea4b84d374d
 #EXTINF:-1 tvg-name="ESPN 2 (美国)" tvg-logo="https://i.imgur.com/00tsvjE.png" group-title="体育频道",ESPN 2 (美国)
 http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
