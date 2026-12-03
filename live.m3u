@@ -1,8 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="注意事项" tvg-logo="https://cdn.jsdelivr.net/gh/jkwu5472/first/notice.jpg" group-title="注意事项",注意事项
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="斯坦比克盾牌 vs 莱斯河马|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/266988b9e8bb7bb685290f057de001f9.png" group-title="篮球",斯坦比克盾牌 vs 莱斯河马|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="格罗德诺GrSU vs 戈梅尔|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/9064e888a0bd14f9514787edf2e9413a.png" group-title="篮球",格罗德诺GrSU vs 戈梅尔|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="斯巴达女篮 vs 莫斯科迪纳摩女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/0f7f84e24999cb6dd69f123166dca23b.png" group-title="篮球",斯巴达女篮 vs 莫斯科迪纳摩女篮|完场
@@ -12,10 +10,10 @@ https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="拉姆拉女篮 vs 克卢日大学女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/42c87ba7de346def4c5aa105ace1e3b6.png" group-title="篮球",拉姆拉女篮 vs 克卢日大学女篮|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="考维纳斯 vs 凯代尼艾SC|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/73d48a7d9c6ed1b96181ecf481b03281.png" group-title="篮球",考维纳斯 vs 凯代尼艾SC|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3961783.m3u8?auth_key=1796317823-0-0-1a537bd1f2b885ff935ad94c8ad2a96d
+https://pullgz721.qmuiw.com/live/sd-2-3961783.m3u8?auth_key=1796318868-0-0-7d706b98a5680e2ec590287cd16e6d30
 #EXTINF:-1 tvg-name="苏度瓦曼廷加 vs 克莱佩达|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/ea48133a5ffc49ee89870ce76dcce481.png" group-title="篮球",苏度瓦曼廷加 vs 克莱佩达|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3961785.m3u8?auth_key=1796317823-0-0-f2e139b0e8ad7b1d4c39c4789df2b3f1
-#EXTINF:-1 tvg-name="希卢泰 vs 特尔希艾|未开赛" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/e9d475c88d82bc15aaadee2b49da9905.png" group-title="篮球",希卢泰 vs 特尔希艾|未开赛
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+https://pullgz721.qmuiw.com/live/sd-2-3961785.m3u8?auth_key=1796318868-0-0-878b4b8bf3555ebe22dfe100a4a7cdb2
+#EXTINF:-1 tvg-name="维迪斯 vs 马萨基爱|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/d75bf3ee35be9a9b9c3de957d9847f3a.png" group-title="篮球",维迪斯 vs 马萨基爱|视频直播
+https://pullgz721.qmuiw.com/live/sd-2-3961787.m3u8?auth_key=1796318868-0-0-8529724eddc053912a9f4380c3b7e772
 #EXTINF:-1 tvg-name="ESPN 2 (美国)" tvg-logo="https://i.imgur.com/00tsvjE.png" group-title="体育频道",ESPN 2 (美国)
 http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
