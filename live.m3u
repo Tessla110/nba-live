@@ -5,7 +5,11 @@ https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="希望女篮 vs UGMK女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/d381f68ee511d34b78acf9b8228bd608.png" group-title="篮球",希望女篮 vs UGMK女篮|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="斯坦比克盾牌 vs 莱斯河马|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/266988b9e8bb7bb685290f057de001f9.png" group-title="篮球",斯坦比克盾牌 vs 莱斯河马|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="格罗德诺GrSU vs 戈梅尔|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/9064e888a0bd14f9514787edf2e9413a.png" group-title="篮球",格罗德诺GrSU vs 戈梅尔|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="斯巴达女篮 vs 莫斯科迪纳摩女篮|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/0f7f84e24999cb6dd69f123166dca23b.png" group-title="篮球",斯巴达女篮 vs 莫斯科迪纳摩女篮|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3960378.m3u8?auth_key=1796312568-0-0-51079552bc21125f271b331820729a6e
+https://pullgz721.qmuiw.com/live/sd-2-3960378.m3u8?auth_key=1796314020-0-0-09fc391f2ced3114bd842a1beff2c609
 #EXTINF:-1 tvg-name="ESPN 2 (美国)" tvg-logo="https://i.imgur.com/00tsvjE.png" group-title="体育频道",ESPN 2 (美国)
 http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
