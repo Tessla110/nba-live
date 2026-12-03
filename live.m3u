@@ -29,9 +29,11 @@ https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="台湾体大 vs 高雄师大|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/035059895a9a6641a3f2739126b159f3.png" group-title="篮球",台湾体大 vs 高雄师大|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="辅仁大学 vs 台钢科技大学|未开赛" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/c250f5fa5f6107144ab6a8ee360bbf9c.png" group-title="篮球",辅仁大学 vs 台钢科技大学|未开赛
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="辅仁大学 vs 台钢科技大学|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/c250f5fa5f6107144ab6a8ee360bbf9c.png" group-title="篮球",辅仁大学 vs 台钢科技大学|视频直播
+https://pullgz721.qmuiw.com/live/sd-2-3960867.m3u8?auth_key=1796281602-0-0-9a84529b4c08f9e07a8b9334a607cf04
 #EXTINF:-1 tvg-name="阿德莱德闪电女篮 vs 南区飞人女篮|未开赛" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/d08a111d5ed37a380093202fd5a277ff.png" group-title="篮球",阿德莱德闪电女篮 vs 南区飞人女篮|未开赛
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="虎尾科大 vs 义守大学|未开赛" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/93709f353756351288025d64f4ef9821.png" group-title="篮球",虎尾科大 vs 义守大学|未开赛
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="ESPN 2 (美国)" tvg-logo="https://i.imgur.com/00tsvjE.png" group-title="体育频道",ESPN 2 (美国)
 http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
