@@ -2,16 +2,18 @@
 #EXTINF:-1 tvg-name="注意事项" tvg-logo="https://cdn.jsdelivr.net/gh/jkwu5472/first/notice.jpg" group-title="注意事项",注意事项
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="上海交通大学 vs 清华大学|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/4ae83656b6b6b6b29ee1dceb1901e751.png" group-title="篮球",上海交通大学 vs 清华大学|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3960734.m3u8?auth_key=1796303550-0-0-e94a7b1dde75db419c0e5ccc6e68f972
-#EXTINF:-1 tvg-name="山东赤水河酒女篮 vs 上海浦发银行女篮|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/7a5dd1e3f6bffdc47b90bea563134aa2.png" group-title="篮球",山东赤水河酒女篮 vs 上海浦发银行女篮|视频直播
-https://pullgz721.qmuiw.com/live/hd-zh-2-3958925.m3u8?auth_key=1796303550-0-0-a39462f479309607e923f43250d5c915
-#EXTINF:-1 tvg-name="江苏南钢女篮 vs 武汉盛帆黄鹤女篮|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/31cb7287295a89750e0489d65325d7e4.png" group-title="篮球",江苏南钢女篮 vs 武汉盛帆黄鹤女篮|视频直播
-https://pullgz721.qmuiw.com/live/hd-zh-2-3958926.m3u8?auth_key=1796303550-0-0-c28a69d981ca011d4b0f886fa7d7afeb
+https://pullgz721.qmuiw.com/live/sd-2-3960734.m3u8?auth_key=1796304461-0-0-f41e364ae2157b25e76c1aa0acd8a00f
+#EXTINF:-1 tvg-name="山东赤水河酒女篮 vs 上海浦发银行女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/7a5dd1e3f6bffdc47b90bea563134aa2.png" group-title="篮球",山东赤水河酒女篮 vs 上海浦发银行女篮|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="江苏南钢女篮 vs 武汉盛帆黄鹤女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/31cb7287295a89750e0489d65325d7e4.png" group-title="篮球",江苏南钢女篮 vs 武汉盛帆黄鹤女篮|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="瑞安 vs 舟山|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/58c47ccbdec5b5a1239006fd1f5b48b3.png" group-title="篮球",瑞安 vs 舟山|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="临海 vs 永康|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/52daf6d8eb009f3293dd2398ee1a2b11.png" group-title="篮球",临海 vs 永康|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3939020.m3u8?auth_key=1796303550-0-0-91733b68767edda4b66e5278bb03dfdb
+#EXTINF:-1 tvg-name="临海 vs 永康|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/52daf6d8eb009f3293dd2398ee1a2b11.png" group-title="篮球",临海 vs 永康|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="临安 vs 绍兴|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/171628627af36f77a99eac5385860cf9.png" group-title="篮球",临安 vs 绍兴|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="新西伯利亚迪纳摩女篮 vs 莫斯科MBA女篮|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/b9455860c0a6532203aaae159b39f2ac.png" group-title="篮球",新西伯利亚迪纳摩女篮 vs 莫斯科MBA女篮|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3960372.m3u8?auth_key=1796303550-0-0-119da329a811ac0818830ae54eec3c05
+https://pullgz721.qmuiw.com/live/sd-2-3960372.m3u8?auth_key=1796304461-0-0-645b636c5e13ed8b2ae38be85378b68c
 #EXTINF:-1 tvg-name="ESPN 2 (美国)" tvg-logo="https://i.imgur.com/00tsvjE.png" group-title="体育频道",ESPN 2 (美国)
 http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
