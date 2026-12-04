@@ -1,8 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="注意事项" tvg-logo="https://cdn.jsdelivr.net/gh/jkwu5472/first/notice.jpg" group-title="注意事项",注意事项
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="波拉斯 vs 于默奥|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/ff18952ff846a129f35889191d15ad71.png" group-title="篮球",波拉斯 vs 于默奥|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="马特斯堡火箭 vs 雄狮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/4b7c523e1fe336587047a84b5726a385.png" group-title="篮球",马特斯堡火箭 vs 雄狮|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="KFUM奈舍 vs 霍格斯博篮球|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/a93a879c4ab73050f74262314eaa7ea1.jpg" group-title="篮球",KFUM奈舍 vs 霍格斯博篮球|完场
@@ -15,5 +13,9 @@ https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="WWU芒斯特 vs 诺伊施塔特|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/e3a8f453c913ad6e14fd5bba4d376b44.png" group-title="篮球",WWU芒斯特 vs 诺伊施塔特|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="特雷勒堡 vs 克罗索弗|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/8db7ae75525056828e3ea81b2ddbb239.png" group-title="篮球",特雷勒堡 vs 克罗索弗|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="科特赖克马刺 vs 沙勒罗瓦|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/b66884de6d53442f1789a651ed889d97.png" group-title="篮球",科特赖克马刺 vs 沙勒罗瓦|视频直播
+https://pullgz721.qmuiw.com/live/sd-2-3930074.m3u8?auth_key=1796416299-0-0-6701d5d4e18ae24ed4993d29b846d07b
 #EXTINF:-1 tvg-name="ESPN 2 (美国)" tvg-logo="https://i.imgur.com/00tsvjE.png" group-title="体育频道",ESPN 2 (美国)
 http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
