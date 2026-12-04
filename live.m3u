@@ -1,15 +1,11 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="注意事项" tvg-logo="https://cdn.jsdelivr.net/gh/jkwu5472/first/notice.jpg" group-title="注意事项",注意事项
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="维也纳篮球会 vs SC德尔比|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/fce0c361078dc7632386f2abb5e22e9e.png" group-title="篮球",维也纳篮球会 vs SC德尔比|完场
+#EXTINF:-1 tvg-name="圣基奥云尼女篮 vs 科斯塔马斯纳加女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/d0d5022bb80846e5511beee5b16b7065.png" group-title="篮球",圣基奥云尼女篮 vs 科斯塔马斯纳加女篮|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="布鲁塞尔阿托亚 vs 格罗宁根|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/cff2f99d9e49d9b536c61ef6852f40f4.png" group-title="篮球",布鲁塞尔阿托亚 vs 格罗宁根|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="列日 vs 莱登|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/90460ba6f7bcf042726d1c3825eddfb4.jpg" group-title="篮球",列日 vs 莱登|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="KR雷克雅未克 vs 凯夫拉维克|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/dd23232862266536090278f80acb1339.png" group-title="篮球",KR雷克雅未克 vs 凯夫拉维克|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="奥罗拉 vs 勒努瓦|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/aa56a2aa750b26efb3fb6dc983a21252.jpg" group-title="篮球",奥罗拉 vs 勒努瓦|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="阿纳瓦克 vs 蒙特雷尔大学|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/63cae08b11a3f1a0e0046c5ce3e37a73.png" group-title="篮球",阿纳瓦克 vs 蒙特雷尔大学|视频直播
+https://pullgz721.qmuiw.com/live/sd-2-3962804.m3u8?auth_key=1796422013-0-0-b5ae062bbb0b544f54cd2ce36b415695
+#EXTINF:-1 tvg-name="莫斯卡维德 vs 比兰尼塞斯|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/abf44958822754e5fc424434e1d06fc4.png" group-title="篮球",莫斯卡维德 vs 比兰尼塞斯|视频直播
+https://pullgz721.qmuiw.com/live/sd-2-3962808.m3u8?auth_key=1796422013-0-0-53bebdf12eb2afbe90e18776708f9695
 #EXTINF:-1 tvg-name="ESPN 2 (美国)" tvg-logo="https://i.imgur.com/00tsvjE.png" group-title="体育频道",ESPN 2 (美国)
 http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
