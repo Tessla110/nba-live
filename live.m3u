@@ -1,8 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="注意事项" tvg-logo="https://cdn.jsdelivr.net/gh/jkwu5472/first/notice.jpg" group-title="注意事项",注意事项
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="台北市立大学 vs 辅仁大学|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/a9bbcb9cf6561d99fac83bab90fc10d4.png" group-title="篮球",台北市立大学 vs 辅仁大学|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="新西兰破坏者 vs 墨尔本联|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/n4e20cb4a61519f6a810b6b307ff8b574.png" group-title="篮球",新西兰破坏者 vs 墨尔本联|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="义守大学 vs 体育大学|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/3784bd91d117538917a0600e1a2fc7d1.png" group-title="篮球",义守大学 vs 体育大学|完场
@@ -14,14 +12,14 @@ https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="新疆广汇能源后备队 vs 四川锦城后备队|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/ndc4e088ffca0baf40c883d07b4fa37c9.png" group-title="篮球",新疆广汇能源后备队 vs 四川锦城后备队|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="伊拉瓦拉老鹰 vs 悉尼国王|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/4eceaeddae174577aa2aed681907c7f7.png" group-title="篮球",伊拉瓦拉老鹰 vs 悉尼国王|视频直播
-https://pullgz721.qmuiw.com/live/hd-en-2-3925945.m3u8?auth_key=1796379870-0-0-eca785af718541b5b05e72d492648895
+https://pullgz721.qmuiw.com/live/hd-en-2-3925945.m3u8?auth_key=1796380185-0-0-864cfc6d6938e94abf9c2dad41cfc703
 #EXTINF:-1 tvg-name="台钢科技大学 vs 虎尾科大|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/f59b3dac74b44080ab6f607e99dea049.png" group-title="篮球",台钢科技大学 vs 虎尾科大|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3960872.m3u8?auth_key=1796379870-0-0-4cb02ba972517670c888e0456a6fc0b4
+https://pullgz721.qmuiw.com/live/sd-2-3960872.m3u8?auth_key=1796380185-0-0-9bf80fe4b8b576ae669be26e82ef2a0b
 #EXTINF:-1 tvg-name="山东高速后备队 vs 山西汾酒后备队|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/f5c33b3c7e6fbce23f5c53c409039877.png" group-title="篮球",山东高速后备队 vs 山西汾酒后备队|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3962814.m3u8?auth_key=1796379870-0-0-4ab61dd1310b11367545ea4da77794be
+https://pullgz721.qmuiw.com/live/sd-2-3962814.m3u8?auth_key=1796380185-0-0-0cd42976e7d737322fa9a2885976191d
 #EXTINF:-1 tvg-name="天津荣钢后备队 vs 北京首钢后备队|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/e277a5f5e5ec7b202a5baf68bfd347cf.png" group-title="篮球",天津荣钢后备队 vs 北京首钢后备队|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3962815.m3u8?auth_key=1796379870-0-0-deecf21fa532974e8b3a798d0b56972d
+https://pullgz721.qmuiw.com/live/sd-2-3962815.m3u8?auth_key=1796380185-0-0-e36c7670213c2cdb3b91e4e59f02cfdc
 #EXTINF:-1 tvg-name="基尼巴国王 vs 菲律宾电信TNT|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/909f0e233a28befd3f96dcf1cc4d0b80.png" group-title="篮球",基尼巴国王 vs 菲律宾电信TNT|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3960513.m3u8?auth_key=1796379870-0-0-4245b0c2987e1919f367fba207ef744a
+https://pullgz721.qmuiw.com/live/sd-2-3960513.m3u8?auth_key=1796380185-0-0-e3984bcd37d6d482773825424f346ede
 #EXTINF:-1 tvg-name="ESPN 2 (美国)" tvg-logo="https://i.imgur.com/00tsvjE.png" group-title="体育频道",ESPN 2 (美国)
 http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
