@@ -1,11 +1,7 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="注意事项" tvg-logo="https://cdn.jsdelivr.net/gh/jkwu5472/first/notice.jpg" group-title="注意事项",注意事项
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="森美兰金鹿 vs 雪兰莪|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/f9e6e52386cc4864c59eef677a10dcf4.png" group-title="篮球",森美兰金鹿 vs 雪兰莪|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="宁波町渥后备队 vs 福建晋江文旅后备队|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/n99be605053ab4293e7b6b4983d41cbcc.png" group-title="篮球",宁波町渥后备队 vs 福建晋江文旅后备队|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="辽宁本钢后备队 vs 吉林长白山恩都里后备队|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/n3a96e5267a04185cd8aaee7a58c4b593.png" group-title="篮球",辽宁本钢后备队 vs 吉林长白山恩都里后备队|完场
+#EXTINF:-1 tvg-name="列夫达 vs 车里雅宾斯克奥林匹克|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/dc187400fb6adb05d00ea15af09b565a.png" group-title="篮球",列夫达 vs 车里雅宾斯克奥林匹克|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="ESPN 2 (美国)" tvg-logo="https://i.imgur.com/00tsvjE.png" group-title="体育频道",ESPN 2 (美国)
 http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
