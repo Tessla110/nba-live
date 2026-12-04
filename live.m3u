@@ -1,27 +1,23 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="注意事项" tvg-logo="https://cdn.jsdelivr.net/gh/jkwu5472/first/notice.jpg" group-title="注意事项",注意事项
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="瓦布希克 vs 托伦|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/ac18bb9d1e3bac8e5479b696d0348a96.png" group-title="篮球",瓦布希克 vs 托伦|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="伏伊伏丁那女篮 vs 诺沃萨德斯卡女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/10c11ce570c380799ede2ec28ae5ce2a.png" group-title="篮球",伏伊伏丁那女篮 vs 诺沃萨德斯卡女篮|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="GD体育 vs 本格拉之友|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/6e8d86fa2d5cae9531a6d4023cb85848.png" group-title="篮球",GD体育 vs 本格拉之友|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="罗安达 vs 维拉克洛蒂尔德|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/445a3eeed73554a128e237c844648c15.png" group-title="篮球",罗安达 vs 维拉克洛蒂尔德|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="国际布拉蒂斯拉瓦 vs 莱维切|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/7177310fb1c26f68eedb89e93115fafd.png" group-title="篮球",国际布拉蒂斯拉瓦 vs 莱维切|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="伊戈卡 vs 萨格勒布希伯纳|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/97298c7554a70263bb0f39ea71f428d5.png" group-title="篮球",伊戈卡 vs 萨格勒布希伯纳|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3942781.m3u8?auth_key=1796412543-0-0-a6f53302117f950bce26cb9cf238146f
+#EXTINF:-1 tvg-name="伊戈卡 vs 萨格勒布希伯纳|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/97298c7554a70263bb0f39ea71f428d5.png" group-title="篮球",伊戈卡 vs 萨格勒布希伯纳|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="迪比辛尼 vs OSE狮队|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/ba0611a43a031874efc57303cf6a47b8.png" group-title="篮球",迪比辛尼 vs OSE狮队|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="爱沙尼亚生命科学大学 vs 卡德里纳熊|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/1a0eac8431ec62f2b6ac620d83ff1f75.png" group-title="篮球",爱沙尼亚生命科学大学 vs 卡德里纳熊|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="赫帕拉普拉 vs 塔尔图大学/埃斯蒂科|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/4c0f2bbef2acebed2b2e127fc058bddd.png" group-title="篮球",赫帕拉普拉 vs 塔尔图大学/埃斯蒂科|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="雷纳尔哈利库 vs KK维姆西二队|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/c8a498af2e908e3558eb0afa4934f55a.png" group-title="篮球",雷纳尔哈利库 vs KK维姆西二队|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="霍普斯波尔泽拉 vs 赫利奥斯太阳|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/7123954025154a5db5f34754543e6543.png" group-title="篮球",霍普斯波尔泽拉 vs 赫利奥斯太阳|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3942549.m3u8?auth_key=1796412543-0-0-5cd986b2e52e58da911fce7bb60e2157
+#EXTINF:-1 tvg-name="霍普斯波尔泽拉 vs 赫利奥斯太阳|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/7123954025154a5db5f34754543e6543.png" group-title="篮球",霍普斯波尔泽拉 vs 赫利奥斯太阳|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="萨拉基利斯 vs 迪拜|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/2d05b2c06841b4f3e6df084479f08594.png" group-title="篮球",萨拉基利斯 vs 迪拜|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3926466.m3u8?auth_key=1796412543-0-0-fb76ff7d13158d2b422b589ceb1c8c59
+https://pullgz721.qmuiw.com/live/sd-2-3926466.m3u8?auth_key=1796413348-0-0-b673521a1af4ffa5f28be7d05b0bfb42
+#EXTINF:-1 tvg-name="波拉斯 vs 于默奥|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/ff18952ff846a129f35889191d15ad71.png" group-title="篮球",波拉斯 vs 于默奥|视频直播
+https://pullgz721.qmuiw.com/live/sd-2-3927497.m3u8?auth_key=1796413348-0-0-4f7e55c2438305f810bd2fd1f4beaac2
 #EXTINF:-1 tvg-name="ESPN 2 (美国)" tvg-logo="https://i.imgur.com/00tsvjE.png" group-title="体育频道",ESPN 2 (美国)
 http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
