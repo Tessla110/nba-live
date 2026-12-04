@@ -1,8 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="注意事项" tvg-logo="https://cdn.jsdelivr.net/gh/jkwu5472/first/notice.jpg" group-title="注意事项",注意事项
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="巴斯克尼亚 vs 特拉维夫马卡比|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/5e722af9ec414d9925470ff6a845a069.png" group-title="篮球",巴斯克尼亚 vs 特拉维夫马卡比|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="斯波蒂瓦女篮 vs 吉姆纳斯蒂卡女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/5f61d2dfb655891b60178d146e5a43bb.png" group-title="篮球",斯波蒂瓦女篮 vs 吉姆纳斯蒂卡女篮|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="费罗LDD vs 奇维尔科LDD|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/471089aa5c62cabd027eeee9ea168ba9.png" group-title="篮球",费罗LDD vs 奇维尔科LDD|完场
@@ -21,11 +19,13 @@ https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="佛蒙特大学 vs 普林斯顿大学|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/ne89b1a0484474756c07c37c48586d6b3.png" group-title="篮球",佛蒙特大学 vs 普林斯顿大学|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="印第安纳大学 vs 西伊利诺大学|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/05c9d5f1c6a51d6756938563c42b65b7.png" group-title="篮球",印第安纳大学 vs 西伊利诺大学|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3952382.m3u8?auth_key=1796345453-0-0-9f968cd464e229bdf1890d9d9007fc59
+#EXTINF:-1 tvg-name="印第安纳大学 vs 西伊利诺大学|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/05c9d5f1c6a51d6756938563c42b65b7.png" group-title="篮球",印第安纳大学 vs 西伊利诺大学|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="华尔迪维亚 vs 蒙特港|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/d44e0123457b50f0a7c1d5ae59980812.png" group-title="篮球",华尔迪维亚 vs 蒙特港|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3960725.m3u8?auth_key=1796345453-0-0-46ca6bd7724888820eb850c91eeead0d
+https://pullgz721.qmuiw.com/live/sd-2-3960725.m3u8?auth_key=1796346584-0-0-3118599c3ca185d56f7f6b2ce805a1c1
 #EXTINF:-1 tvg-name="卡瓜斯女篮 vs 伊萨贝拉女篮|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/e4e047923495423999a92ea858f8366b.png" group-title="篮球",卡瓜斯女篮 vs 伊萨贝拉女篮|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3962409.m3u8?auth_key=1796345453-0-0-43f1549bf2c9a2c2d9d1300864188d9a
+https://pullgz721.qmuiw.com/live/sd-2-3962409.m3u8?auth_key=1796346584-0-0-224589a883aeef5618b4208ac02ed0f0
+#EXTINF:-1 tvg-name="阿雷迪卡 vs 德丰索体育|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/16f23f1f8a0ca36a99bb6ecf435c0a46.png" group-title="篮球",阿雷迪卡 vs 德丰索体育|视频直播
+https://pullgz721.qmuiw.com/live/sd-2-3961966.m3u8?auth_key=1796346584-0-0-a9f1ebde0c0c9622564173830f94cf66
 #EXTINF:-1 tvg-name="ESPN 2 (美国)" tvg-logo="https://i.imgur.com/00tsvjE.png" group-title="体育频道",ESPN 2 (美国)
 http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
