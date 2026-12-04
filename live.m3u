@@ -22,10 +22,14 @@ https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="印第安纳大学 vs 西伊利诺大学|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/05c9d5f1c6a51d6756938563c42b65b7.png" group-title="篮球",印第安纳大学 vs 西伊利诺大学|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="华尔迪维亚 vs 蒙特港|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/d44e0123457b50f0a7c1d5ae59980812.png" group-title="篮球",华尔迪维亚 vs 蒙特港|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3960725.m3u8?auth_key=1796346584-0-0-3118599c3ca185d56f7f6b2ce805a1c1
+https://pullgz721.qmuiw.com/live/sd-2-3960725.m3u8?auth_key=1796346861-0-0-01130d89bf0c31947509c637939af20d
+#EXTINF:-1 tvg-name="努蒂科女篮 vs 奥布拉斯女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/a7785145009b1359a0162a405a0f0f87.png" group-title="篮球",努蒂科女篮 vs 奥布拉斯女篮|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="卡瓜斯女篮 vs 伊萨贝拉女篮|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/e4e047923495423999a92ea858f8366b.png" group-title="篮球",卡瓜斯女篮 vs 伊萨贝拉女篮|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3962409.m3u8?auth_key=1796346584-0-0-224589a883aeef5618b4208ac02ed0f0
+https://pullgz721.qmuiw.com/live/sd-2-3962409.m3u8?auth_key=1796346861-0-0-939edc728b3938a566cd7446ed0ff2f4
 #EXTINF:-1 tvg-name="阿雷迪卡 vs 德丰索体育|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/16f23f1f8a0ca36a99bb6ecf435c0a46.png" group-title="篮球",阿雷迪卡 vs 德丰索体育|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3961966.m3u8?auth_key=1796346584-0-0-a9f1ebde0c0c9622564173830f94cf66
+https://pullgz721.qmuiw.com/live/sd-2-3961966.m3u8?auth_key=1796346861-0-0-593883efec2088728d8bb15661f7d3fe
+#EXTINF:-1 tvg-name="热火 vs 奇才|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/ff7ccef6a6b79c6417ee8367946b0aec.png" group-title="NBA",热火 vs 奇才|视频直播
+https://pullgz721.qmuiw.com/live/hd-zh-2-3931779.m3u8?auth_key=1796346861-0-0-8f8565820d777b00eb8063ea3bc43f64
 #EXTINF:-1 tvg-name="ESPN 2 (美国)" tvg-logo="https://i.imgur.com/00tsvjE.png" group-title="体育频道",ESPN 2 (美国)
 http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
