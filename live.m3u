@@ -3,7 +3,13 @@
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="纳迪姆苏伊德学院 vs 贺米尼门|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/eb20f5f8234bd7a87cf32abe7e662e64.png" group-title="篮球",纳迪姆苏伊德学院 vs 贺米尼门|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="USM阿尔及尔女篮 vs 塞提夫女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/483263356dc80a9662a37678b0bd6ca0.png" group-title="篮球",USM阿尔及尔女篮 vs 塞提夫女篮|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="克恩BC vs 全明星区 V U19|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/e7ccf55e0a9d7f712f18055ccc115812.png" group-title="篮球",克恩BC vs 全明星区 V U19|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="乌法 vs 马钢城冶金|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/f543e2984c94dacf868dd4d86b8fe764.png" group-title="篮球",乌法 vs 马钢城冶金|视频直播
+https://pullgz721.qmuiw.com/live/sd-2-3939678.m3u8?auth_key=1796399492-0-0-c700cceeeee480c7cf1cf6e980e17c64
+#EXTINF:-1 tvg-name="乌拉尔马什 vs 莫斯科中央陆军|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/f700410a0fbec2b3843c995d0a9bd0e0.png" group-title="篮球",乌拉尔马什 vs 莫斯科中央陆军|视频直播
+https://pullgz721.qmuiw.com/live/sd-2-3936442.m3u8?auth_key=1796399492-0-0-3e9533981b8799746dbc720c0fd83c44
 #EXTINF:-1 tvg-name="ESPN 2 (美国)" tvg-logo="https://i.imgur.com/00tsvjE.png" group-title="体育频道",ESPN 2 (美国)
 http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
