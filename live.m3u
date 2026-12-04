@@ -11,9 +11,11 @@ https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="乌拉尔马什 vs 莫斯科中央陆军|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/f700410a0fbec2b3843c995d0a9bd0e0.png" group-title="篮球",乌拉尔马什 vs 莫斯科中央陆军|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="巴统RSU vs 奥比|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/e7ef5a973c42b8018f480c6477b70209.png" group-title="篮球",巴统RSU vs 奥比|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3962412.m3u8?auth_key=1796401692-0-0-8cb45ff1947ffa690c86fe2fbb8fd804
+#EXTINF:-1 tvg-name="巴统RSU vs 奥比|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/e7ef5a973c42b8018f480c6477b70209.png" group-title="篮球",巴统RSU vs 奥比|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="阿维奥体育竞技 vs 创世纪SC|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/7dc11366d0194a7c946052fa025af5bf.png" group-title="篮球",阿维奥体育竞技 vs 创世纪SC|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="阿尔赖扬 vs 科赫|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/05e3f7ac7ce8b3e8f6c1b258f2ca06a2.png" group-title="篮球",阿尔赖扬 vs 科赫|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="ESPN 2 (美国)" tvg-logo="https://i.imgur.com/00tsvjE.png" group-title="体育频道",ESPN 2 (美国)
 http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
