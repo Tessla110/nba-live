@@ -1,23 +1,33 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="注意事项" tvg-logo="https://cdn.jsdelivr.net/gh/jkwu5472/first/notice.jpg" group-title="注意事项",注意事项
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="伊拉瓦拉老鹰 vs 悉尼国王|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/4eceaeddae174577aa2aed681907c7f7.png" group-title="篮球",伊拉瓦拉老鹰 vs 悉尼国王|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="台钢科技大学 vs 虎尾科大|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/f59b3dac74b44080ab6f607e99dea049.png" group-title="篮球",台钢科技大学 vs 虎尾科大|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="山东高速后备队 vs 山西汾酒后备队|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/f5c33b3c7e6fbce23f5c53c409039877.png" group-title="篮球",山东高速后备队 vs 山西汾酒后备队|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="天津荣钢后备队 vs 北京首钢后备队|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/e277a5f5e5ec7b202a5baf68bfd347cf.png" group-title="篮球",天津荣钢后备队 vs 北京首钢后备队|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="基尼巴国王 vs 菲律宾电信TNT|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/909f0e233a28befd3f96dcf1cc4d0b80.png" group-title="篮球",基尼巴国王 vs 菲律宾电信TNT|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3960513.m3u8?auth_key=1796381589-0-0-8eedec0b636f8d32ab50240d7e678cdf
+#EXTINF:-1 tvg-name="基尼巴国王 vs 菲律宾电信TNT|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/909f0e233a28befd3f96dcf1cc4d0b80.png" group-title="篮球",基尼巴国王 vs 菲律宾电信TNT|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="龙仁三星女篮 vs 友利银行女篮|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/f32dc2e6652e5866f55f47e4d9318bf1.png" group-title="篮球",龙仁三星女篮 vs 友利银行女篮|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3946132.m3u8?auth_key=1796381589-0-0-d5e015540f0eb9d62c791d6a2c5ba9bf
+https://pullgz721.qmuiw.com/live/sd-2-3946132.m3u8?auth_key=1796384544-0-0-13a67800a42d20150eab3608456d3e51
 #EXTINF:-1 tvg-name="水原KT音速弹 vs 蔚山现代太阳神|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/624b1a84ff50919f44835640108bdd42.png" group-title="篮球",水原KT音速弹 vs 蔚山现代太阳神|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3933706.m3u8?auth_key=1796381589-0-0-6947c61af8ce6619972be9f411ff8071
+https://pullgz721.qmuiw.com/live/sd-2-3933706.m3u8?auth_key=1796384544-0-0-3913d0940f0a60d3cfe40022562903e8
 #EXTINF:-1 tvg-name="珀斯山猫女篮 vs 悉尼火焰女篮|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/1813b3b36d7d59bc02b28035db7aed23.png" group-title="篮球",珀斯山猫女篮 vs 悉尼火焰女篮|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3925799.m3u8?auth_key=1796381589-0-0-463490f7671c59f55633327a9d682aa6
+https://pullgz721.qmuiw.com/live/sd-2-3925799.m3u8?auth_key=1796384544-0-0-803a6927becaf843f2944e99a3aec566
 #EXTINF:-1 tvg-name="釜山宙斯盾 vs 首尔三星雷电|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/0add24fc964de3ea25e83417aa301f81.png" group-title="篮球",釜山宙斯盾 vs 首尔三星雷电|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3933893.m3u8?auth_key=1796381589-0-0-ef5fd81f2c7633dc3df1c55562fca7ca
+https://pullgz721.qmuiw.com/live/sd-2-3933893.m3u8?auth_key=1796384544-0-0-362bedb7b7b8b4ecbd750237df2d185e
+#EXTINF:-1 tvg-name="卡夫卡西亚 vs VSA|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/294fc9e411af45771cd0d1447cd71fc6.png" group-title="篮球",卡夫卡西亚 vs VSA|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="浙江稠州银行后备队 vs 浙江浙商证券后备队|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/8f0100ab7a9982b83311a38d9bc4386b.png" group-title="篮球",浙江稠州银行后备队 vs 浙江浙商证券后备队|视频直播
+https://pullgz721.qmuiw.com/live/sd-2-3962816.m3u8?auth_key=1796384544-0-0-49f436cce547ff41ece14908368e1af9
+#EXTINF:-1 tvg-name="名古屋钻石海豚 vs 长崎维尔卡|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/5701c1bc70a4cd2a8f2fe9f3ffc72904.png" group-title="篮球",名古屋钻石海豚 vs 长崎维尔卡|视频直播
+https://pullgz721.qmuiw.com/live/sd-2-3934145.m3u8?auth_key=1796384544-0-0-e995344e8e02bd9ea01234570e6c8e60
+#EXTINF:-1 tvg-name="横滨海盗 vs 岛根魔术|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/0a84ca1946994fa91f8c159bf040b54f.png" group-title="篮球",横滨海盗 vs 岛根魔术|视频直播
+https://pullgz721.qmuiw.com/live/sd-2-3934414.m3u8?auth_key=1796384544-0-0-9450b8e88909b551a8c1e4d0b53eadae
+#EXTINF:-1 tvg-name="滋贺湖 vs 东京电击|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/e9733af4efbd74a471741f187f60a216.png" group-title="篮球",滋贺湖 vs 东京电击|视频直播
+https://pullgz721.qmuiw.com/live/sd-2-3934562.m3u8?auth_key=1796384544-0-0-e3d24c0091327d48e31ae49254835a44
+#EXTINF:-1 tvg-name="佐贺气球人 vs 富山松鸡|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/4c8413136eb5016607ee093a802f90c3.png" group-title="篮球",佐贺气球人 vs 富山松鸡|视频直播
+https://pullgz721.qmuiw.com/live/sd-2-3935366.m3u8?auth_key=1796384544-0-0-bc367d8582d499e0cac6c84009f14ec9
 #EXTINF:-1 tvg-name="ESPN 2 (美国)" tvg-logo="https://i.imgur.com/00tsvjE.png" group-title="体育频道",ESPN 2 (美国)
 http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
