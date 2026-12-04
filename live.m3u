@@ -1,25 +1,15 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="注意事项" tvg-logo="https://cdn.jsdelivr.net/gh/jkwu5472/first/notice.jpg" group-title="注意事项",注意事项
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="USM阿尔及尔女篮 vs 塞提夫女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/483263356dc80a9662a37678b0bd6ca0.png" group-title="篮球",USM阿尔及尔女篮 vs 塞提夫女篮|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="马库卢索 vs FD宽扎河|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/8c2c3101b3704d349ee8e556936f6e9c.png" group-title="篮球",马库卢索 vs FD宽扎河|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="克恩BC vs 全明星区 V U19|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/e7ccf55e0a9d7f712f18055ccc115812.png" group-title="篮球",克恩BC vs 全明星区 V U19|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="乌法 vs 马钢城冶金|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/f543e2984c94dacf868dd4d86b8fe764.png" group-title="篮球",乌法 vs 马钢城冶金|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="乌拉尔马什 vs 莫斯科中央陆军|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/f700410a0fbec2b3843c995d0a9bd0e0.png" group-title="篮球",乌拉尔马什 vs 莫斯科中央陆军|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="巴统RSU vs 奥比|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/e7ef5a973c42b8018f480c6477b70209.png" group-title="篮球",巴统RSU vs 奥比|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="阿维奥体育竞技 vs 创世纪SC|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/7dc11366d0194a7c946052fa025af5bf.png" group-title="篮球",阿维奥体育竞技 vs 创世纪SC|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="尼古拉耶夫尼科 vs 哈尔基夫斯基|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/8368377badf2005841d00450be748046.png" group-title="篮球",尼古拉耶夫尼科 vs 哈尔基夫斯基|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="盖拉多女篮 vs 费内巴切发展女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/2d4a6ded31833cfa6daebae65c992901.png" group-title="篮球",盖拉多女篮 vs 费内巴切发展女篮|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="阿尔赖扬 vs 科赫|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/05e3f7ac7ce8b3e8f6c1b258f2ca06a2.png" group-title="篮球",阿尔赖扬 vs 科赫|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="莫斯科中央陆军B队 vs 格罗兹尼迪纳摩|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/81573b5cd5d783d0f04f47991fdc5967.png" group-title="篮球",莫斯科中央陆军B队 vs 格罗兹尼迪纳摩|视频直播
+https://pullgz721.qmuiw.com/live/sd-2-3939782.m3u8?auth_key=1796404023-0-0-0f08e376132c2bd68513b2b030894928
+#EXTINF:-1 tvg-name="希姆基 vs 新西伯利亚|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/f35be5880daf35e0ba3057b7b0893de7.png" group-title="篮球",希姆基 vs 新西伯利亚|视频直播
+https://pullgz721.qmuiw.com/live/sd-2-3939559.m3u8?auth_key=1796404023-0-0-54e10620feda6f104352f07d6e579e6f
 #EXTINF:-1 tvg-name="ESPN 2 (美国)" tvg-logo="https://i.imgur.com/00tsvjE.png" group-title="体育频道",ESPN 2 (美国)
 http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
