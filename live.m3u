@@ -1,9 +1,17 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="注意事项" tvg-logo="https://cdn.jsdelivr.net/gh/jkwu5472/first/notice.jpg" group-title="注意事项",注意事项
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="希姆基 vs 新西伯利亚|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/f35be5880daf35e0ba3057b7b0893de7.png" group-title="篮球",希姆基 vs 新西伯利亚|完场
+#EXTINF:-1 tvg-name="自由队 vs BBK拉德尼基|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/1f1509926a9ed72933226f13fc03a51e.png" group-title="篮球",自由队 vs BBK拉德尼基|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="利马帕 vs 基辅|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/8ef22c3005f5b4bb8efda8eff5aafdca.png" group-title="篮球",利马帕 vs 基辅|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="KTP vs 野牛|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/db983af638e386651ebdd1f5f5ad866f.png" group-title="篮球",KTP vs 野牛|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="浦湖 vs 图伦NMKY|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/dbe41d8bbf1be42534ffa425d90c30e9.png" group-title="篮球",浦湖 vs 图伦NMKY|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="BC诺基亚 vs 帕朱拉蒂|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/028f59ce6bbde16ae96a3e1894041fbf.png" group-title="篮球",BC诺基亚 vs 帕朱拉蒂|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="贝西克塔斯 vs 帕纳辛纳科斯|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/94dada68497d1016c38eb742c5040164.png" group-title="篮球",贝西克塔斯 vs 帕纳辛纳科斯|视频直播
+https://pullgz721.qmuiw.com/live/sd-2-3926615.m3u8?auth_key=1796408038-0-0-f4f2f7fcd64d73c64556c96cc0e6ca2c
 #EXTINF:-1 tvg-name="ESPN 2 (美国)" tvg-logo="https://i.imgur.com/00tsvjE.png" group-title="体育频道",ESPN 2 (美国)
 http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
