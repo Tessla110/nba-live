@@ -1,20 +1,8 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="注意事项" tvg-logo="https://cdn.jsdelivr.net/gh/jkwu5472/first/notice.jpg" group-title="注意事项",注意事项
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="华沙莱吉亚 vs 阿迪高|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/24cba276880b49388d3bd24a3a3c738b.png" group-title="篮球",华沙莱吉亚 vs 阿迪高|完场
+#EXTINF:-1 tvg-name="维也纳篮球会 vs SC德尔比|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/fce0c361078dc7632386f2abb5e22e9e.png" group-title="篮球",维也纳篮球会 vs SC德尔比|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="弗加尼尔 vs 斯内费尔|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/349b9fe9ae4dfa63fbea3d000e52f26f.png" group-title="篮球",弗加尼尔 vs 斯内费尔|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="贝雷达比历克 vs 托尔|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/n3c83d9ab4ae92bf2867f2c99bec69961.png" group-title="篮球",贝雷达比历克 vs 托尔|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="圣夏蒙 vs 艾克斯|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/5f2b00b88f6283c2890bcee7776f6568.png" group-title="篮球",圣夏蒙 vs 艾克斯|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="莱切斯特 vs 谢菲尔德|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/d10a24b6f62c615f209bce431d5bad4c.png" group-title="篮球",莱切斯特 vs 谢菲尔德|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="喀里多尼亚角斗士 vs 曼彻斯特篮球|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/f1f8fef6420cbfd7dcc177f9c0ef12a2.png" group-title="篮球",喀里多尼亚角斗士 vs 曼彻斯特篮球|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="维也纳篮球会 vs SC德尔比|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/fce0c361078dc7632386f2abb5e22e9e.png" group-title="篮球",维也纳篮球会 vs SC德尔比|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3942637.m3u8?auth_key=1796419742-0-0-1b119958ecb896402fa7a21bd4de001f
 #EXTINF:-1 tvg-name="布鲁塞尔阿托亚 vs 格罗宁根|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/cff2f99d9e49d9b536c61ef6852f40f4.png" group-title="篮球",布鲁塞尔阿托亚 vs 格罗宁根|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="列日 vs 莱登|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/90460ba6f7bcf042726d1c3825eddfb4.jpg" group-title="篮球",列日 vs 莱登|完场
