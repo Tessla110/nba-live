@@ -1,8 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="注意事项" tvg-logo="https://cdn.jsdelivr.net/gh/jkwu5472/first/notice.jpg" group-title="注意事项",注意事项
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="撕裂之城混音 vs 山谷太阳|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/c1c79638523de158f39a86a16196279f.png" group-title="NBA",撕裂之城混音 vs 山谷太阳|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="威斯康星密尔沃基大学 vs 莱特州立大学|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/539cb7c88f8e501fad14df662ba6ec4d.png" group-title="篮球",威斯康星密尔沃基大学 vs 莱特州立大学|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="北达科他州立大学 vs 加州大学戴维斯分校|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/6467663fcb634f6b9987526c331abe65.png" group-title="篮球",北达科他州立大学 vs 加州大学戴维斯分校|完场
@@ -36,9 +34,9 @@ https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="塞文 vs 西区活塞队|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/6981b4126b25bcd035fb576add7a5c77.png" group-title="篮球",塞文 vs 西区活塞队|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="高雄师大 vs 中信学院|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/7e28581ee97566ff1f588129ad5005a1.png" group-title="篮球",高雄师大 vs 中信学院|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3960869.m3u8?auth_key=1796357215-0-0-e60fd12beeb303087029b950eadb7a62
+https://pullgz721.qmuiw.com/live/sd-2-3960869.m3u8?auth_key=1796357236-0-0-cccee7aeff22aaf11deed91aaf997f44
 #EXTINF:-1 tvg-name="开拓者 vs 爵士|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/4512175b1415f69816e816160093bcc0.png" group-title="NBA",开拓者 vs 爵士|视频直播
-https://pullgz721.qmuiw.com/live/hd-zh-2-3931782.m3u8?auth_key=1796357215-0-0-0d959658a23278b17554bb897819705e
+https://pullgz721.qmuiw.com/live/hd-zh-2-3931782.m3u8?auth_key=1796357236-0-0-2c8a36ade7cb5eb39569d3eda69f8ca6
 #EXTINF:-1 tvg-name="台北市立大学 vs 辅仁大学|未开赛" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/a9bbcb9cf6561d99fac83bab90fc10d4.png" group-title="篮球",台北市立大学 vs 辅仁大学|未开赛
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="ESPN 2 (美国)" tvg-logo="https://i.imgur.com/00tsvjE.png" group-title="体育频道",ESPN 2 (美国)
