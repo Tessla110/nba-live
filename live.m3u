@@ -1,6 +1,8 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="注意事项" tvg-logo="https://cdn.jsdelivr.net/gh/jkwu5472/first/notice.jpg" group-title="注意事项",注意事项
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="基皮纳 vs 洪卡|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/8870ca8f630b84da8768f51e4bb4f315.png" group-title="篮球",基皮纳 vs 洪卡|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="KTP vs 野牛|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/db983af638e386651ebdd1f5f5ad866f.png" group-title="篮球",KTP vs 野牛|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="科布拉特 vs AC奥卢|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/64cdb33c6c443f72242eca31df16ba19.png" group-title="篮球",科布拉特 vs AC奥卢|完场
@@ -14,6 +16,6 @@ https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="乌拉篮球队 vs 卡塔亚篮球|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/731eb21ac4024c709846ff3143d87a32.png" group-title="篮球",乌拉篮球队 vs 卡塔亚篮球|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="贝西克塔斯 vs 帕纳辛纳科斯|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/94dada68497d1016c38eb742c5040164.png" group-title="篮球",贝西克塔斯 vs 帕纳辛纳科斯|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3926615.m3u8?auth_key=1796408899-0-0-5643e6f2c78adf6529729d5f38da15e2
+https://pullgz721.qmuiw.com/live/sd-2-3926615.m3u8?auth_key=1796409192-0-0-4acfd71fe77f9c7a87fbbb0f1bd46295
 #EXTINF:-1 tvg-name="ESPN 2 (美国)" tvg-logo="https://i.imgur.com/00tsvjE.png" group-title="体育频道",ESPN 2 (美国)
 http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
