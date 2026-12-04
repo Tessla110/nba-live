@@ -1,8 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="注意事项" tvg-logo="https://cdn.jsdelivr.net/gh/jkwu5472/first/notice.jpg" group-title="注意事项",注意事项
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="纳迪姆苏伊德学院 vs 贺米尼门|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/eb20f5f8234bd7a87cf32abe7e662e64.png" group-title="篮球",纳迪姆苏伊德学院 vs 贺米尼门|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="USM阿尔及尔女篮 vs 塞提夫女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/483263356dc80a9662a37678b0bd6ca0.png" group-title="篮球",USM阿尔及尔女篮 vs 塞提夫女篮|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="马库卢索 vs FD宽扎河|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/8c2c3101b3704d349ee8e556936f6e9c.png" group-title="篮球",马库卢索 vs FD宽扎河|完场
@@ -11,9 +9,11 @@ https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="乌法 vs 马钢城冶金|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/f543e2984c94dacf868dd4d86b8fe764.png" group-title="篮球",乌法 vs 马钢城冶金|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="乌拉尔马什 vs 莫斯科中央陆军|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/f700410a0fbec2b3843c995d0a9bd0e0.png" group-title="篮球",乌拉尔马什 vs 莫斯科中央陆军|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3936442.m3u8?auth_key=1796400729-0-0-dfb8be62e5f71b4a9568e1512bd617c2
+#EXTINF:-1 tvg-name="乌拉尔马什 vs 莫斯科中央陆军|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/f700410a0fbec2b3843c995d0a9bd0e0.png" group-title="篮球",乌拉尔马什 vs 莫斯科中央陆军|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="巴统RSU vs 奥比|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/e7ef5a973c42b8018f480c6477b70209.png" group-title="篮球",巴统RSU vs 奥比|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3962412.m3u8?auth_key=1796400729-0-0-b2ee5bac5e73d75f694e524c49ea9843
+https://pullgz721.qmuiw.com/live/sd-2-3962412.m3u8?auth_key=1796401660-0-0-2e4fbf402bf0f03e12732845d27cf89b
+#EXTINF:-1 tvg-name="阿维奥体育竞技 vs 创世纪SC|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/7dc11366d0194a7c946052fa025af5bf.png" group-title="篮球",阿维奥体育竞技 vs 创世纪SC|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="ESPN 2 (美国)" tvg-logo="https://i.imgur.com/00tsvjE.png" group-title="体育频道",ESPN 2 (美国)
 http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
