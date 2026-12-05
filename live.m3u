@@ -1,7 +1,15 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="注意事项" tvg-logo="https://cdn.jsdelivr.net/gh/jkwu5472/first/notice.jpg" group-title="注意事项",注意事项
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="勒芒U21 vs 罗阿讷 U21|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/532523b907cfff62f85c97024bae118c.png" group-title="篮球",勒芒U21 vs 罗阿讷 U21|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="维图斯卡利亚里女篮 vs 乌斯马特女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/e79353079168f85dc6cf51dbb95f0574.png" group-title="篮球",维图斯卡利亚里女篮 vs 乌斯马特女篮|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="贝拉姆帕萨 vs 科尼亚格利西姆|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/bb5d3885eca626e85959c7820226850f.png" group-title="篮球",贝拉姆帕萨 vs 科尼亚格利西姆|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="南泰利耶女篮 vs 奥斯特桑女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/374cf862dde5dc3d45ea7d85e46a4cd6.png" group-title="篮球",南泰利耶女篮 vs 奥斯特桑女篮|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="候格斯堡女篮 vs 奥斯女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/06f56e296489152d7eb01511bd957c0a.png" group-title="篮球",候格斯堡女篮 vs 奥斯女篮|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="ESPN 2 (美国)" tvg-logo="https://i.imgur.com/00tsvjE.png" group-title="体育频道",ESPN 2 (美国)
 http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
