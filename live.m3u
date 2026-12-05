@@ -13,15 +13,17 @@ https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="沙格斯贝鲁特 vs 安托万|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/3d1d5edd9585e63073428f986348e21e.png" group-title="篮球",沙格斯贝鲁特 vs 安托万|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="帕夫尼富尔戈 vs 菲奥伦佐拉1972|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/eb29073c31353aa71d3ad381d8fdc3e8.jpg" group-title="篮球",帕夫尼富尔戈 vs 菲奥伦佐拉1972|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="罗马维尔图斯 vs PSA卡索里亚|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/a1d7526a66807a68240961759a43a5ea.png" group-title="篮球",罗马维尔图斯 vs PSA卡索里亚|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="萨拉戈萨 vs 卢戈|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/241ca31f3707964fa08cbe21d960ffaf.png" group-title="篮球",萨拉戈萨 vs 卢戈|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3932958.m3u8?auth_key=1796507083-0-0-642d19657c3921b994046247e827a10a
-#EXTINF:-1 tvg-name="北伊利诺大学 vs 威斯康星密尔沃基大学|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/dc63c460d0a242ee9e4a8f957652b09d.png" group-title="篮球",北伊利诺大学 vs 威斯康星密尔沃基大学|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3952070.m3u8?auth_key=1796507083-0-0-dccc0f04e4591bdb80160e5ecfe9e252
+https://pullgz721.qmuiw.com/live/sd-2-3932958.m3u8?auth_key=1796507391-0-0-6b2281ffb408e4aacdaf5c678ac90c78
+#EXTINF:-1 tvg-name="北伊利诺大学 vs 威斯康星密尔沃基大学|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/dc63c460d0a242ee9e4a8f957652b09d.png" group-title="篮球",北伊利诺大学 vs 威斯康星密尔沃基大学|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="匹兹堡大学 vs 塔尔顿州立大学|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/n1466a11dbb0ea749d117f971b03ebc2a.png" group-title="篮球",匹兹堡大学 vs 塔尔顿州立大学|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3952697.m3u8?auth_key=1796507083-0-0-6fc7afd37c914343a215f9dd2643aadc
+https://pullgz721.qmuiw.com/live/sd-2-3952697.m3u8?auth_key=1796507391-0-0-02058189034aaaae3e0b4a16481344e4
 #EXTINF:-1 tvg-name="杰克森维尔 vs 佛罗里达国际大学|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/43bcec9f3968433baf78b1a8649ea3d6.png" group-title="篮球",杰克森维尔 vs 佛罗里达国际大学|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3953142.m3u8?auth_key=1796507083-0-0-a64a11420f64f3bddc86c50fa5e35c0a
+https://pullgz721.qmuiw.com/live/sd-2-3953142.m3u8?auth_key=1796507391-0-0-fb75bd298cbed833f06cfc339d5b1658
 #EXTINF:-1 tvg-name="ESPN 2 (美国)" tvg-logo="https://i.imgur.com/00tsvjE.png" group-title="体育频道",ESPN 2 (美国)
 http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
