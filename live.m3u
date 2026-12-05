@@ -1,9 +1,15 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="注意事项" tvg-logo="https://cdn.jsdelivr.net/gh/jkwu5472/first/notice.jpg" group-title="注意事项",注意事项
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="布尔汉尼耶 vs 梅尔辛女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/a1e718599e87c91b36dc0f91e0b3593d.png" group-title="篮球",布尔汉尼耶 vs 梅尔辛女篮|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="布拉扎克U21 vs 南锡U21|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/66c0e3cb1cdc4ead89adce4662f217a7.png" group-title="篮球",布拉扎克U21 vs 南锡U21|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="加的夫弓箭手女篮 vs 纽卡斯尔老鹰女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/ab638da19e1a8dd2e17e04377393f0ba.png" group-title="篮球",加的夫弓箭手女篮 vs 纽卡斯尔老鹰女篮|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="哈丁格 vs 欧斯|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/006883b0c57ecc19f984fcd8b3a272f7.png" group-title="篮球",哈丁格 vs 欧斯|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="阿玛格女篮 vs 阿比霍治女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/4632a4c126ef31645ad847b24437ea79.png" group-title="篮球",阿玛格女篮 vs 阿比霍治女篮|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="切迪奥斯曼 vs 切克梅杰|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/071adc8252080a140f7d93eb5e30271b.png" group-title="篮球",切迪奥斯曼 vs 切克梅杰|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="ESPN 2 (美国)" tvg-logo="https://i.imgur.com/00tsvjE.png" group-title="体育频道",ESPN 2 (美国)
 http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
