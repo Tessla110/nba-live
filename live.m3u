@@ -1,17 +1,25 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="注意事项" tvg-logo="https://cdn.jsdelivr.net/gh/jkwu5472/first/notice.jpg" group-title="注意事项",注意事项
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="申丘尔KK vs 拉加斯加|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/4b6b98d2ca6a463593c6ed3db5e5c1f9.png" group-title="篮球",申丘尔KK vs 拉加斯加|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="普利女篮 vs 赫利俄斯女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/7848f732d9e61c69b142f0eabe00bcc2.png" group-title="篮球",普利女篮 vs 赫利俄斯女篮|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="博拉茨泽姆 vs 马塔拉奇|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/448a8b0ed9deb27d15e825f5a16ae20c.png" group-title="篮球",博拉茨泽姆 vs 马塔拉奇|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="圣昆廷 vs 南泰尔|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/b755dd43f8f148cefca4e151bdebea2d.png" group-title="篮球",圣昆廷 vs 南泰尔|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3941661.m3u8?auth_key=1796495899-0-0-b2adaef782059cc5f55d9ee80bdc45c7
+https://pullgz721.qmuiw.com/live/sd-2-3941661.m3u8?auth_key=1796496217-0-0-7377cd6559aa1aace0c4003ac2b5032c
 #EXTINF:-1 tvg-name="茨里克韦尼察 vs 里博拉卡斯特莱|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/d50ee7e1858a6048da550c94f76a1461.png" group-title="篮球",茨里克韦尼察 vs 里博拉卡斯特莱|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="蒙蒂霍巴女篮 vs 西梅克B队女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/e063bbd49c115bd51636969e445822ee.png" group-title="篮球",蒙蒂霍巴女篮 vs 西梅克B队女篮|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="联合拉沃里维埃拉 vs 瑞士中央篮球|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/7d650aba808d0ef0780de3409dc86c31.png" group-title="篮球",联合拉沃里维埃拉 vs 瑞士中央篮球|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="贝尔格莱德游击女篮 vs 塞尔维亚尼巴​​克女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/fe6b1d9fb49d87cfc467caf548b93a04.png" group-title="篮球",贝尔格莱德游击女篮 vs 塞尔维亚尼巴​​克女篮|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="乔瓦尼女篮 vs 马特利卡女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/2014ff216c0783b291a0292d7ae83e8a.png" group-title="篮球",乔瓦尼女篮 vs 马特利卡女篮|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="米尔顿凯恩斯开拓者 vs 约克郡巨龙|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/717862ddf3f2092679b89ad467aa5bdb.png" group-title="篮球",米尔顿凯恩斯开拓者 vs 约克郡巨龙|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="莱里达 vs 特内里费|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/e0b15f90259e2300322b76c434ef1649.png" group-title="篮球",莱里达 vs 特内里费|视频直播
+https://pullgz721.qmuiw.com/live/sd-2-3932897.m3u8?auth_key=1796496217-0-0-71a770f65bbf8381790901f6f44c22fa
 #EXTINF:-1 tvg-name="ESPN 2 (美国)" tvg-logo="https://i.imgur.com/00tsvjE.png" group-title="体育频道",ESPN 2 (美国)
 http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
