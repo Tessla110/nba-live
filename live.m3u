@@ -1,8 +1,8 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="注意事项" tvg-logo="https://cdn.jsdelivr.net/gh/jkwu5472/first/notice.jpg" group-title="注意事项",注意事项
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="埃森勒 vs 皮纳尔|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/aaf7d289e9c8bf71d7df7b89edcd2c03.png" group-title="篮球",埃森勒 vs 皮纳尔|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3929952.m3u8?auth_key=1796472738-0-0-966b9f22f39de82ae1dbe2149f1e6732
+#EXTINF:-1 tvg-name="埃森勒 vs 皮纳尔|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/aaf7d289e9c8bf71d7df7b89edcd2c03.png" group-title="篮球",埃森勒 vs 皮纳尔|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="格罗德诺 vs 戈梅尔|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/9f5be41d73956fbfee470ca8a41da345.png" group-title="篮球",格罗德诺 vs 戈梅尔|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="恩科米 vs 尼科西亚哈普尔|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/de5c7612f71d950431f6fa77af34a747.png" group-title="篮球",恩科米 vs 尼科西亚哈普尔|完场
