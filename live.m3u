@@ -5,6 +5,8 @@ https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="路易斯罗马 vs 法恩扎|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/3f2ba126636e5f64db029a93eb0fb80c.png" group-title="篮球",路易斯罗马 vs 法恩扎|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="切德瓦达 vs 戈里察|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/8e2a4b6f347d8102dddfc997acbef64e.png" group-title="篮球",切德瓦达 vs 戈里察|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="迈亚 vs 科英布拉大学|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/c613e88049ba2be74e0b35198ba023b2.png" group-title="篮球",迈亚 vs 科英布拉大学|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="维勒卡尼女篮 vs 大加那利岛B队女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/a42e07804ccb01eff76dd1252919146f.png" group-title="篮球",维勒卡尼女篮 vs 大加那利岛B队女篮|完场
@@ -12,6 +14,8 @@ https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="梅利拉萨勒女篮 vs Al卡泽尔女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/a41f7a4e0f59ded0b0705b4749d4896f.png" group-title="篮球",梅利拉萨勒女篮 vs Al卡泽尔女篮|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="索斯诺维茨 vs 瑞索维亚B队|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/2e133c58b6314e239b435d17104968aa.png" group-title="篮球",索斯诺维茨 vs 瑞索维亚B队|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="科英布罗斯女篮 vs 埃沃拉女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/4b82b0717e7349f8b68d5a414faf8c09.png" group-title="篮球",科英布罗斯女篮 vs 埃沃拉女篮|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="ESPN 2 (美国)" tvg-logo="https://i.imgur.com/00tsvjE.png" group-title="体育频道",ESPN 2 (美国)
 http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
