@@ -7,5 +7,7 @@ https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="TFT斯科普里 vs 比拿斯卡|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/a1389abc3079edebf8663f830b36a769.png" group-title="篮球",TFT斯科普里 vs 比拿斯卡|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="维耶 vs 兰达斯|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/9349f07dea6b453eb8a5782779e23533.png" group-title="篮球",维耶 vs 兰达斯|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="ESPN 2 (美国)" tvg-logo="https://i.imgur.com/00tsvjE.png" group-title="体育频道",ESPN 2 (美国)
 http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
