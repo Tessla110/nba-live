@@ -9,12 +9,14 @@ https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="布里斯托尔飓风 vs 沃京迅雷|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/c0239373c97eaf3e512293a55429ad2a.png" group-title="篮球",布里斯托尔飓风 vs 沃京迅雷|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="BBA哈根 vs BSW斯希斯|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/eabac7e4f907c4cf3fc4150fd68ec9b7.png" group-title="篮球",BBA哈根 vs BSW斯希斯|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="En施韦尔姆篮球 vs SG布伦瑞克|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/ccc7a66939ddfa0114bed3e9311f31cb.png" group-title="篮球",En施韦尔姆篮球 vs SG布伦瑞克|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="扎达尔Plus女篮 vs 萨格女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/3e61a860d6bd32258ba515f68486bd9c.png" group-title="篮球",扎达尔Plus女篮 vs 萨格女篮|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="奥布拉多 vs 毕尔巴鄂|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/2a665dd04839b77def746a1280e28a82.png" group-title="篮球",奥布拉多 vs 毕尔巴鄂|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3932928.m3u8?auth_key=1796502485-0-0-c7051456ab79e79bae2e84d2bec44a31
+#EXTINF:-1 tvg-name="奥布拉多 vs 毕尔巴鄂|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/2a665dd04839b77def746a1280e28a82.png" group-title="篮球",奥布拉多 vs 毕尔巴鄂|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="阿特兰飞龙 vs 沃尔米尔斯|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/82d0422fa1a46c260ddd13f074d37355.png" group-title="篮球",阿特兰飞龙 vs 沃尔米尔斯|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="威尼斯雷耶 vs 托尔托纳|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/2daed1d6980dc7ae2d27c89a14e448fb.png" group-title="篮球",威尼斯雷耶 vs 托尔托纳|完场
@@ -24,6 +26,8 @@ https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="维尔拉尼姆 vs 特雷普卡|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/d7202c052a71698b971c053ef201b257.jfif" group-title="篮球",维尔拉尼姆 vs 特雷普卡|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="班尼亚卢卡 vs OKK斯拉维亚|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/39d85a41a06ba51164d17406021cc134.png" group-title="篮球",班尼亚卢卡 vs OKK斯拉维亚|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="维也纳联 vs 特赖斯基兴幼狮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/ca123b1670a09cfc65376da4abaa89fd.png" group-title="篮球",维也纳联 vs 特赖斯基兴幼狮|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="ESPN 2 (美国)" tvg-logo="https://i.imgur.com/00tsvjE.png" group-title="体育频道",ESPN 2 (美国)
 http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
