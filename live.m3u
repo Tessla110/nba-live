@@ -15,6 +15,8 @@ https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="KV雷克查域克 vs 阿克拉内斯IA|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/f842c88e393fbcfce7659fb99d4da21f.png" group-title="篮球",KV雷克查域克 vs 阿克拉内斯IA|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="乌拉尼亚米兰 vs 都灵|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/fccd358cdae418b9a689dc93d750df41.png" group-title="篮球",乌拉尼亚米兰 vs 都灵|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="勒格纳诺 vs 阿格里根托|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/0337128904743699bc5b881a367ae76c.png" group-title="篮球",勒格纳诺 vs 阿格里根托|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="蒙特卡蒂米特 vs 弗尔利|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/93be2436b4cc1a3000f2a59458d349d3.png" group-title="篮球",蒙特卡蒂米特 vs 弗尔利|完场
@@ -25,11 +27,13 @@ https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="杜布拉瓦 vs 萨格勒布希伯纳|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/90c16ac9ab23e1fd68dcfd525478b38f.png" group-title="篮球",杜布拉瓦 vs 萨格勒布希伯纳|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="卡高罗斯梅赫伦 vs 费耶诺德鹿特丹|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/02513ce811dd9ec76549379df22702e1.png" group-title="篮球",卡高罗斯梅赫伦 vs 费耶诺德鹿特丹|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="贝尔菲乌斯山 vs 奥斯坦德|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/60bc88705cf2d1c1f12ceb212ed48ac3.png" group-title="篮球",贝尔菲乌斯山 vs 奥斯坦德|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="密歇根州立大学 vs 德瑞克大学|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/9b209449dd4c8271eab470659c17ce54.png" group-title="篮球",密歇根州立大学 vs 德瑞克大学|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3952506.m3u8?auth_key=1796505774-0-0-7f3be03cd84514997312f80d3fc37a1a
+https://pullgz721.qmuiw.com/live/sd-2-3952506.m3u8?auth_key=1796506094-0-0-809f66ec4afcefcfe49d8628ccbd1c24
 #EXTINF:-1 tvg-name="加州州立弗雷斯诺分校 vs 南方大学|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/f2fef1d204b73fb9953234dc9e371c37.png" group-title="篮球",加州州立弗雷斯诺分校 vs 南方大学|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3953231.m3u8?auth_key=1796505774-0-0-19c002bde6cffc7c62de839ea7d17cfe
+https://pullgz721.qmuiw.com/live/sd-2-3953231.m3u8?auth_key=1796506094-0-0-e52eae6643dea3165295875af93ae7b5
 #EXTINF:-1 tvg-name="ESPN 2 (美国)" tvg-logo="https://i.imgur.com/00tsvjE.png" group-title="体育频道",ESPN 2 (美国)
 http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
