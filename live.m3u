@@ -1,11 +1,17 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="注意事项" tvg-logo="https://cdn.jsdelivr.net/gh/jkwu5472/first/notice.jpg" group-title="注意事项",注意事项
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="维耶 vs 兰达斯|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/9349f07dea6b453eb8a5782779e23533.png" group-title="篮球",维耶 vs 兰达斯|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="塞尔塔独立女篮 vs 马略卡女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/e8fde3cd5cbc0c2224b86d171f6544a9.png" group-title="篮球",塞尔塔独立女篮 vs 马略卡女篮|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="路易斯罗马 vs 法恩扎|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/3f2ba126636e5f64db029a93eb0fb80c.png" group-title="篮球",路易斯罗马 vs 法恩扎|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="迈亚 vs 科英布拉大学|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/c613e88049ba2be74e0b35198ba023b2.png" group-title="篮球",迈亚 vs 科英布拉大学|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="维勒卡尼女篮 vs 大加那利岛B队女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/a42e07804ccb01eff76dd1252919146f.png" group-title="篮球",维勒卡尼女篮 vs 大加那利岛B队女篮|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="梅利拉萨勒女篮 vs Al卡泽尔女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/a41f7a4e0f59ded0b0705b4749d4896f.png" group-title="篮球",梅利拉萨勒女篮 vs Al卡泽尔女篮|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="索斯诺维茨 vs 瑞索维亚B队|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/2e133c58b6314e239b435d17104968aa.png" group-title="篮球",索斯诺维茨 vs 瑞索维亚B队|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="ESPN 2 (美国)" tvg-logo="https://i.imgur.com/00tsvjE.png" group-title="体育频道",ESPN 2 (美国)
 http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
