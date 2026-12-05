@@ -1,7 +1,7 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="注意事项" tvg-logo="https://cdn.jsdelivr.net/gh/jkwu5472/first/notice.jpg" group-title="注意事项",注意事项
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="切迪奥斯曼 vs 切克梅杰|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/071adc8252080a140f7d93eb5e30271b.png" group-title="篮球",切迪奥斯曼 vs 切克梅杰|完场
+#EXTINF:-1 tvg-name="维图斯卡利亚里女篮 vs 乌斯马特女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/e79353079168f85dc6cf51dbb95f0574.png" group-title="篮球",维图斯卡利亚里女篮 vs 乌斯马特女篮|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="ESPN 2 (美国)" tvg-logo="https://i.imgur.com/00tsvjE.png" group-title="体育频道",ESPN 2 (美国)
 http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
