@@ -1,15 +1,23 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="注意事项" tvg-logo="https://cdn.jsdelivr.net/gh/jkwu5472/first/notice.jpg" group-title="注意事项",注意事项
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="什切青 vs 奥斯特罗|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/35e33915853642e488caf73a94bb479d.png" group-title="篮球",什切青 vs 奥斯特罗|完场
+#EXTINF:-1 tvg-name="希奥利艾 vs 内普图纳斯|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/29df656009d5e97ee47d13d568ec11bd.png" group-title="篮球",希奥利艾 vs 内普图纳斯|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="特尔希艾 vs 尤尔巴科|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/9a57586c75e26ef88737d8cd123f5d1a.png" group-title="篮球",特尔希艾 vs 尤尔巴科|完场
+#EXTINF:-1 tvg-name="贾赞 vs 安纳利提卡|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/5ebc69156c714c2e9368a44b9ef59690.png" group-title="篮球",贾赞 vs 安纳利提卡|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="德皮罗女篮 vs 纳克萨女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/3bd36769cb7f6cb6975e974e63a69dde.png" group-title="篮球",德皮罗女篮 vs 纳克萨女篮|完场
+#EXTINF:-1 tvg-name="杰西卡女篮 vs 伊利里亚女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/771e1abec36e4391881d5d0155696b26.png" group-title="篮球",杰西卡女篮 vs 伊利里亚女篮|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="拖里格拉瓦女篮 vs 采列女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/bfd6c6c3f2fb44651e1cee6d4fc64690.png" group-title="篮球",拖里格拉瓦女篮 vs 采列女篮|完场
+#EXTINF:-1 tvg-name="辛祖安伦斯 vs 阿卡迪米克|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/3ba29249ed2647d4a9f96c2a0883765c.png" group-title="篮球",辛祖安伦斯 vs 阿卡迪米克|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="科尼亚女篮 vs 波德鲁姆女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/9d823cbac28f46da8261cb98452e7b87.png" group-title="篮球",科尼亚女篮 vs 波德鲁姆女篮|完场
+#EXTINF:-1 tvg-name="Peu篮球 vs 塔皮奥B队|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/7c7c123ca0b145558721df9d246611b0.jfif" group-title="篮球",Peu篮球 vs 塔皮奥B队|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="浦湖 vs 卡塔亚篮球|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/dbe41d8bbf1be42534ffa425d90c30e9.png" group-title="篮球",浦湖 vs 卡塔亚篮球|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="翁萨拉女篮 vs 吕勒奥女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/cc645597322e23e594d85bd7c2739191.png" group-title="篮球",翁萨拉女篮 vs 吕勒奥女篮|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="维斯比女篮 vs AIK女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/230643ea802349be953eb9a13a2c5c10.png" group-title="篮球",维斯比女篮 vs AIK女篮|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="特雷勒堡 vs 埃斯基尔斯图纳|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/8db7ae75525056828e3ea81b2ddbb239.png" group-title="篮球",特雷勒堡 vs 埃斯基尔斯图纳|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="ESPN 2 (美国)" tvg-logo="https://i.imgur.com/00tsvjE.png" group-title="体育频道",ESPN 2 (美国)
 http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
