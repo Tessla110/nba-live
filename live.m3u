@@ -1,13 +1,15 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="注意事项" tvg-logo="https://cdn.jsdelivr.net/gh/jkwu5472/first/notice.jpg" group-title="注意事项",注意事项
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="卢加诺老虎U23 vs 阿勒坦基艾劳|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/03ec4642081170c1c19fb804e780b820.png" group-title="篮球",卢加诺老虎U23 vs 阿勒坦基艾劳|完场
+#EXTINF:-1 tvg-name="日内瓦女篮 vs 尼昂女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/d36959f37546523aeab65f7d73686573.png" group-title="篮球",日内瓦女篮 vs 尼昂女篮|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="UBI格拉茨女篮 vs DBBC格拉茨女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/4fe0089f5a6c4d7abea99b63bd214606.png" group-title="篮球",UBI格拉茨女篮 vs DBBC格拉茨女篮|完场
+#EXTINF:-1 tvg-name="伯年队 vs 德皮罗|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/94f2cc5359af12fdf7c264aca3b6b71f.png" group-title="篮球",伯年队 vs 德皮罗|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="诺丁汉风帽 vs 雷丁火箭|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/44a2e5a89f7db3ed8ebc686bfe177d25.png" group-title="篮球",诺丁汉风帽 vs 雷丁火箭|完场
+#EXTINF:-1 tvg-name="西门克B vs 卢米亚学院|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/bd152c4ff47c5f8d5829da944ff5cc9d.png" group-title="篮球",西门克B vs 卢米亚学院|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="梅朗特龙什女篮 vs 里尔女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/1406a247c5384abdb3147994fbb481bb.png" group-title="篮球",梅朗特龙什女篮 vs 里尔女篮|完场
+#EXTINF:-1 tvg-name="布莱恩女篮 vs 梅赫伦女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/145e7aeb70ff45fca3cf4bccfd71b080.png" group-title="篮球",布莱恩女篮 vs 梅赫伦女篮|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="沙特尔女篮 vs 图卢兹女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/1741cfa1592b4bd9168286cffefc7a8e.png" group-title="篮球",沙特尔女篮 vs 图卢兹女篮|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="ESPN 2 (美国)" tvg-logo="https://i.imgur.com/00tsvjE.png" group-title="体育频道",ESPN 2 (美国)
 http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
