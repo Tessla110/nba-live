@@ -24,8 +24,10 @@ https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="曼巴BKB学院 vs 索恩萨卡特隼队|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/632be665f694504ab585b27256621cdb.png" group-title="篮球",曼巴BKB学院 vs 索恩萨卡特隼队|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="堪萨斯大学 vs 密苏里大学|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/e37875b00a57abec6aaeff5b98f89971.png" group-title="篮球",堪萨斯大学 vs 密苏里大学|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3951826.m3u8?auth_key=1796599680-0-0-e5fb0b0836e0780611318abdca274038
+https://pullgz721.qmuiw.com/live/sd-2-3951826.m3u8?auth_key=1796599970-0-0-1650c73cddb53a7d2a839b0af6838f64
 #EXTINF:-1 tvg-name="爵士 vs 雄鹿|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/8c88df221129169246c5b8a82955fa34.png" group-title="NBA",爵士 vs 雄鹿|视频直播
-https://pullgz721.qmuiw.com/live/hd-zh-2-3962042.m3u8?auth_key=1796599680-0-0-3df9f6fe859ff7de805beb5f57f86684
+https://pullgz721.qmuiw.com/live/hd-zh-2-3962042.m3u8?auth_key=1796599970-0-0-47571f104374e0682c9f6dee5e0f5584
+#EXTINF:-1 tvg-name="骑士 vs 魔术|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/57c938e35ceb2ee92562a09c4165fb47.png" group-title="NBA",骑士 vs 魔术|视频直播
+https://pullgz721.qmuiw.com/live/hd-zh-2-3962038.m3u8?auth_key=1796599970-0-0-9550e21a0e1e053e58a1133c74ef4b21
 #EXTINF:-1 tvg-name="ESPN 2 (美国)" tvg-logo="https://i.imgur.com/00tsvjE.png" group-title="体育频道",ESPN 2 (美国)
 http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
