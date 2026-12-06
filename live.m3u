@@ -19,11 +19,13 @@ https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="原州东浦新世代 vs 蔚山现代太阳神|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/e94f441698752284a7b2f6c37ea3aee6.png" group-title="篮球",原州东浦新世代 vs 蔚山现代太阳神|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="深圳马可波罗后备队 vs 新疆广汇能源后备队|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/99e568f075bb4ac52d4ae025ef7193d3.png" group-title="篮球",深圳马可波罗后备队 vs 新疆广汇能源后备队|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="东京联合 vs 东京八王子市火车|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/42a97215019ab03ef4f0cd8166e62904.png" group-title="篮球",东京联合 vs 东京八王子市火车|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3934247.m3u8?auth_key=1796549257-0-0-5e33e00fb2629ba153004f872bd41a69
+https://pullgz721.qmuiw.com/live/sd-2-3934247.m3u8?auth_key=1796549329-0-0-fbf496945495931845332adac0531b49
 #EXTINF:-1 tvg-name="奈良雄心 vs 名古屋战鹰|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/a41b7bd9bf7e51d0b0c1155e8c7f9a8a.png" group-title="篮球",奈良雄心 vs 名古屋战鹰|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3934422.m3u8?auth_key=1796549257-0-0-ad6684bf9b9a286d683b601f6113ca64
+https://pullgz721.qmuiw.com/live/sd-2-3934422.m3u8?auth_key=1796549329-0-0-a51bb19ae03eb17908a225873edf1c40
 #EXTINF:-1 tvg-name="东京太阳摇滚 vs 三河海马|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/f0adca5786fc509f395795da48281255.png" group-title="篮球",东京太阳摇滚 vs 三河海马|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3934948.m3u8?auth_key=1796549257-0-0-78335a32ae818fd303a968e402a215b5
+https://pullgz721.qmuiw.com/live/sd-2-3934948.m3u8?auth_key=1796549329-0-0-17894f4db515d5e47d2b67365a0b5486
 #EXTINF:-1 tvg-name="ESPN 2 (美国)" tvg-logo="https://i.imgur.com/00tsvjE.png" group-title="体育频道",ESPN 2 (美国)
 http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
