@@ -1,19 +1,15 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="注意事项" tvg-logo="https://cdn.jsdelivr.net/gh/jkwu5472/first/notice.jpg" group-title="注意事项",注意事项
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="阿姆拉加格拉 vs 鲁斯塔维1991|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/3fb05ce43c320646bf75f7013623f7cb.png" group-title="篮球",阿姆拉加格拉 vs 鲁斯塔维1991|完场
+#EXTINF:-1 tvg-name="宁波町渥后备队 vs 上海久事后备队|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/n99be605053ab4293e7b6b4983d41cbcc.png" group-title="篮球",宁波町渥后备队 vs 上海久事后备队|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="托潘波加B队女篮 vs 普赫塔雷特女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/cb2f453bf29fbf301d1504a4b83f3a5d.png" group-title="篮球",托潘波加B队女篮 vs 普赫塔雷特女篮|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="蒂克斯女篮 vs BC诺基亚女篮B队|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/e1a81d68e5984e40a623839cee7a9557.png" group-title="篮球",蒂克斯女篮 vs BC诺基亚女篮B队|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="宁波町渥后备队 vs 上海久事后备队|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/n99be605053ab4293e7b6b4983d41cbcc.png" group-title="篮球",宁波町渥后备队 vs 上海久事后备队|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3962840.m3u8?auth_key=1796566083-0-0-9df18bf4a0803ec9baffb64cac5a90ea
 #EXTINF:-1 tvg-name="辽宁本钢后备队 vs 北京首钢后备队|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/n3a96e5267a04185cd8aaee7a58c4b593.png" group-title="篮球",辽宁本钢后备队 vs 北京首钢后备队|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="苏黎世女篮 vs 弗里堡女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/6af71b06b4710ea978bc3c660f73097d.png" group-title="篮球",苏黎世女篮 vs 弗里堡女篮|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="阿尔塔 vs 瓦莱塔狮子|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/24f8813021133747ed3597f7ec96d85f.png" group-title="篮球",阿尔塔 vs 瓦莱塔狮子|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="安纳托利亚艾菲斯 vs 土耳其电信|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/3ee908d1e6e54d539aad813eaa86e56d.png" group-title="篮球",安纳托利亚艾菲斯 vs 土耳其电信|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3929918.m3u8?auth_key=1796566083-0-0-954e7d3f430f0b2a044fa3af89d38393
+#EXTINF:-1 tvg-name="安纳托利亚艾菲斯 vs 土耳其电信|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/3ee908d1e6e54d539aad813eaa86e56d.png" group-title="篮球",安纳托利亚艾菲斯 vs 土耳其电信|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="ESPN 2 (美国)" tvg-logo="https://i.imgur.com/00tsvjE.png" group-title="体育频道",ESPN 2 (美国)
 http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
