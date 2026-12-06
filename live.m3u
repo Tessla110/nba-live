@@ -1,19 +1,11 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="注意事项" tvg-logo="https://cdn.jsdelivr.net/gh/jkwu5472/first/notice.jpg" group-title="注意事项",注意事项
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="斯特拉斯堡 vs 里昂维勒班|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/9e7c3404009ce344518cb20c4c4a4e61.png" group-title="篮球",斯特拉斯堡 vs 里昂维勒班|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3941662.m3u8?auth_key=1796578089-0-0-614f8db87c6de8abb0cfcb2f56d841b3
-#EXTINF:-1 tvg-name="巴塞洛斯女篮 vs 桑琼尼斯女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/1d43a697a164f0ce29adb3af046561cf.png" group-title="篮球",巴塞洛斯女篮 vs 桑琼尼斯女篮|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="乌尼奥联合 vs 洛雷斯|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/46d0190ce78beb2dc8c673d537160529.png" group-title="篮球",乌尼奥联合 vs 洛雷斯|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="卡兹女篮 vs 扎达尔女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/e6526a549e41e0789f0e9a90b58c9987.png" group-title="篮球",卡兹女篮 vs 扎达尔女篮|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="查内勃艮第南部女篮 vs 弗拉米斯卡罗女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/f4e9f7a178b6711389378622ad953074.png" group-title="篮球",查内勃艮第南部女篮 vs 弗拉米斯卡罗女篮|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="莱夫卡扎荣耀 vs 奥林匹亚科斯|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/c16f7f04513d4e9fbdd308927ec9fc3e.png" group-title="篮球",莱夫卡扎荣耀 vs 奥林匹亚科斯|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="布伦瑞克 vs 法兰克福|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/fb70916c23a3fa60fcfafe9c93ae50b3.png" group-title="篮球",布伦瑞克 vs 法兰克福|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3936320.m3u8?auth_key=1796578089-0-0-c9f9b02b579aa40fa2c3170bf6e053df
+https://pullgz721.qmuiw.com/live/sd-2-3936320.m3u8?auth_key=1796578397-0-0-043e2b061872856248b312032cae9dc1
+#EXTINF:-1 tvg-name="谢菲尔德 vs 纽卡斯尔|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/bc66c56f3388cd5c20a773e939357675.png" group-title="篮球",谢菲尔德 vs 纽卡斯尔|视频直播
+https://pullgz721.qmuiw.com/live/sd-2-3935762.m3u8?auth_key=1796578397-0-0-3b6a63fca25d3a754f80ae16b4ff66cc
 #EXTINF:-1 tvg-name="ESPN 2 (美国)" tvg-logo="https://i.imgur.com/00tsvjE.png" group-title="体育频道",ESPN 2 (美国)
 http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
