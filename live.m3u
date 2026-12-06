@@ -1,11 +1,19 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="注意事项" tvg-logo="https://cdn.jsdelivr.net/gh/jkwu5472/first/notice.jpg" group-title="注意事项",注意事项
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="莱夫卡扎荣耀 vs 奥林匹亚科斯|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/c16f7f04513d4e9fbdd308927ec9fc3e.png" group-title="篮球",莱夫卡扎荣耀 vs 奥林匹亚科斯|完场
+#EXTINF:-1 tvg-name="TTU塔林 vs 帕尔努|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/f886aee678d08f9f134f4c20b7cd8211.png" group-title="篮球",TTU塔林 vs 帕尔努|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="布伦瑞克 vs 法兰克福|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/fb70916c23a3fa60fcfafe9c93ae50b3.png" group-title="篮球",布伦瑞克 vs 法兰克福|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3936320.m3u8?auth_key=1796578397-0-0-043e2b061872856248b312032cae9dc1
-#EXTINF:-1 tvg-name="谢菲尔德 vs 纽卡斯尔|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/bc66c56f3388cd5c20a773e939357675.png" group-title="篮球",谢菲尔德 vs 纽卡斯尔|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3935762.m3u8?auth_key=1796578397-0-0-3b6a63fca25d3a754f80ae16b4ff66cc
+#EXTINF:-1 tvg-name="里加斯泽利 vs VEF里加|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/268f43e5b943621c06ff817ae611d9c1.png" group-title="篮球",里加斯泽利 vs VEF里加|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="斯洛云女篮 vs 鲁森比洛克女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/ca13b591dd2dc80f2cc8335997683ec1.png" group-title="篮球",斯洛云女篮 vs 鲁森比洛克女篮|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="橙狮女篮 vs 托普基普狮子女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/3aad170f58c5366ef5fc2b776dcb2bc3.png" group-title="篮球",橙狮女篮 vs 托普基普狮子女篮|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="雷吉奥 vs 罗马至尊|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/0581ee395618fae498b9de2e8bba3179.png" group-title="篮球",雷吉奥 vs 罗马至尊|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="卢克索 vs 星光纳沙尔|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/48e38430d0c02913445011ee50122974.png" group-title="篮球",卢克索 vs 星光纳沙尔|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="特里弗索波特 vs 斯特梅特绿山城|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/490de903c935a2b6391443ca285318d5.png" group-title="篮球",特里弗索波特 vs 斯特梅特绿山城|视频直播
+https://pullgz721.qmuiw.com/live/sd-2-3928999.m3u8?auth_key=1796580408-0-0-6739f3bcd9ad45d9c040481eef799243
 #EXTINF:-1 tvg-name="ESPN 2 (美国)" tvg-logo="https://i.imgur.com/00tsvjE.png" group-title="体育频道",ESPN 2 (美国)
 http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
