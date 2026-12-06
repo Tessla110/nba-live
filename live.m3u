@@ -1,10 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="注意事项" tvg-logo="https://cdn.jsdelivr.net/gh/jkwu5472/first/notice.jpg" group-title="注意事项",注意事项
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="俄勒冈州立大学 vs 南密西西比大学|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/58d784132399bfa7a2592f3226c8b5ac.png" group-title="篮球",俄勒冈州立大学 vs 南密西西比大学|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="霍华德大学 vs 汉普顿大学|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/24026b44d94f4bec8af9a0f9ba8455e5.png" group-title="篮球",霍华德大学 vs 汉普顿大学|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="南犹他大学 vs 韦伯州立大学|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/5d76b60627c75870c29e2cd8f9259107.png" group-title="篮球",南犹他大学 vs 韦伯州立大学|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="驱逐舰BKB vs 绿城|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/980b56e0a975b46912b4e0b2771a1254.png" group-title="篮球",驱逐舰BKB vs 绿城|完场
@@ -25,19 +21,19 @@ https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="体育大学 vs 辅仁大学|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/0f078d3e0734775567ddc89d86bb5926.png" group-title="篮球",体育大学 vs 辅仁大学|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="科罗拉多大学 vs 科罗拉多州立大学|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/10eb3caf422d16dc43d0a9999eebf606.png" group-title="篮球",科罗拉多大学 vs 科罗拉多州立大学|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3953216.m3u8?auth_key=1796533580-0-0-af1b84c2ce736bbedf31629b02d6aaa0
+#EXTINF:-1 tvg-name="科罗拉多大学 vs 科罗拉多州立大学|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/10eb3caf422d16dc43d0a9999eebf606.png" group-title="篮球",科罗拉多大学 vs 科罗拉多州立大学|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="开拓者 vs 灰熊|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/4512175b1415f69816e816160093bcc0.png" group-title="NBA",开拓者 vs 灰熊|视频直播
-https://pullgz721.qmuiw.com/live/hd-zh-2-3961996.m3u8?auth_key=1796533580-0-0-09d0fd80da54381969de5bb010c12461
+https://pullgz721.qmuiw.com/live/hd-zh-2-3961996.m3u8?auth_key=1796533889-0-0-25eab8d55bf8fd9e51d33244aec009fa
 #EXTINF:-1 tvg-name="圣地亚哥玛丽亚 vs 罗马BC|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/758c67778972b2f53f3f15e244e1e0db.png" group-title="篮球",圣地亚哥玛丽亚 vs 罗马BC|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="丰田羚羊女篮 vs 富士通红浪女篮|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/8f89f57c98aa5801e65f8452747c71df.png" group-title="篮球",丰田羚羊女篮 vs 富士通红浪女篮|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3929802.m3u8?auth_key=1796533580-0-0-960a4995125c27b2f5c5f1a79ed4d6b8
+https://pullgz721.qmuiw.com/live/sd-2-3929802.m3u8?auth_key=1796533890-0-0-64e0323e2fb1db2316366846df4b7f46
 #EXTINF:-1 tvg-name="新潟天鹅女篮 vs 东京羽田酷猫女篮|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/687240b540a94c72a6a4b673b3e95ace.jpg" group-title="篮球",新潟天鹅女篮 vs 东京羽田酷猫女篮|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3961526.m3u8?auth_key=1796533580-0-0-4bedb12252f8dfdf2e8f034d1b9aa2e6
+https://pullgz721.qmuiw.com/live/sd-2-3961526.m3u8?auth_key=1796533890-0-0-24288c4b09dbb4319de379e4ea1a5c82
 #EXTINF:-1 tvg-name="吉朗毒液女篮 vs 塔斯马尼亚珍宝女篮|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/674ca8b513d9648842b052db52190b06.png" group-title="篮球",吉朗毒液女篮 vs 塔斯马尼亚珍宝女篮|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3925802.m3u8?auth_key=1796533580-0-0-ba8ee6fcb6d2263030bdd4061f65abd5
+https://pullgz721.qmuiw.com/live/sd-2-3925802.m3u8?auth_key=1796533890-0-0-7e92e44517e95467404317cc1d350baf
 #EXTINF:-1 tvg-name="墨尔本联 vs 布里斯班子弹|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/1378fd08dd9c93b8b32faec38114cc24.png" group-title="篮球",墨尔本联 vs 布里斯班子弹|视频直播
-https://pullgz721.qmuiw.com/live/hd-en-2-3925943.m3u8?auth_key=1796533580-0-0-7db0aac61b1239fed98b47a6800b0bea
+https://pullgz721.qmuiw.com/live/hd-en-2-3925943.m3u8?auth_key=1796533890-0-0-8f77d1ae32b2940fec6f17b21ace7fab
 #EXTINF:-1 tvg-name="ESPN 2 (美国)" tvg-logo="https://i.imgur.com/00tsvjE.png" group-title="体育频道",ESPN 2 (美国)
 http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
