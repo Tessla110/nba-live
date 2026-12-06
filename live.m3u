@@ -1,8 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="注意事项" tvg-logo="https://cdn.jsdelivr.net/gh/jkwu5472/first/notice.jpg" group-title="注意事项",注意事项
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="广州龙狮后备队 vs 广东东阳光后备队|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/23bfaea77b903738c6f7c773aef2e81b.png" group-title="篮球",广州龙狮后备队 vs 广东东阳光后备队|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="江苏 vs 宁波|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/b25897e323bba837824c2d7fead03826.png" group-title="篮球",江苏 vs 宁波|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="辽宁 vs 广东|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/03173dab50b9418d1a834a91104d90a4.png" group-title="篮球",辽宁 vs 广东|完场
@@ -23,7 +21,9 @@ https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="CS塔尔戈维什泰大学 vs 普洛耶什蒂大学|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/01098603deb4474ea47e4cd083e9f3d3.png" group-title="篮球",CS塔尔戈维什泰大学 vs 普洛耶什蒂大学|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="奥拉迪亚B队 vs 锡比乌B队|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/35effee8d1aa45b8d6014e729a1cccff.png" group-title="篮球",奥拉迪亚B队 vs 锡比乌B队|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="米科诺斯 vs 帕纳辛纳科斯|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/d94f2819d2a0659c4bdf57593ed8786a.png" group-title="篮球",米科诺斯 vs 帕纳辛纳科斯|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3942165.m3u8?auth_key=1796564773-0-0-87e5042688d0520bdf4ff9879cb18184
+https://pullgz721.qmuiw.com/live/sd-2-3942165.m3u8?auth_key=1796565063-0-0-bb6c911bd068f17c958582d41a978f69
 #EXTINF:-1 tvg-name="ESPN 2 (美国)" tvg-logo="https://i.imgur.com/00tsvjE.png" group-title="体育频道",ESPN 2 (美国)
 http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
