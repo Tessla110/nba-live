@@ -1,16 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="注意事项" tvg-logo="https://cdn.jsdelivr.net/gh/jkwu5472/first/notice.jpg" group-title="注意事项",注意事项
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="俄克拉荷马州立大学女篮 vs 南卡罗莱纳女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/53e99934c51764346449d31f8d66be59.png" group-title="篮球",俄克拉荷马州立大学女篮 vs 南卡罗莱纳女篮|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="冈萨加女篮 vs 亚利桑那州立女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/nd5ee9ea0ce68aebfc59b7efa67f7721c.png" group-title="篮球",冈萨加女篮 vs 亚利桑那州立女篮|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="东肯塔基女篮 vs 路易斯维尔大学女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/8b6bcb23d01545eebfc8c0c0cdd41489.png" group-title="篮球",东肯塔基女篮 vs 路易斯维尔大学女篮|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="得州农工大学 vs 阿肯色大学派恩布拉夫分校|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/n799bf997bdeb8f96fe671db2eb19abe8.png" group-title="篮球",得州农工大学 vs 阿肯色大学派恩布拉夫分校|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="詹姆斯麦迪逊大学 vs 朗沃德大学|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/9a4862010cc7bdcb92aa272a4ba71d33.png" group-title="篮球",詹姆斯麦迪逊大学 vs 朗沃德大学|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="杰克逊维尔州立大学 vs 路易斯安那理工大学|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/a0140431f709cb7d7caab1b9cadbb9ec.png" group-title="篮球",杰克逊维尔州立大学 vs 路易斯安那理工大学|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="北得州大学 vs 密西西比河谷州立大学|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/5cee53ac1300273bea7214cd96a10147.png" group-title="篮球",北得州大学 vs 密西西比河谷州立大学|完场
@@ -24,10 +14,16 @@ https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="曼巴BKB学院 vs 索恩萨卡特隼队|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/632be665f694504ab585b27256621cdb.png" group-title="篮球",曼巴BKB学院 vs 索恩萨卡特隼队|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="堪萨斯大学 vs 密苏里大学|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/e37875b00a57abec6aaeff5b98f89971.png" group-title="篮球",堪萨斯大学 vs 密苏里大学|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3951826.m3u8?auth_key=1796599970-0-0-1650c73cddb53a7d2a839b0af6838f64
+https://pullgz721.qmuiw.com/live/sd-2-3951826.m3u8?auth_key=1796601523-0-0-be57571a5491ad120370837847f53cbf
 #EXTINF:-1 tvg-name="爵士 vs 雄鹿|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/8c88df221129169246c5b8a82955fa34.png" group-title="NBA",爵士 vs 雄鹿|视频直播
-https://pullgz721.qmuiw.com/live/hd-zh-2-3962042.m3u8?auth_key=1796599970-0-0-47571f104374e0682c9f6dee5e0f5584
+https://pullgz721.qmuiw.com/live/hd-zh-2-3962042.m3u8?auth_key=1796601523-0-0-fd1edf6113cb651491c40573223ee9f4
+#EXTINF:-1 tvg-name="纽黑文大学 vs 梅德加·埃弗斯学院|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/f28a51fa5a9c462d81d60c8f9ca4a231.png" group-title="篮球",纽黑文大学 vs 梅德加·埃弗斯学院|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="萨姆休斯顿州立女篮 vs 密西西比州立大学女篮|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/d77670ecbb0a3315afef15bab16126ed.png" group-title="篮球",萨姆休斯顿州立女篮 vs 密西西比州立大学女篮|视频直播
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="骑士 vs 魔术|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/57c938e35ceb2ee92562a09c4165fb47.png" group-title="NBA",骑士 vs 魔术|视频直播
-https://pullgz721.qmuiw.com/live/hd-zh-2-3962038.m3u8?auth_key=1796599970-0-0-9550e21a0e1e053e58a1133c74ef4b21
+https://pullgz721.qmuiw.com/live/hd-zh-2-3962038.m3u8?auth_key=1796601523-0-0-76bcfdf493dac57fd61ae0921446afce
+#EXTINF:-1 tvg-name="尼克斯 vs 奇才|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/49f8b0ef2ed529b44dba6ebb99a0d5ff.png" group-title="NBA",尼克斯 vs 奇才|视频直播
+https://pullgz721.qmuiw.com/live/hd-zh-2-3962040.m3u8?auth_key=1796601523-0-0-141131ffc2e8ccac5e6739e6e13ead4f
 #EXTINF:-1 tvg-name="ESPN 2 (美国)" tvg-logo="https://i.imgur.com/00tsvjE.png" group-title="体育频道",ESPN 2 (美国)
 http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
