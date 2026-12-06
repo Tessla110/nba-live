@@ -1,19 +1,15 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="注意事项" tvg-logo="https://cdn.jsdelivr.net/gh/jkwu5472/first/notice.jpg" group-title="注意事项",注意事项
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="里加斯泽利 vs VEF里加|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/268f43e5b943621c06ff817ae611d9c1.png" group-title="篮球",里加斯泽利 vs VEF里加|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="斯洛云女篮 vs 鲁森比洛克女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/ca13b591dd2dc80f2cc8335997683ec1.png" group-title="篮球",斯洛云女篮 vs 鲁森比洛克女篮|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="橙狮女篮 vs 托普基普狮子女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/3aad170f58c5366ef5fc2b776dcb2bc3.png" group-title="篮球",橙狮女篮 vs 托普基普狮子女篮|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="雷吉奥 vs 罗马至尊|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/0581ee395618fae498b9de2e8bba3179.png" group-title="篮球",雷吉奥 vs 罗马至尊|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="卢克索 vs 星光纳沙尔|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/48e38430d0c02913445011ee50122974.png" group-title="篮球",卢克索 vs 星光纳沙尔|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="特里弗索波特 vs 斯特梅特绿山城|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/490de903c935a2b6391443ca285318d5.png" group-title="篮球",特里弗索波特 vs 斯特梅特绿山城|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3928999.m3u8?auth_key=1796580754-0-0-15e727de6439218011062716edc9a2b0
+https://pullgz721.qmuiw.com/live/sd-2-3928999.m3u8?auth_key=1796581688-0-0-2137fce1d6991023c11151db56151a31
+#EXTINF:-1 tvg-name="葛姆登天鹅 vs 库弗斯泰因|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/e92a5c7df5516a0882c85e449f2ed44e.png" group-title="篮球",葛姆登天鹅 vs 库弗斯泰因|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="BC利塞伊普莱里亚女篮 vs 本菲卡竞技B队女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/c7694633f7bea297ecd74cb8bec6015c.png" group-title="篮球",BC利塞伊普莱里亚女篮 vs 本菲卡竞技B队女篮|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="特雷斯尼耶夫卡女篮 vs 斯比尼卡女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/0ecd83cfba16ec1738c3fa2e753a3901.png" group-title="篮球",特雷斯尼耶夫卡女篮 vs 斯比尼卡女篮|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="米兰奥林匹亚 vs 斯卡法蒂|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/3187dc73fc0b4ff182f270b1d268c9cb.png" group-title="篮球",米兰奥林匹亚 vs 斯卡法蒂|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="ESPN 2 (美国)" tvg-logo="https://i.imgur.com/00tsvjE.png" group-title="体育频道",ESPN 2 (美国)
 http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
