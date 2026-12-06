@@ -1,12 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="注意事项" tvg-logo="https://cdn.jsdelivr.net/gh/jkwu5472/first/notice.jpg" group-title="注意事项",注意事项
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="日内瓦女篮 vs 尼昂女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/d36959f37546523aeab65f7d73686573.png" group-title="篮球",日内瓦女篮 vs 尼昂女篮|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="伯年队 vs 德皮罗|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/94f2cc5359af12fdf7c264aca3b6b71f.png" group-title="篮球",伯年队 vs 德皮罗|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="西门克B vs 卢米亚学院|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/bd152c4ff47c5f8d5829da944ff5cc9d.png" group-title="篮球",西门克B vs 卢米亚学院|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="布莱恩女篮 vs 梅赫伦女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/145e7aeb70ff45fca3cf4bccfd71b080.png" group-title="篮球",布莱恩女篮 vs 梅赫伦女篮|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="沙特尔女篮 vs 图卢兹女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/1741cfa1592b4bd9168286cffefc7a8e.png" group-title="篮球",沙特尔女篮 vs 图卢兹女篮|完场
