@@ -1,17 +1,5 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="注意事项" tvg-logo="https://cdn.jsdelivr.net/gh/jkwu5472/first/notice.jpg" group-title="注意事项",注意事项
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="巴根熊 vs 贺森斯|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/bb08399a4e45d15c181d20a434a93b5d.png" group-title="篮球",巴根熊 vs 贺森斯|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="赫尔辛基NMKY vs 于韦斯屈莱|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/971c2e58aa69a092008409c39c264f65.png" group-title="篮球",赫尔辛基NMKY vs 于韦斯屈莱|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="马基斯 vs 拉普宾兰南|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/3656221eae9fbf84dca753284bbc86fc.png" group-title="篮球",马基斯 vs 拉普宾兰南|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="卡基拉 vs 惠玛|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/c38907f10845568bffd70d7f6cf591ce.png" group-title="篮球",卡基拉 vs 惠玛|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="埃斯波女篮B队 vs 勒帕瓦兰皮林托女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/84ea051de4679f12362e6bdb968389c5.png" group-title="篮球",埃斯波女篮B队 vs 勒帕瓦兰皮林托女篮|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="莱姆女篮 vs 菲尼克斯女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/1361f88cf637e61e9fa18de584a47fe1.png" group-title="篮球",莱姆女篮 vs 菲尼克斯女篮|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="ESPN 2 (美国)" tvg-logo="https://i.imgur.com/00tsvjE.png" group-title="体育频道",ESPN 2 (美国)
 http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
